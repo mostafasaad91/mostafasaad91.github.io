@@ -6,8 +6,9 @@ import numpy as np
 import pandas as pd
 from sklearn.preprocessing import StandardScaler
 
-SRC_CSV = Path(r"D:\Data\Projects\football-scouting-similarity-engine\outputs\scouting_database.csv")
-OUT_JSON = Path(r"D:\Data\Projects\mostafasaad91.github.io\assets\scouting_players.json")
+PROJECTS_ROOT = Path(__file__).resolve().parents[3]
+SRC_CSV = PROJECTS_ROOT / "02-football-analytics" / "football-scouting-similarity-engine" / "outputs" / "scouting_database.csv"
+OUT_JSON = Path(__file__).resolve().parents[1] / "assets" / "scouting_players.json"
 
 FEATURE_COLS = [
     "shots_p90", "npxg_p90", "xa_p90", "key_passes_p90",

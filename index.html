@@ -4,14 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mostafa Saad — Data Analyst, ML &amp; Football Performance Analyst</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='7' fill='%23000000'/%3E%3Crect x='2' y='2' width='24' height='24' rx='6' fill='none' stroke='%2300E5FF' stroke-width='2'/%3E%3Cpath d='M8 18.5L14.5 10.5L20.5 14' fill='none' stroke='%2310B981' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='8' cy='18.5' r='2.2' fill='%2300E5FF'/%3E%3Ccircle cx='14.5' cy='10.5' r='2.2' fill='%23A78BFA'/%3E%3Ccircle cx='20.5' cy='14' r='2.2' fill='%2310B981'/%3E%3C/svg%3E" />
-  <meta name="description" content="Portfolio of Mostafa Saad — Data Analyst (SQL, Python, Power BI, ML) & Football Data / Performance Analyst (Opta event data, xG/xT models, tactical scouting)." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='7' fill='%23090B10'/%3E%3Crect x='2' y='2' width='24' height='24' rx='6' fill='none' stroke='%2338BDF8' stroke-width='1.8'/%3E%3Cpath d='M8 18.5L14.5 10.5L20.5 14' fill='none' stroke='%2310B981' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='8' cy='18.5' r='2.2' fill='%2338BDF8'/%3E%3Ccircle cx='14.5' cy='10.5' r='2.2' fill='%23F8FAFC'/%3E%3Ccircle cx='20.5' cy='14' r='2.2' fill='%2310B981'/%3E%3C/svg%3E" />
+  <meta name="description" content="Portfolio of Mostafa Saad — Data Analyst (SQL, Python, Power BI, ML) & Football Data / Performance Analyst (Opta & StatsBomb event data, xG/xT/VAEP models, tactical scouting)." />
   <link rel="canonical" href="https://mostafasaad91.github.io/" />
-  <!-- Open Graph / Social Share Preview (WhatsApp, LinkedIn, Facebook) -->
+  <!-- Open Graph / Social Share Preview -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://mostafasaad91.github.io/" />
   <meta property="og:title" content="Mostafa Saad — Data Analyst, BI/ML & Football Performance Analyst" />
-  <meta property="og:description" content="Dual-track interactive portfolio: $110M SQL -> Python K-Means -> Live Power BI + ★7 Opta Football Match Analysis Engine (xG/xT, PPDA, AMOLED Posters)." />
+  <meta property="og:description" content="Dual-track interactive portfolio: Business BI & Data Science ($3.01T Power BI FP&A, 1.067M Retail CLV) + Football Analytics Lab (Markov xT, VAEP, Pressing Survival & Scouting)." />
   <meta property="og:image" content="https://mostafasaad91.github.io/assets/og-card.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -19,9 +19,9 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@TacTical_41" />
   <meta name="twitter:title" content="Mostafa Saad — Data Analyst, BI/ML & Football Performance Analyst" />
-  <meta name="twitter:description" content="Interactive Dual-Track Portfolio: Business Data & BI ($110M Live Power BI) + Football Analytics Lab (xG Simulator & Opta Engine)." />
+  <meta name="twitter:description" content="Interactive Dual-Track Portfolio: Business Data & BI + Football Analytics Lab." />
   <meta name="twitter:image" content="https://mostafasaad91.github.io/assets/og-card.png" />
-  <!-- Structured Data (JSON-LD SEO Person Schema) -->
+  <!-- Structured Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -34,7 +34,7 @@
     "jobTitle": "Data Analyst & Football Performance Analyst",
     "address": { "@type": "PostalAddress", "addressLocality": "Al Jizah", "addressCountry": "EG" },
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "Sadat University" },
-    "knowsAbout": ["Data Analysis", "SQL Server", "Power BI", "DAX", "Python", "Machine Learning", "Football Analytics", "Expected Goals (xG)", "Scouting"],
+    "knowsAbout": ["Data Analysis", "SQL Server", "Power BI", "DAX", "Python", "Machine Learning", "Football Analytics", "Expected Goals (xG)", "Expected Threat (xT)", "VAEP", "Scouting"],
     "sameAs": [
       "https://www.linkedin.com/in/mostafa-saad-171086191/",
       "https://github.com/mostafasaad91",
@@ -46,50 +46,40 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=10" />
+  <link rel="stylesheet" href="styles.css?v=12" />
 </head>
 <body>
-  <div class="noise-overlay" aria-hidden="true"></div>
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
   <div class="bg-grid" aria-hidden="true"></div>
   <div class="ambient-orb orb-cyan" aria-hidden="true"></div>
-  <div class="ambient-orb orb-violet" aria-hidden="true"></div>
   <div class="ambient-orb orb-emerald" aria-hidden="true"></div>
 
-  <!-- Navigation -->
+  <!-- Clean Minimal Navigation -->
   <header class="navbar" id="navbar">
     <div class="container nav-inner">
       <a href="#hero" class="brand">
         <span class="brand-mark" aria-hidden="true">
-          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
-            <rect x="2" y="2" width="24" height="24" rx="7" stroke="url(#logoGrad)" stroke-width="2" />
-            <circle cx="8.5" cy="18.5" r="2.2" fill="#00E5FF" />
-            <circle cx="14.5" cy="10.5" r="2.2" fill="#A78BFA" />
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+            <rect x="2" y="2" width="24" height="24" rx="7" stroke="rgba(255,255,255,0.22)" stroke-width="1.6" />
+            <circle cx="8.5" cy="18.5" r="2.2" fill="#38BDF8" />
+            <circle cx="14.5" cy="10.5" r="2.2" fill="#F8FAFC" />
             <circle cx="20.5" cy="14" r="2.2" fill="#10B981" />
-            <path d="M8.5 18.5L14.5 10.5L20.5 14" stroke="url(#logoGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-            <defs>
-              <linearGradient id="logoGrad" x1="2" y1="2" x2="26" y2="26">
-                <stop stop-color="#00E5FF" />
-                <stop offset="0.55" stop-color="#8B5CF6" />
-                <stop offset="1" stop-color="#10B981" />
-              </linearGradient>
-            </defs>
+            <path d="M8.5 18.5L14.5 10.5L20.5 14" stroke="#94A3B8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
         </span>
         <span class="brand-name">MOSTAFA<span class="accent-dot">.DATA</span></span>
       </a>
 
       <nav class="nav-links" id="navLinks" aria-label="Primary">
-        <a href="#data-track" class="nav-data-link" data-i18n="nav_data_track">Data &amp; BI Track</a>
+        <a href="#data-track" class="nav-data-link" data-i18n="nav_data_track">Business &amp; BI</a>
         <a href="#football-track" class="nav-foot-link" data-i18n="nav_foot_track">Football Lab</a>
         <a href="#stack-matrix" data-i18n="nav_stack">Skills</a>
-        <a href="#services" data-i18n="nav_services">Services</a>
         <a href="#experience" data-i18n="nav_exp">Experience</a>
         <a href="#contact" data-i18n="nav_contact">Contact</a>
       </nav>
 
       <div class="nav-actions">
-        <button class="cmd-trigger mono magnetic" id="cmdTrigger" type="button" aria-label="Open Command Palette" title="Quick Actions (Ctrl+K)">
+        <button class="cmd-trigger mono" id="cmdTrigger" type="button" aria-label="Open Command Palette" title="Quick Actions (Ctrl+K)">
           <span>⌘K</span>
         </button>
         <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle Light/Dark Theme" title="Toggle Theme">
@@ -98,7 +88,7 @@
         <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch Language">
           <span class="lang-pill">عربي</span>
         </button>
-        <a href="#contact" class="btn btn-sm btn-primary magnetic" data-i18n="nav_cta">Hire / Collaborate</a>
+        <a href="#contact" class="btn btn-sm btn-primary" data-i18n="nav_cta">Hire / Collaborate</a>
         <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle Menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
@@ -107,7 +97,7 @@
   </header>
 
   <main>
-    <!-- HERO SECTION -->
+    <!-- CALM EXECUTIVE HERO SECTION -->
     <section class="hero" id="hero">
       <canvas id="neuralCanvas" aria-hidden="true"></canvas>
 
@@ -129,36 +119,36 @@
 
           <h1 class="hero-title">
             <span data-i18n="hero_title_1">Turning Business &amp; Football Data into</span>
-            <span class="gradient-text animated-gradient" data-i18n="hero_title_2">Actionable Intelligence</span>
+            <span class="gradient-text" data-i18n="hero_title_2">Actionable Intelligence</span>
           </h1>
 
           <div class="typing-line mono" aria-live="polite">
             <span class="typing-prefix">&gt;_</span>
-            <span id="typingText">SQL → Python ML → Power BI Dashboards</span>
+            <span id="typingText">SQL Server → Python ML → Power BI Dashboards</span>
             <span class="typing-cursor">|</span>
           </div>
 
           <p class="hero-subtitle" data-i18n="hero_subtitle">
-            Data Analyst with 6+ years of experience operating across two specialized tracks: Enterprise BI, SQL &amp; Machine Learning systems, and independent Football Data &amp; Performance Analytics.
+            Data Analyst with 6+ years of experience operating across two specialized tracks: Enterprise BI, SQL &amp; Machine Learning systems, and Football Data &amp; Performance Analytics.
           </p>
 
-          <!-- DUAL-TRACK LENS SWITCHER (Shareable via ?track=data or ?track=football) -->
+          <!-- Clean Segmented Track Switcher -->
           <div class="track-switcher glass" role="group" aria-label="Portfolio Track Switcher">
-            <span class="mono switcher-lbl" data-i18n="track_switch_lbl">CHOOSE PORTFOLIO VIEW:</span>
+            <span class="mono switcher-lbl" data-i18n="track_switch_lbl">PORTFOLIO LENS:</span>
             <div class="switcher-btns">
               <button class="track-btn active" data-track-btn="all" type="button" data-i18n="track_all">All Tracks</button>
-              <button class="track-btn data-btn" data-track-btn="data" type="button" data-i18n="track_data">📊 Business Data &amp; BI</button>
-              <button class="track-btn foot-btn" data-track-btn="football" type="button" data-i18n="track_foot">⚽ Football Analytics</button>
+              <button class="track-btn data-btn" data-track-btn="data" type="button" data-i18n="track_data">📊 Business &amp; BI</button>
+              <button class="track-btn foot-btn" data-track-btn="football" type="button" data-i18n="track_foot">⚽ Football Lab</button>
             </div>
           </div>
 
           <div class="hero-cta">
             <a href="#data-track" class="btn btn-primary btn-lg">
-              <span data-i18n="hero_btn_data">Explore Data &amp; BI</span>
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              <span data-i18n="hero_btn_data">Explore Business &amp; BI</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </a>
             <a href="#football-track" class="btn btn-emerald btn-lg">
-              <span data-i18n="hero_btn_foot">Enter Football Lab ⚽</span>
+              <span data-i18n="hero_btn_foot">Football Lab ⚽</span>
             </a>
             <a href="cv/Mostafa_Saad_Data_Analyst_CV.pdf" download id="smartCvBtn" class="btn btn-ghost btn-lg mono">
               <span id="smartCvLabel" data-i18n="cv_data_short">⬇ Data CV (PDF)</span>
@@ -166,7 +156,7 @@
           </div>
         </div>
 
-        <!-- Interactive Hero Telemetry Card -->
+        <!-- Clean Hero Interactive Preview Card -->
         <div class="hero-visual">
           <div class="telemetry-card glass">
             <div class="telemetry-header">
@@ -188,7 +178,7 @@
                   <span class="mono meta-tag" id="vizTag">REPO: ADVENTUREWORKS · $110M OLTP</span>
                   <h3 class="viz-title" id="vizTitle">SQL Server → Python K-Means → Power BI</h3>
                 </div>
-                <span class="live-pill mono"><span class="live-dot"></span>INTERACTIVE</span>
+                <span class="live-pill mono"><span class="live-dot"></span>LIVE</span>
               </div>
 
               <div class="chart-stage" id="chartStage">
@@ -204,7 +194,7 @@
                 </div>
                 <div class="kpi-box">
                   <span class="kpi-label mono" id="kpiLabel2">RFM K-MEANS</span>
-                  <span class="kpi-val violet" id="kpiVal2">k = 4</span>
+                  <span class="kpi-val" id="kpiVal2">k = 4</span>
                   <span class="kpi-delta" id="kpiDelta2">LIFT &gt; 90x</span>
                 </div>
                 <div class="kpi-box">
@@ -220,575 +210,415 @@
               </div>
             </div>
           </div>
-
-          <div class="floating-badge glass">
-            <div class="fb-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.2"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
-            </div>
-            <div>
-              <div class="fb-num mono">2 Specialized Tracks</div>
-              <div class="fb-sub" data-i18n="float_impact">Business BI &amp; Football Analytics</div>
-            </div>
-          </div>
         </div>
       </div>
     </section>
 
-    <!-- BENTO IMPACT SHOWCASE -->
-    <section class="bento-strip reveal">
-      <div class="container bento-grid">
-        <div class="bento-card bento-wide glass tilt-card">
-          <span class="mono bento-tag cyan">EXPERIENCE &amp; LEADERSHIP</span>
-          <div class="bento-big mono"><span class="counter" data-target="6">0</span>+ <span class="bento-unit" data-i18n="bento_yrs">Years</span></div>
-          <p class="bento-sub" data-i18n="bento_exp_desc">Leading 7+ archival, BI &amp; analytics datasets, supervising data teams, and teaching advanced Excel workshops.</p>
+    <!-- CLEAN 4-METRIC EXECUTIVE SUMMARY STRIP -->
+    <section class="stats-strip reveal">
+      <div class="container stats-row">
+        <div class="stat-cell">
+          <div class="stat-num mono"><span class="counter" data-target="6">0</span>+ <span data-i18n="bento_yrs">Years</span></div>
+          <div class="stat-lbl" data-i18n="stat_years">Data Analytics &amp; Team Leadership</div>
         </div>
-
-        <div class="bento-card glass tilt-card">
-          <span class="mono bento-tag violet">SQL → PYTHON → BI</span>
-          <div class="bento-big mono">$<span class="counter" data-target="110">0</span>M</div>
-          <p class="bento-sub" data-i18n="stat_aw">AdventureWorks E2E Analysis</p>
+        <div class="stat-cell">
+          <div class="stat-num mono"><span class="counter" data-target="11">0</span></div>
+          <div class="stat-lbl" data-i18n="stat_repos">Real-Data Flagship GitHub Projects</div>
         </div>
-
-        <div class="bento-card glass tilt-card">
-          <span class="mono bento-tag emerald"><span class="live-dot" style="display:inline-block;margin-inline-end:5px;"></span>LIVE GITHUB API</span>
-          <div class="bento-big mono">★ <span id="ghLiveStars" class="counter" data-target="8">0</span></div>
-          <p class="bento-sub"><span data-i18n="stat_stars">Open-Source Stars</span> · <span class="mono" id="ghLastSync" style="color:var(--cyan)">Synced</span></p>
+        <div class="stat-cell">
+          <div class="stat-num mono"><span class="counter" data-target="7">0</span></div>
+          <div class="stat-lbl" data-i18n="stat_apps">Live Power BI &amp; Web ML Dashboards</div>
         </div>
-
-        <div class="bento-card glass tilt-card">
-          <span class="mono bento-tag emerald">FOOTBALL CREDENTIALS</span>
-          <div class="bento-big mono"><span class="counter" data-target="4">0</span> Certs</div>
-          <p class="bento-sub" data-i18n="stat_certs">FA · PFSA · FP Academy · EE</p>
-        </div>
-
-        <div class="bento-card bento-wide-2 glass tilt-card">
-          <span class="mono bento-tag cyan">DUAL-TRACK DELIVERY · EN &amp; AR</span>
-          <div class="bento-duo">
-            <div>
-              <strong class="cyan" data-i18n="bento_t1">Business BI &amp; ML</strong>
-              <p class="bento-sub">Power BI · T-SQL · K-Means RFM · Power Query</p>
-            </div>
-            <div>
-              <strong class="emerald" data-i18n="bento_t2">Football Performance Lab</strong>
-              <p class="bento-sub">Opta Event Data · xG / xT · PPDA · AMOLED Posters</p>
-            </div>
-          </div>
+        <div class="stat-cell">
+          <div class="stat-num mono">★ <span id="ghLiveStars" class="counter" data-target="8">0</span> · 4 Certs</div>
+          <div class="stat-lbl"><span data-i18n="stat_certs">FA · PFSA · FP Academy</span> · <span class="mono muted" id="ghLastSync">Synced</span></div>
         </div>
       </div>
     </section>
-
-    <!-- KINETIC TELEMETRY TICKER MARQUEE -->
-    <div class="ticker-bar" aria-hidden="true">
-      <div class="ticker-track mono">
-        <div class="ticker-group">
-          <span><i class="t-dot cyan-d"></i> SQL SERVER &amp; T-SQL</span>
-          <span><i class="t-dot violet-d"></i> PYTHON · K-MEANS · RFM</span>
-          <span><i class="t-dot cyan-d"></i> POWER BI &amp; 17 DAX MEASURES</span>
-          <span><i class="t-dot emerald-d"></i> WHOSCORED / OPTA EVENT DATA</span>
-          <span><i class="t-dot emerald-d"></i> xG · xT · xGCHAIN · PPDA</span>
-          <span><i class="t-dot violet-d"></i> POWER QUERY &amp; STAR SCHEMA</span>
-          <span><i class="t-dot cyan-d"></i> COHORT &amp; MARKET BASKET (LIFT &gt; 90x)</span>
-          <span><i class="t-dot emerald-d"></i> AUTOMATED PDF &amp; 8 MATCH POSTERS</span>
-        </div>
-        <div class="ticker-group">
-          <span><i class="t-dot cyan-d"></i> SQL SERVER &amp; T-SQL</span>
-          <span><i class="t-dot violet-d"></i> PYTHON · K-MEANS · RFM</span>
-          <span><i class="t-dot cyan-d"></i> POWER BI &amp; 17 DAX MEASURES</span>
-          <span><i class="t-dot emerald-d"></i> WHOSCORED / OPTA EVENT DATA</span>
-          <span><i class="t-dot emerald-d"></i> xG · xT · xGCHAIN · PPDA</span>
-          <span><i class="t-dot violet-d"></i> POWER QUERY &amp; STAR SCHEMA</span>
-          <span><i class="t-dot cyan-d"></i> COHORT &amp; MARKET BASKET (LIFT &gt; 90x)</span>
-          <span><i class="t-dot emerald-d"></i> AUTOMATED PDF &amp; 8 MATCH POSTERS</span>
-        </div>
-      </div>
-    </div>
 
     <!-- =====================================================
-         TRACK 01: BUSINESS DATA, BI & MACHINE LEARNING HUB
+         TRACK 01: BUSINESS DATA, BI & MACHINE LEARNING
          ===================================================== -->
     <section class="section track-zone track-data-zone reveal" id="data-track" data-zone="data">
       <div class="container">
         <div class="track-banner data-banner glass">
           <div class="tb-left">
-            <span class="tb-pill mono cyan-pill">TRACK 01 · BUSINESS DATA, BI &amp; ML</span>
+            <span class="tb-pill mono cyan-pill">01 · BUSINESS DATA, BI &amp; MACHINE LEARNING</span>
             <h2 class="section-title" data-i18n="data_zone_title">Business Intelligence, SQL &amp; Machine Learning</h2>
             <p class="section-desc" data-i18n="data_zone_desc">
-              End-to-end corporate &amp; archival analytics: relational SQL databases, star-schema modeling, Python segmentation &amp; retention models, and live interactive Power BI executive dashboards.
+              Production data warehousing, live Power BI &amp; Excel simulators, and leak-free machine learning built on real corporate datasets.
             </p>
           </div>
           <div class="tb-actions">
-            <a href="cv/Mostafa_Saad_Data_Analyst_CV.pdf" download class="btn btn-sm btn-primary mono" data-i18n="cv_data_btn">⬇ Data Analyst CV (PDF)</a>
-            <button class="btn btn-sm btn-ghost copy-track-link mono" data-copy-track="data" type="button" data-i18n="copy_data_url">🔗 Copy Data-Only Link</button>
+            <a href="cv/Mostafa_Saad_Data_Analyst_CV.pdf" download class="btn btn-sm btn-primary mono" data-i18n="cv_data_btn">⬇ Data Analyst CV</a>
+            <button class="btn btn-sm btn-ghost copy-track-link mono" data-copy-track="data" type="button" data-i18n="copy_data_url">🔗 Copy Track Link</button>
           </div>
         </div>
 
-        <!-- Track 1 Core Capabilities -->
-        <div class="mini-pillars">
-          <div class="pillar-pill glass">
-            <span class="mono cyan">01 · SQL &amp; Modeling</span>
-            <p data-i18n="dp_1">T-SQL window functions, CTEs, Star Schema views, and point-in-time profitability auditing.</p>
-          </div>
-          <div class="pillar-pill glass">
-            <span class="mono violet">02 · Python &amp; ML</span>
-            <p data-i18n="dp_2">K-Means RFM clustering, cohort retention heatmaps, market basket lift, and automated QA scripts.</p>
-          </div>
-          <div class="pillar-pill glass">
-            <span class="mono cyan">03 · Power BI &amp; Excel</span>
-            <p data-i18n="dp_3">PBIP source-controlled dashboards, DAX time intelligence, Power Query ETL, and Excel workshops.</p>
-          </div>
-        </div>
-
-        <!-- Track 1 Flagship Projects -->
-        <div class="projects-grid">
-          <!-- DATA SCIENCE FLAGSHIP: 1.067M-Row UK Retail Multi-Model CLV & Market Basket Engine -->
-          <article class="project-card glass tilt-card featured-repo" data-cat="analytics" style="grid-column: 1 / -1;">
-            <div class="project-viz viz-violet">
-              <div class="repo-top-row">
-                <span class="proj-cat mono">DATA SCIENCE FLAGSHIP · MULTI-SHEET EXCEL + SQL + 5 ML ENGINES</span>
-                <span class="star-badge mono">1,067,371 ROWS · 0.7979 AUC · 8-SHEET EXCEL</span>
+        <!-- Clean 2-Column Scannable Project Cards (Top 4 Visible + 3 Expandable) -->
+        <div class="projects-grid" id="bizProjectsGrid">
+          <!-- 1. Corporate FP&A Power BI + SQL Server -->
+          <article class="project-card glass" data-cat="analytics">
+            <button class="card-media lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/corporate-fpa-financial-intelligence/main/outputs/figures/06_actual_vs_plan_variance_bridge.png" data-cap="Corporate FP&A — 12 Audited SEC EDGAR Giants ($3.01T Rev, 6-Page Power BI PBIP + SQL Server)">
+              <img src="https://raw.githubusercontent.com/mostafasaad91/corporate-fpa-financial-intelligence/main/outputs/figures/06_actual_vs_plan_variance_bridge.png" alt="Corporate FP&A Power BI Waterfall Bridge" loading="lazy" />
+              <span class="media-tag mono">POWER BI PBIP · SQL SERVER</span>
+              <span class="zoom-pill mono">🔍</span>
+            </button>
+            <div class="project-body">
+              <h3 data-i18n="fpa_title">Corporate FP&amp;A — Executive P&amp;L, Cash Flow &amp; Margin Suite</h3>
+              <p data-i18n="fpa_desc">
+                6-page CFO Power BI suite (34 DAX, What-If margin simulator) backed by a SQL Server Star Schema over 10 years of audited SEC filings ($3.01T revenue).
+              </p>
+              <div class="kpi-pills mono">
+                <span>$3.01T SEC 10-K</span>
+                <span>6-Page Power BI</span>
+                <span>34 DAX + What-If</span>
               </div>
-              <button class="proj-chart-preview lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/uk-retail-clv-survival-engine/main/outputs/figures/04_clv_regression_decile_lift.png" data-cap="1.067M-Row UK Retail CLV Engine — Top 20% Predicted VIPs Capture 73.22% of Actual Next-90-Day Revenue">
-                <img src="https://raw.githubusercontent.com/mostafasaad91/uk-retail-clv-survival-engine/main/outputs/figures/04_clv_regression_decile_lift.png" alt="1.067M-Row Retail Two-Stage CLV Decile Lift" loading="lazy" style="height:170px;object-fit:contain;background:#000;" />
-                <span class="zoom-pill mono">🔍 ZOOM</span>
-              </button>
-              <div class="proj-metric mono">2 EXCEL SHEETS · £17.07M GMV · 73.22% TOP-20% CLV · 89.4% SURVIVAL · 31.6x SVD BASKET · 8 AMOLED CHARTS</div>
+              <div class="card-actions">
+                <a href="https://app.powerbi.com/view?r=eyJrIjoiMjFjMTllYzQtZDcyYi00MGJlLTlmZGYtMTg4NmY5YzdlNDBjIiwidCI6ImI3YTMxZDI1LWYyMzMtNGM4ZC05ODM0LTdiMjVlZDVlMWU4YSIsImMiOjh9" target="_blank" rel="noopener" class="btn btn-sm btn-primary mono">▶ Live Power BI ↗</a>
+                <button class="btn btn-sm btn-ghost open-modal" data-project="10" type="button" data-i18n="proj_details">Case Study &amp; Code →</button>
+              </div>
             </div>
+          </article>
+
+          <!-- 2. UK Retail 1.067M CLV & Survival Engine -->
+          <article class="project-card glass" data-cat="analytics">
+            <button class="card-media lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/uk-retail-clv-survival-engine/main/outputs/figures/04_clv_regression_decile_lift.png" data-cap="1.067M-Row UK Retail CLV Engine — Top 20% Predicted VIPs Capture 73.22% of Actual Next-90-Day Revenue">
+              <img src="https://raw.githubusercontent.com/mostafasaad91/uk-retail-clv-survival-engine/main/outputs/figures/04_clv_regression_decile_lift.png" alt="UK Retail CLV Decile Lift" loading="lazy" />
+              <span class="media-tag mono">1.067M ROWS · CLV &amp; SURVIVAL</span>
+              <span class="zoom-pill mono">🔍</span>
+            </button>
             <div class="project-body">
               <h3 data-i18n="retail_title">UK Retail — CLV Prediction, Survival &amp; Market Basket Engine</h3>
               <p data-i18n="retail_desc">
-                Production Data Science powerhouse built on the official 1,067,371-row multi-sheet UCI Online Retail II Excel dataset: zero-fan-out SQLite Star Schema (9 views, £17.07M GMV), out-of-time Two-Stage CLV (Stacking Ensemble 0.7979 Test AUC; Top 20% VIPs = 73.22% of actual 90d revenue; TreeSHAP), Kaplan-Meier survival (89.4% vs 25.2% M12), Isolation Forest anomaly audit (67.3% of canceled value in 2% accounts), 20D TruncatedSVD market basket (31.63x lift), LightGBM weekly forecast (13.78% MAPE), 8 AMOLED figures, and an 8-sheet live-formula Excel workbook (100+ formulas).
+                Multi-sheet Excel (1.067M rows) to SQLite Star Schema (£17.07M GMV), Stacking CLV, Kaplan-Meier survival, SVD bundles, and an 8-sheet live Excel workbook.
               </p>
-              <div class="chip-row small">
-                <span class="tech-chip">Multi-Sheet Excel (8 Tabs)</span>
-                <span class="tech-chip">SQLite Star Schema</span>
-                <span class="tech-chip">Two-Stage CLV + Stacking</span>
-                <span class="tech-chip">TreeSHAP &amp; Survival</span>
-                <span class="tech-chip">Isolation Forest &amp; SVD</span>
+              <div class="kpi-pills mono">
+                <span>0.798 Stacking AUC</span>
+                <span>73.2% VIP Capture</span>
+                <span>8-Sheet Excel</span>
               </div>
-              <div class="project-links multi-links">
-                <a href="https://mostafasaad91.github.io/uk-retail-clv-survival-engine/" target="_blank" rel="noopener" class="repo-link live-bi mono">▶ Live Dashboard ↗</a>
-                <a href="https://github.com/mostafasaad91/uk-retail-clv-survival-engine" target="_blank" rel="noopener" class="repo-link mono">GitHub Repo ↗</a>
-                <a href="https://github.com/mostafasaad91/uk-retail-clv-survival-engine/raw/main/outputs/Retail_1M_DataScience_Executive_Workbook.xlsx" target="_blank" rel="noopener" class="repo-link mono">⬇ 8-Sheet Excel (.xlsx)</a>
-                <a href="https://github.com/mostafasaad91/uk-retail-clv-survival-engine/blob/main/docs/PROJECT_STORY.md" target="_blank" rel="noopener" class="repo-link mono">Story (EN/AR) ↗</a>
-                <button class="text-link open-modal" data-project="9" type="button" data-i18n="proj_details">Case Study →</button>
+              <div class="card-actions">
+                <a href="https://mostafasaad91.github.io/uk-retail-clv-survival-engine/" target="_blank" rel="noopener" class="btn btn-sm btn-primary mono">▶ Live Web App ↗</a>
+                <button class="btn btn-sm btn-ghost open-modal" data-project="9" type="button" data-i18n="proj_details">Case Study &amp; Code →</button>
               </div>
             </div>
           </article>
 
-          <!-- FULL-STACK MASTERPIECE: Olist E-Commerce (SQL + Excel + Python + Data Science) -->
-          <article class="project-card glass tilt-card featured-repo" data-cat="analytics" style="grid-column: 1 / -1;">
-            <div class="project-viz viz-cyan">
-              <div class="repo-top-row">
-                <span class="proj-cat mono">FULL-STACK FLAGSHIP · SQL + EXCEL + PYTHON + DATA SCIENCE</span>
-                <span class="star-badge mono">99,441 ORDERS · 3.50% MAPE · 6-SHEET EXCEL</span>
-              </div>
-              <button class="proj-chart-preview lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/olist-supply-chain-sla-forecasting/main/outputs/figures/01_supply_chain_sla_impact.png" data-cap="Olist Full-Stack Analytics — Supply-Chain SLA Breach vs Bad Reviews (5.88x Relative Risk across 95,824 Real Orders)">
-                <img src="https://raw.githubusercontent.com/mostafasaad91/olist-supply-chain-sla-forecasting/main/outputs/figures/01_supply_chain_sla_impact.png" alt="Olist Full-Stack Supply Chain SLA Impact" loading="lazy" style="height:170px;object-fit:contain;background:#000;" />
-                <span class="zoom-pill mono">🔍 ZOOM</span>
-              </button>
-              <div class="proj-metric mono">8 RELATIONAL TABLES · R$15.29M GMV · LIGHTGBM +45.4% ROI · LIVE WHAT-IF EXCEL WORKBOOK</div>
-            </div>
+          <!-- 3. Olist Supply Chain & GMV Forecasting -->
+          <article class="project-card glass" data-cat="analytics">
+            <button class="card-media lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/olist-supply-chain-sla-forecasting/main/outputs/figures/01_supply_chain_sla_impact.png" data-cap="Olist Supply Chain — SLA Breach vs Bad Reviews (5.88x Relative Risk across 95,824 Orders)">
+              <img src="https://raw.githubusercontent.com/mostafasaad91/olist-supply-chain-sla-forecasting/main/outputs/figures/01_supply_chain_sla_impact.png" alt="Olist Supply Chain SLA Impact" loading="lazy" />
+              <span class="media-tag mono">SQL · EXCEL · LIGHTGBM</span>
+              <span class="zoom-pill mono">🔍</span>
+            </button>
             <div class="project-body">
-              <h3 data-i18n="olist_title">Olist Supply Chain — SLA Risk, GMV Forecasting & BI Platform</h3>
+              <h3 data-i18n="olist_title">Olist Supply Chain — SLA Risk, GMV Forecasting &amp; BI</h3>
               <p data-i18n="olist_desc">
-                All-in-one enterprise analytics stack across 99,441 real Brazilian orders (8 relational tables): zero-fan-out SQLite Star Schema, Python statistical testing (5.88x late-delivery bad-review risk), LightGBM + SHAP (+45.4% CS recovery ROI), 3.50% MAPE GMV forecasting, and a 6-sheet formula-driven Executive Excel Dashboard &amp; What-If SLA Simulator.
+                End-to-end analytics across 99,441 Brazilian orders: zero-fan-out SQL Star Schema, LightGBM SLA risk (+45.4% ROI), 3.50% MAPE forecast, and 6-sheet Excel simulator.
               </p>
-              <div class="chip-row small">
-                <span class="tech-chip">SQL Star Schema</span>
-                <span class="tech-chip">Excel Dashboard &amp; What-If</span>
-                <span class="tech-chip">Python Stats &amp; EDA</span>
-                <span class="tech-chip">LightGBM + SHAP</span>
-                <span class="tech-chip">Time-Series Forecast</span>
+              <div class="kpi-pills mono">
+                <span>99.4K Orders</span>
+                <span>5.88x SLA Risk</span>
+                <span>3.50% MAPE</span>
               </div>
-              <div class="project-links multi-links">
-                <a href="https://mostafasaad91.github.io/olist-supply-chain-sla-forecasting/" target="_blank" rel="noopener" class="repo-link live-bi mono">▶ Live Dashboard ↗</a>
-                <a href="https://github.com/mostafasaad91/olist-supply-chain-sla-forecasting" target="_blank" rel="noopener" class="repo-link mono">GitHub Repo ↗</a>
-                <a href="https://github.com/mostafasaad91/olist-supply-chain-sla-forecasting/raw/main/outputs/Olist_Executive_Analytics_Workbook.xlsx" target="_blank" rel="noopener" class="repo-link mono">⬇ Excel (.xlsx)</a>
-                <a href="https://github.com/mostafasaad91/olist-supply-chain-sla-forecasting/blob/main/docs/PROJECT_STORY.md" target="_blank" rel="noopener" class="repo-link mono">Story (EN/AR) ↗</a>
-                <button class="text-link open-modal" data-project="8" type="button" data-i18n="proj_details">Case Study →</button>
+              <div class="card-actions">
+                <a href="https://mostafasaad91.github.io/olist-supply-chain-sla-forecasting/" target="_blank" rel="noopener" class="btn btn-sm btn-primary mono">▶ Live Web App ↗</a>
+                <button class="btn btn-sm btn-ghost open-modal" data-project="8" type="button" data-i18n="proj_details">Case Study &amp; Code →</button>
               </div>
             </div>
           </article>
 
-          <!-- POWER BI + SQL SERVER FLAGSHIP: Corporate FP&A Financial Intelligence -->
-          <article class="project-card glass tilt-card featured-repo" data-cat="analytics">
-            <div class="project-viz viz-cyan">
-              <div class="repo-top-row">
-                <span class="proj-cat mono">POWER BI PBIP + SQL SERVER · CORPORATE FP&amp;A</span>
-                <span class="star-badge mono">$3.01T REV · 6 PAGES · 34 DAX</span>
-              </div>
-              <button class="proj-chart-preview lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/corporate-fpa-financial-intelligence/main/outputs/figures/06_actual_vs_plan_variance_bridge.png" data-cap="Corporate FP&A Financial Intelligence — 12 Audited SEC EDGAR Giants ($3.01T Rev, 6-Page Power BI PBIP + SQL Server)">
-                <img src="https://raw.githubusercontent.com/mostafasaad91/corporate-fpa-financial-intelligence/main/outputs/figures/06_actual_vs_plan_variance_bridge.png" alt="Corporate FP&A Net Income Waterfall Bridge and Actual vs Plan" loading="lazy" />
-                <span class="zoom-pill mono">🔍 ZOOM</span>
-              </button>
-              <div class="proj-metric mono">12 SEC 10-K GIANTS · 10 YRS · $432.9B FCF · WHAT-IF MARGIN SIM</div>
-            </div>
+          <!-- 4. AdventureWorks Enterprise SQL & Power BI -->
+          <article class="project-card glass" data-cat="analytics">
+            <button class="card-media lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/01_executive_overview.png" data-cap="AdventureWorks 2022 — 6-Page Executive Power BI Dashboard ($110M OLTP Database)">
+              <img src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/01_executive_overview.png" alt="AdventureWorks Power BI Executive Overview" loading="lazy" />
+              <span class="media-tag mono" id="awStarsBadge">★ 1 · T-SQL → PYTHON → BI</span>
+              <span class="zoom-pill mono">🔍</span>
+            </button>
             <div class="project-body">
-              <h3 data-i18n="fpa_title">Corporate FP&amp;A — Executive P&amp;L, Cash Flow &amp; Margin Intelligence (Power BI)</h3>
-              <p data-i18n="fpa_desc">
-                Boardroom CFO Power BI suite (6-page PBIP + TMDL, 54 visuals, 34 DAX measures, What-If margin simulator &amp; AMOLED theme) powered by SQL Server Star Schema on 10 years of official audited SEC EDGAR XBRL filings across 12 global giants ($3.01T FY24 revenue, +55% Hyperscaler AI CapEx surge to $217.3B, DuPont ROE &amp; P&amp;L Waterfall Bridge).
-              </p>
-              <div class="chip-row small">
-                <span class="tech-chip">Power BI (PBIP · TMDL)</span>
-                <span class="tech-chip">SQL Server Star Schema</span>
-                <span class="tech-chip">34 DAX + What-If</span>
-                <span class="tech-chip">SEC EDGAR XBRL</span>
-                <span class="tech-chip">P&amp;L &amp; DuPont ROE</span>
-              </div>
-              <div class="project-links multi-links">
-                <a href="https://app.powerbi.com/view?r=eyJrIjoiMjFjMTllYzQtZDcyYi00MGJlLTlmZGYtMTg4NmY5YzdlNDBjIiwidCI6ImI3YTMxZDI1LWYyMzMtNGM4ZC05ODM0LTdiMjVlZDVlMWU4YSIsImMiOjh9" target="_blank" rel="noopener" class="repo-link live-bi mono">▶ Live Power BI ↗</a>
-                <a href="https://github.com/mostafasaad91/corporate-fpa-financial-intelligence" target="_blank" rel="noopener" class="repo-link mono">GitHub &amp; PBIP ↗</a>
-                <a href="https://github.com/mostafasaad91/corporate-fpa-financial-intelligence/blob/main/docs/PROJECT_STORY.md" target="_blank" rel="noopener" class="repo-link mono">Story (EN/AR) ↗</a>
-                <button class="text-link open-modal" data-project="10" type="button" data-i18n="proj_details">Case Study →</button>
-              </div>
-            </div>
-          </article>
-
-          <!-- GITHUB REPO 1: AdventureWorks 2022 -->
-          <article class="project-card glass tilt-card featured-repo" data-cat="analytics">
-            <div class="project-viz viz-cyan">
-              <div class="repo-top-row">
-                <span class="proj-cat mono">GITHUB REPO · SQL → PYTHON → POWER BI</span>
-                <span class="star-badge mono" id="awStarsBadge">★ 1 · LIVE BI</span>
-              </div>
-              <svg class="mini-graph" viewBox="0 0 280 90" fill="none">
-                <rect class="wave-bar b1" x="20" y="48" width="24" height="34" rx="4" fill="#00E5FF" opacity="0.5"/>
-                <rect class="wave-bar b2" x="58" y="34" width="24" height="48" rx="4" fill="#00E5FF" opacity="0.68"/>
-                <rect class="wave-bar b3" x="96" y="40" width="24" height="42" rx="4" fill="#8B5CF6" opacity="0.72"/>
-                <rect class="wave-bar b4" x="134" y="20" width="24" height="62" rx="4" fill="#00E5FF" opacity="0.88"/>
-                <rect class="wave-bar b5" x="172" y="28" width="24" height="54" rx="4" fill="#8B5CF6" opacity="0.85"/>
-                <rect class="wave-bar b6" x="210" y="12" width="24" height="70" rx="4" fill="#00E5FF"/>
-              </svg>
-              <div class="proj-metric mono">$110M DATASET · 72 TABLES · K-MEANS (k=4) · LIFT &gt; 90x</div>
-            </div>
-            <div class="project-body">
-              <h3 data-i18n="aw_title">AdventureWorks — Enterprise SQL, RFM & Power BI Analytics</h3>
+              <h3 data-i18n="aw_title">AdventureWorks — Enterprise SQL, RFM &amp; Power BI Analytics</h3>
               <p data-i18n="aw_desc">
-                Complete SQL Server → Python (`pyodbc` live DB write-back) → 6-page Power BI investigation answering 17 business questions: point-in-time profit margins, K-Means RFM clustering, cohort retention (~345d window), and market-basket cross-sell bundles.
+                SQL Server ($110M, 72 tables) connected via pyodbc for K-Means RFM DB write-back, point-in-time margins, &gt;90x basket lift, and a 6-page Power BI report.
               </p>
-              <div class="chip-row small">
-                <span class="tech-chip">SQL Server (T-SQL)</span>
-                <span class="tech-chip">Python · K-Means</span>
-                <span class="tech-chip">RFM &amp; Cohorts</span>
-                <span class="tech-chip">Power BI (PBIP)</span>
-                <span class="tech-chip">17 DAX Measures</span>
+              <div class="kpi-pills mono">
+                <span>$110M · 72 Tables</span>
+                <span>K-Means DB Sync</span>
+                <span>&gt;90x Basket Lift</span>
               </div>
-              <div class="project-links multi-links">
-                <a href="https://github.com/mostafasaad91/adventure-works-sales-analytics" target="_blank" rel="noopener" class="repo-link mono">GitHub Repo ↗</a>
-                <a href="https://app.powerbi.com/view?r=eyJrIjoiODk5NTM5YjQtMTk4Ny00NGU2LWFiMzUtYTg1N2YwZDUyYWU4IiwidCI6ImI3YTMxZDI1LWYyMzMtNGM4ZC05ODM0LTdiMjVlZDVlMWU4YSIsImMiOjh9" target="_blank" rel="noopener" class="repo-link live-bi mono">Live Power BI ↗</a>
-                <button class="text-link open-modal" data-project="0" type="button" data-i18n="proj_details">Case Study →</button>
+              <div class="card-actions">
+                <a href="https://app.powerbi.com/view?r=eyJrIjoiODk5NTM5YjQtMTk4Ny00NGU2LWFiMzUtYTg1N2YwZDUyYWU4IiwidCI6ImI3YTMxZDI1LWYyMzMtNGM4ZC05ODM0LTdiMjVlZDVlMWU4YSIsImMiOjh9" target="_blank" rel="noopener" class="btn btn-sm btn-primary mono">▶ Live Power BI ↗</a>
+                <button class="btn btn-sm btn-ghost open-modal" data-project="0" type="button" data-i18n="proj_details">Case Study &amp; Code →</button>
               </div>
             </div>
           </article>
 
-          <!-- NEW GITHUB REPO: Telco Churn Explainable ML -->
-          <article class="project-card glass tilt-card featured-repo" data-cat="analytics">
-            <div class="project-viz viz-cyan">
-              <div class="repo-top-row">
-                <span class="proj-cat mono">NEW GITHUB REPO · SQLITE → XGBOOST → SHAP → ROI</span>
-                <span class="star-badge mono">ROC-AUC 0.848 · +27.2% ROI</span>
-              </div>
-              <button class="proj-chart-preview lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/telco-churn-retention-roi/main/outputs/figures/02_model_benchmark_calibration.png" data-cap="Telco Churn Explainable ML — Benchmark, Calibration & 95% CI (7,043 IBM Telco Clients)">
-                <img src="https://raw.githubusercontent.com/mostafasaad91/telco-churn-retention-roi/main/outputs/figures/02_model_benchmark_calibration.png" alt="Telco Churn XGBoost Calibration Benchmark" loading="lazy" />
-                <span class="zoom-pill mono">🔍 ZOOM</span>
-              </button>
-              <div class="proj-metric mono">7,043 REAL CLIENTS · BRIER 0.135 · $40.5K TEST PROFIT</div>
-            </div>
-            <div class="project-body">
-              <h3 data-i18n="telco_title">Telco Churn — Predictive Modeling &amp; Retention ROI Optimization</h3>
-              <p data-i18n="telco_desc">
-                End-to-end zero-leakage churn pipeline on 7,043 IBM Telco clients: SQLite data mart, 5-model benchmark (XGBoost 0.848 Test AUC, Brier 0.135), profit-curve threshold optimization (+27.2% net retention lift), SHAP drivers, and automated QA tests.
-              </p>
-              <div class="chip-row small">
-                <span class="tech-chip">SQLite SQL</span>
-                <span class="tech-chip">XGBoost · LightGBM</span>
-                <span class="tech-chip">SHAP Explainability</span>
-                <span class="tech-chip">ROI Optimization</span>
-              </div>
-              <div class="project-links multi-links">
-                <a href="https://github.com/mostafasaad91/telco-churn-retention-roi" target="_blank" rel="noopener" class="repo-link mono">GitHub Repo ↗</a>
-                <a href="https://github.com/mostafasaad91/telco-churn-retention-roi/blob/main/docs/PROJECT_STORY.md" target="_blank" rel="noopener" class="repo-link mono">Story (EN/AR) ↗</a>
-                <button class="text-link open-modal" data-project="4" type="button" data-i18n="proj_details">Case Study →</button>
-              </div>
-            </div>
-          </article>
-
-          <!-- NEW GITHUB REPO: FinTech Credit Risk Scorecard -->
-          <article class="project-card glass tilt-card featured-repo" data-cat="analytics">
-            <div class="project-viz viz-violet">
-              <div class="repo-top-row">
-                <span class="proj-cat mono">NEW GITHUB REPO · FINTECH CREDIT RISK &amp; BASEL III</span>
-                <span class="star-badge mono">KS 0.429 · GINI 0.564</span>
-              </div>
-              <button class="proj-chart-preview lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/fintech-credit-risk-scorecard/main/outputs/figures/02_scorecard_roc_ks.png" data-cap="FinTech Credit Risk Scorecard — ROC, KS Statistic & PD Calibration (30,000 Real Bank Clients)">
-                <img src="https://raw.githubusercontent.com/mostafasaad91/fintech-credit-risk-scorecard/main/outputs/figures/02_scorecard_roc_ks.png" alt="FinTech Credit Risk Scorecard ROC and KS" loading="lazy" />
-                <span class="zoom-pill mono">🔍 ZOOM</span>
-              </button>
-              <div class="proj-metric mono">30,000 BANK CLIENTS · 300-850 SCORE · NT$29.6M BASEL EL</div>
-            </div>
+          <!-- 5. FinTech Credit Risk Scorecard (Expandable) -->
+          <article class="project-card glass extra-card" data-extra-group="biz" data-cat="analytics">
+            <button class="card-media lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/fintech-credit-risk-scorecard/main/outputs/figures/02_scorecard_roc_ks.png" data-cap="FinTech Credit Risk Scorecard — KS 0.429 & Gini 0.564 (30,000 UCI Bank Clients)">
+              <img src="https://raw.githubusercontent.com/mostafasaad91/fintech-credit-risk-scorecard/main/outputs/figures/02_scorecard_roc_ks.png" alt="FinTech Credit Risk Scorecard" loading="lazy" />
+              <span class="media-tag mono">FINTECH · BASEL III</span>
+              <span class="zoom-pill mono">🔍</span>
+            </button>
             <div class="project-body">
               <h3 data-i18n="credit_title">FinTech Credit Risk — Basel III Scorecard &amp; Expected Loss</h3>
               <p data-i18n="credit_desc">
-                Banking-grade credit scoring across 30,000 UCI bank clients: SQL QA cleaning of 399 undocumented codes, train-only WoE/IV audit, LightGBM scorecard (KS 0.429, Brier 0.134), 300–850 credit score tiering, Basel Expected Loss (LGD 45%), and age fairness audit.
+                Credit scoring across 30,000 bank clients: SQL QA cleaning, WoE/IV audit, LightGBM 300–850 scorecard (KS 0.429), and NT$29.6M Basel Expected Loss.
               </p>
-              <div class="chip-row small">
-                <span class="tech-chip">Credit Risk · IV/WoE</span>
-                <span class="tech-chip">LightGBM · KS/Gini</span>
-                <span class="tech-chip">Basel Expected Loss</span>
-                <span class="tech-chip">SHAP · SQLite</span>
+              <div class="kpi-pills mono">
+                <span>30K Clients</span>
+                <span>KS 0.429 · Gini 0.56</span>
+                <span>Basel III EL</span>
               </div>
-              <div class="project-links multi-links">
-                <a href="https://github.com/mostafasaad91/fintech-credit-risk-scorecard" target="_blank" rel="noopener" class="repo-link mono">GitHub Repo ↗</a>
-                <a href="https://github.com/mostafasaad91/fintech-credit-risk-scorecard/blob/main/docs/PROJECT_STORY.md" target="_blank" rel="noopener" class="repo-link mono">Story (EN/AR) ↗</a>
-                <button class="text-link open-modal" data-project="5" type="button" data-i18n="proj_details">Case Study →</button>
+              <div class="card-actions">
+                <a href="https://github.com/mostafasaad91/fintech-credit-risk-scorecard" target="_blank" rel="noopener" class="btn btn-sm btn-ghost mono">GitHub Repo ↗</a>
+                <button class="btn btn-sm btn-ghost open-modal" data-project="5" type="button" data-i18n="proj_details">Case Study &amp; Code →</button>
               </div>
             </div>
           </article>
 
-          <!-- Cultural Heritage & Research Data Systems -->
-          <article class="project-card glass tilt-card" data-cat="analytics">
-            <div class="project-viz viz-violet">
-              <div class="repo-top-row">
-                <span class="proj-cat mono">ENTERPRISE &amp; ARCHIVAL DATA QA</span>
-                <span class="star-badge mono">NADIM · DAFTAR AHWAL</span>
+          <!-- 6. Telco Churn Retention ROI (Expandable) -->
+          <article class="project-card glass extra-card" data-extra-group="biz" data-cat="analytics">
+            <button class="card-media lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/telco-churn-retention-roi/main/outputs/figures/02_model_benchmark_calibration.png" data-cap="Telco Churn Explainable ML — XGBoost 0.848 AUC & +27.2% Retention ROI">
+              <img src="https://raw.githubusercontent.com/mostafasaad91/telco-churn-retention-roi/main/outputs/figures/02_model_benchmark_calibration.png" alt="Telco Churn Calibration" loading="lazy" />
+              <span class="media-tag mono">XGBOOST · SHAP · ROI</span>
+              <span class="zoom-pill mono">🔍</span>
+            </button>
+            <div class="project-body">
+              <h3 data-i18n="telco_title">Telco Churn — Predictive Modeling &amp; Retention ROI</h3>
+              <p data-i18n="telco_desc">
+                Zero-leakage churn pipeline on 7,043 subscribers: 5-model benchmark (XGBoost 0.848 AUC), profit-curve threshold optimization (+27.2% ROI), and SHAP action lists.
+              </p>
+              <div class="kpi-pills mono">
+                <span>0.848 Test AUC</span>
+                <span>+27.2% Net ROI</span>
+                <span>Brier 0.135</span>
               </div>
+              <div class="card-actions">
+                <a href="https://github.com/mostafasaad91/telco-churn-retention-roi" target="_blank" rel="noopener" class="btn btn-sm btn-ghost mono">GitHub Repo ↗</a>
+                <button class="btn btn-sm btn-ghost open-modal" data-project="4" type="button" data-i18n="proj_details">Case Study &amp; Code →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Archival & Research Data Systems (Expandable) -->
+          <article class="project-card glass extra-card" data-extra-group="biz" data-cat="analytics">
+            <div class="card-media svg-media">
+              <span class="media-tag mono">NADIM · DAFTAR AHWAL</span>
               <svg class="mini-graph" viewBox="0 0 280 90" fill="none">
-                <path class="dash-flow" d="M14 62 L58 54 L102 60 L146 36 L190 42 L234 22 L268 16" stroke="#A78BFA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="8 6"/>
-                <circle cx="146" cy="36" r="4" fill="#00E5FF" class="svg-pulse"/>
-                <circle cx="234" cy="22" r="4" fill="#A78BFA" class="svg-pulse"/>
-                <circle cx="268" cy="16" r="4.5" fill="#10B981" class="svg-pulse"/>
-                <circle r="4" fill="#00E5FF">
-                  <animateMotion dur="3.2s" repeatCount="indefinite" path="M14 62 L58 54 L102 60 L146 36 L190 42 L234 22 L268 16"/>
-                </circle>
+                <path d="M14 64 L64 52 L112 58 L160 34 L212 40 L264 18" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+                <circle cx="160" cy="34" r="4" fill="#38BDF8"/>
+                <circle cx="264" cy="18" r="4.5" fill="#10B981"/>
               </svg>
-              <div class="proj-metric mono">7+ RESEARCH DATASETS · CODING SYSTEMS · TEAM LEAD</div>
             </div>
             <div class="project-body">
               <h3 data-i18n="arch_title">Archival &amp; Cultural Heritage Database Systems</h3>
               <p data-i18n="arch_desc">
-                Designed dataset coding taxonomies, automated cross-sheet ID reconciliation scripts, metadata validation workflows, and executive Power BI / Excel reporting while supervising data teams and delivering advanced Excel workshops.
+                Led 7+ institutional research datasets, designing coding taxonomies, automated Python/Power Query ID reconciliation, and executive BI reporting.
               </p>
-              <div class="chip-row small">
-                <span class="tech-chip">Metadata QA</span>
-                <span class="tech-chip">Python / Pandas</span>
-                <span class="tech-chip">Power Query</span>
-                <span class="tech-chip">Power BI</span>
-                <span class="tech-chip">Data Governance</span>
+              <div class="kpi-pills mono">
+                <span>7+ Datasets</span>
+                <span>Cross-DB QA</span>
+                <span>Team Lead</span>
               </div>
-              <div class="project-links multi-links">
-                <button class="text-link open-modal" data-project="1" type="button" data-i18n="proj_details">Case Study →</button>
+              <div class="card-actions">
+                <button class="btn btn-sm btn-ghost open-modal" data-project="1" type="button" data-i18n="proj_details">Case Study →</button>
               </div>
             </div>
           </article>
         </div>
 
-        <!-- LIVE INTERACTIVE POWER BI DASHBOARD EMBED (Corporate FP&A — 6 Pages · $3.01T SEC Audited) -->
-        <div class="pbi-embed-card glass" style="margin-bottom:1.8rem;">
-          <div class="pbi-head">
+        <div class="expand-row">
+          <button class="expand-projects-btn glass mono" data-expand-btn="biz" type="button">
+            <span data-i18n="show_more_biz">View All 7 Business Projects (+3) ↓</span>
+          </button>
+        </div>
+
+        <!-- UNIFIED TABBED BUSINESS INTERACTIVE SHOWCASE THEATER -->
+        <div class="showcase-theater glass" id="bizTheater">
+          <div class="theater-top">
             <div>
-              <span class="mono meta-tag">LIVE POWER BI EMBED · CORPORATE FP&amp;A ($3.01T AUDITED SEC 10-K)</span>
-              <h3 class="viz-title" data-i18n="fpa_live_title">6-Page Corporate FP&amp;A P&amp;L, Cash Flow &amp; What-If Power BI Suite (Live)</h3>
+              <span class="mono section-eyebrow" data-i18n="biz_theater_eyebrow">// INTERACTIVE WORKSPACE · SWITCH LIVE DASHBOARDS &amp; ML TOOLS</span>
+              <h3 class="theater-title" data-i18n="biz_theater_title">Live Business BI Dashboards &amp; Segmentation Playground</h3>
             </div>
-            <div class="pbi-actions">
-              <button class="btn btn-sm btn-primary" id="loadFpaPbiBtn" type="button" data-i18n="fpa_load_btn">▶ Load FP&amp;A Power BI</button>
-              <a href="https://app.powerbi.com/view?r=eyJrIjoiMjFjMTllYzQtZDcyYi00MGJlLTlmZGYtMTg4NmY5YzdlNDBjIiwidCI6ImI3YTMxZDI1LWYyMzMtNGM4ZC05ODM0LTdiMjVlZDVlMWU4YSIsImMiOjh9" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">Full Screen ↗</a>
-            </div>
-          </div>
-
-          <div class="pbi-stage" id="fpaPbiStage">
-            <div class="pbi-preview" id="fpaPbiPreview">
-              <img src="https://raw.githubusercontent.com/mostafasaad91/corporate-fpa-financial-intelligence/main/assets/social-preview.png" alt="Corporate FP&A Live 6-Page Power BI Dashboard" loading="lazy" />
-              <div class="pbi-overlay">
-                <button class="btn btn-primary btn-lg" id="loadFpaPbiOverlayBtn" type="button" data-i18n="fpa_launch">▶ Launch Live 6-Page Corporate FP&amp;A Power BI Suite</button>
-                <span class="mono pbi-sub">SQL Server Star Schema · 12 SEC EDGAR Giants · 34 DAX Measures · Dynamic P&amp;L Matrix · DuPont ROE · What-If Margin Simulator</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- LIVE INTERACTIVE 1.067M RETAIL DATA SCIENCE & CLV DASHBOARD EMBED -->
-        <div class="pbi-embed-card glass" style="margin-bottom:1.8rem;">
-          <div class="pbi-head">
-            <div>
-              <span class="mono meta-tag">LIVE DATA SCIENCE WEB APP · 1,067,371 MULTI-SHEET EXCEL ROWS</span>
-              <h3 class="viz-title" data-i18n="retail_live_title">4-Page UK Retail 1M+ CLV, Survival, Anomalies &amp; SVD Basket App (Live)</h3>
-            </div>
-            <div class="pbi-actions">
-              <button class="btn btn-sm btn-primary" id="loadRetailBtn" type="button" data-i18n="retail_load_btn">▶ Load 1M+ CLV Dashboard</button>
-              <a href="https://mostafasaad91.github.io/uk-retail-clv-survival-engine/" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">Full Screen ↗</a>
+            <div class="theater-tabs" role="tablist" aria-label="Business Live Dashboards">
+              <button class="th-tab active mono" data-theater="biz" data-pane="biz-fpa" type="button">FP&amp;A Power BI</button>
+              <button class="th-tab mono" data-theater="biz" data-pane="biz-aw" type="button">AdventureWorks BI</button>
+              <button class="th-tab mono" data-theater="biz" data-pane="biz-retail" type="button">UK Retail 1M+</button>
+              <button class="th-tab mono" data-theater="biz" data-pane="biz-olist" type="button">Olist Supply Chain</button>
+              <button class="th-tab mono" data-theater="biz" data-pane="biz-rfm" type="button">K-Means RFM Sim</button>
             </div>
           </div>
 
-          <div class="pbi-stage" id="retailLiveStage">
-            <div class="pbi-preview" id="retailLivePreview">
-              <img src="https://raw.githubusercontent.com/mostafasaad91/uk-retail-clv-survival-engine/main/assets/social-preview.png" alt="1.067M-Row UK Retail Live Multi-Model Data Science Dashboard" loading="lazy" />
-              <div class="pbi-overlay">
-                <button class="btn btn-primary btn-lg" id="loadRetailOverlayBtn" type="button" data-i18n="retail_launch">▶ Launch Live 4-Page 1.067M Retail Data Science App</button>
-                <span class="mono pbi-sub">£17.07M GMV · Stacking 0.7979 AUC · 73.22% Top-20% CLV · What-If Simulator · 118 Anomalies · 1,798 SVD Bundles</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- LIVE INTERACTIVE OLIST BI & ML DASHBOARD EMBED (4 Pages · Real 95,824 Orders) -->
-        <div class="pbi-embed-card glass" style="margin-bottom:1.8rem;">
-          <div class="pbi-head">
-            <div>
-              <span class="mono meta-tag">LIVE INTERACTIVE WEB APP · OLIST E-COMMERCE (95,824 ORDERS)</span>
-              <h3 class="viz-title" data-i18n="olist_live_title">4-Page Olist Executive BI, Forecast &amp; LightGBM Queue (Live)</h3>
-            </div>
-            <div class="pbi-actions">
-              <button class="btn btn-sm btn-primary" id="loadOlistBtn" type="button" data-i18n="olist_load_btn">▶ Load Olist Dashboard</button>
-              <a href="https://mostafasaad91.github.io/olist-supply-chain-sla-forecasting/" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">Full Screen ↗</a>
-            </div>
-          </div>
-
-          <div class="pbi-stage" id="olistLiveStage">
-            <div class="pbi-preview" id="olistLivePreview">
-              <img src="https://raw.githubusercontent.com/mostafasaad91/olist-supply-chain-sla-forecasting/main/assets/social-preview.png" alt="Olist E-Commerce Live Executive BI & ML Dashboard" loading="lazy" />
-              <div class="pbi-overlay">
-                <button class="btn btn-primary btn-lg" id="loadOlistOverlayBtn" type="button" data-i18n="olist_launch">▶ Launch Live 4-Page Olist BI &amp; ML Dashboard</button>
-                <span class="mono pbi-sub">R$15.29M GMV · 3.50% MAPE Ridge Forecast · What-If SLA Simulator · 27 States · 500-Order ML Queue</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- LIVE INTERACTIVE POWER BI DASHBOARD EMBED (AdventureWorks 2022) -->
-        <div class="pbi-embed-card glass">
-          <div class="pbi-head">
-            <div>
-              <span class="mono meta-tag">LIVE INTERACTIVE EMBED · ADVENTUREWORKS 2022</span>
-              <h3 class="viz-title" data-i18n="pbi_title">6-Page Executive Power BI Dashboard (Live)</h3>
-            </div>
-            <div class="pbi-actions">
-              <button class="btn btn-sm btn-primary" id="loadPbiBtn" type="button" data-i18n="pbi_load_btn">▶ Load Interactive Dashboard</button>
-              <a href="https://app.powerbi.com/view?r=eyJrIjoiODk5NTM5YjQtMTk4Ny00NGU2LWFiMzUtYTg1N2YwZDUyYWU4IiwidCI6ImI3YTMxZDI1LWYyMzMtNGM4ZC05ODM0LTdiMjVlZDVlMWU4YSIsImMiOjh9" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">Full Screen ↗</a>
-            </div>
-          </div>
-
-          <div class="pbi-stage" id="pbiStage">
-            <div class="pbi-preview" id="pbiPreview">
-              <img src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/01_executive_overview.png" alt="AdventureWorks 2022 Power BI Executive Overview" loading="lazy" />
-              <div class="pbi-overlay">
-                <button class="btn btn-primary btn-lg" id="loadPbiOverlayBtn" type="button" data-i18n="pbi_launch">▶ Launch Live 6-Page Power BI Report</button>
-                <span class="mono pbi-sub">Star Schema · 121K FactSales Rows · 17 DAX Measures · Python K-Means Segments</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- 6-Page Power BI Screenshot Gallery Strip (Click to Zoom) -->
-          <div class="pbi-thumbs-head mono" data-i18n="pbi_gallery_hint">ALL 6 DASHBOARD PAGES (CLICK ANY PAGE TO ZOOM):</div>
-          <div class="pbi-thumbs-grid">
-            <button class="thumb-card lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/01_executive_overview.png" data-cap="Page 01 · Executive Overview ($110M Revenue & YoY Growth)">
-              <img src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/01_executive_overview.png" alt="Executive Overview" loading="lazy" />
-              <span class="mono">01 · Executive Overview</span>
-            </button>
-            <button class="thumb-card lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/02_product_profitability.png" data-cap="Page 02 · Product Profitability & Point-in-Time Cost Margins">
-              <img src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/02_product_profitability.png" alt="Product Profitability" loading="lazy" />
-              <span class="mono">02 · Profitability</span>
-            </button>
-            <button class="thumb-card lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/03_customer_segments.png" data-cap="Page 03 · K-Means RFM Customer Segments (k=4)">
-              <img src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/03_customer_segments.png" alt="Customer Segments" loading="lazy" />
-              <span class="mono">03 · K-Means RFM</span>
-            </button>
-            <button class="thumb-card lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/04_territory_team.png" data-cap="Page 04 · Territory Growth & Sales Rep Quota Attainment">
-              <img src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/04_territory_team.png" alt="Territory & Team" loading="lazy" />
-              <span class="mono">04 · Territory &amp; Team</span>
-            </button>
-            <button class="thumb-card lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/05_customer_behavior.png" data-cap="Page 05 · Cohort Retention & Market Basket Affinity">
-              <img src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/05_customer_behavior.png" alt="Customer Behavior" loading="lazy" />
-              <span class="mono">05 · Cohorts &amp; Basket</span>
-            </button>
-            <button class="thumb-card lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/06_discounts_operations.png" data-cap="Page 06 · Discount Leakage, Scrap & Shipping Operations">
-              <img src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/06_discounts_operations.png" alt="Discounts & Operations" loading="lazy" />
-              <span class="mono">06 · Discounts &amp; Ops</span>
-            </button>
-          </div>
-        </div>
-
-        <!-- LIVE INTERACTIVE K-MEANS RFM CUSTOMER SEGMENTATION SIMULATOR (Track 1 ML Playground!) -->
-        <div class="sim-header-inline">
-          <span class="section-eyebrow mono" style="color:var(--cyan)" data-i18n="rfm_eyebrow">// INTERACTIVE BUSINESS ML PLAYGROUND</span>
-          <h3 class="sub-section-title" data-i18n="rfm_title">Live K-Means RFM Customer Segmentation Simulator</h3>
-          <p class="section-desc" data-i18n="rfm_desc">
-            Inspired by my AdventureWorks 2022 Python → SQL pipeline: adjust Recency, Frequency &amp; Monetary spend to watch K-Means (k=4) classify the customer on a live scatter plot with business actions and SQL write-back.
-          </p>
-        </div>
-
-        <div class="sim-wrapper rfm-wrapper glass" id="rfm-simulator">
-          <div class="rfm-plot-col">
-            <div class="sim-pitch-head">
-              <span class="mono" data-i18n="rfm_plot_hdr">LIVE K-MEANS CLUSTER MAP (k=4)</span>
-              <span class="mono coord-pill" id="rfmCoords">R: 28d · F: 6 · $4,200</span>
-            </div>
-            <div class="rfm-plot-box">
-              <svg id="rfmChart" viewBox="0 0 420 270" role="img" aria-label="Interactive K-Means RFM Cluster Scatter Plot"></svg>
-            </div>
-            <div class="preset-row">
-              <span class="mono preset-lbl" data-i18n="rfm_presets">PROFILES:</span>
-              <button class="preset-btn rfm-preset mono" data-rfm="vip" type="button">VIP Whale</button>
-              <button class="preset-btn rfm-preset mono" data-rfm="promising" type="button">New Promising</button>
-              <button class="preset-btn rfm-preset mono" data-rfm="risk" type="button">At Risk</button>
-              <button class="preset-btn rfm-preset mono" data-rfm="hibernating" type="button">Hibernating</button>
-            </div>
-          </div>
-
-          <div class="rfm-ctrl-col">
-            <div class="xg-readout">
+          <!-- Pane 1: Corporate FP&A Power BI -->
+          <div class="theater-pane active" id="biz-fpa">
+            <div class="pbi-head">
               <div>
-                <span class="mono readout-label" data-i18n="rfm_seg_lbl">PREDICTED K-MEANS SEGMENT</span>
-                <div class="xg-big mono" id="rfmSegTitle" style="font-size:1.6rem;">VIP CHAMPION</div>
+                <span class="mono meta-tag">LIVE POWER BI · 12 SEC EDGAR GIANTS ($3.01T REVENUE)</span>
+                <h4 class="viz-title" data-i18n="fpa_live_title">6-Page Corporate FP&amp;A P&amp;L, Cash Flow &amp; What-If Suite</h4>
               </div>
-              <span class="quality-badge mono" id="rfmScoreBadge">SCORE 92/100</span>
-            </div>
-
-            <div class="rfm-sliders">
-              <div class="sim-field">
-                <div class="slider-top">
-                  <label class="mono" for="rfmR" data-i18n="rfm_r_lbl">Recency (Days Since Last Order)</label>
-                  <span class="mono cyan" id="rfmRVal">28 days</span>
-                </div>
-                <input type="range" id="rfmR" min="2" max="365" step="1" value="28" />
-              </div>
-              <div class="sim-field">
-                <div class="slider-top">
-                  <label class="mono" for="rfmF" data-i18n="rfm_f_lbl">Frequency (Total Orders)</label>
-                  <span class="mono violet" id="rfmFVal">6 orders</span>
-                </div>
-                <input type="range" id="rfmF" min="1" max="20" step="1" value="6" />
-              </div>
-              <div class="sim-field">
-                <div class="slider-top">
-                  <label class="mono" for="rfmM" data-i18n="rfm_m_lbl">Monetary (Lifetime Spend USD)</label>
-                  <span class="mono emerald" id="rfmMVal">$4,200</span>
-                </div>
-                <input type="range" id="rfmM" min="150" max="15000" step="50" value="4200" />
+              <div class="pbi-actions">
+                <button class="btn btn-sm btn-primary" id="loadFpaPbiBtn" type="button" data-i18n="fpa_load_btn">▶ Load FP&amp;A Power BI</button>
+                <a href="https://app.powerbi.com/view?r=eyJrIjoiMjFjMTllYzQtZDcyYi00MGJlLTlmZGYtMTg4NmY5YzdlNDBjIiwidCI6ImI3YTMxZDI1LWYyMzMtNGM4ZC05ODM0LTdiMjVlZDVlMWU4YSIsImMiOjh9" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">Full Screen ↗</a>
               </div>
             </div>
-
-            <div class="shap-box" style="margin-bottom:0.85rem;">
-              <div class="shap-title mono" data-i18n="rfm_action_lbl">RECOMMENDED BUSINESS ACTION</div>
-              <p id="rfmActionText" style="font-size:0.88rem;color:var(--text);">Prioritize VIP loyalty perks &amp; cross-sell high-lift drivetrain bundles (&gt;90x lift).</p>
+            <div class="pbi-stage" id="fpaPbiStage">
+              <div class="pbi-preview" id="fpaPbiPreview">
+                <img src="https://raw.githubusercontent.com/mostafasaad91/corporate-fpa-financial-intelligence/main/assets/social-preview.png" alt="Corporate FP&A Live Power BI" loading="lazy" />
+                <div class="pbi-overlay">
+                  <button class="btn btn-primary btn-lg" id="loadFpaPbiOverlayBtn" type="button" data-i18n="fpa_launch">▶ Launch Live 6-Page Corporate FP&amp;A Power BI</button>
+                  <span class="mono pbi-sub">SQL Server Star Schema · 34 DAX Measures · Dynamic P&amp;L · DuPont ROE · What-If Margin Simulator</span>
+                </div>
+              </div>
             </div>
+          </div>
 
-            <div class="terminal-bar mono">
-              <span class="prompt">SQL&gt;</span>
-              <span id="rfmSqlPreview">MERGE dbo.CustomerSegments SET Segment='VIP' WHERE R=28 AND F=6;</span>
+          <!-- Pane 2: AdventureWorks Power BI -->
+          <div class="theater-pane" id="biz-aw">
+            <div class="pbi-head">
+              <div>
+                <span class="mono meta-tag">LIVE POWER BI · ADVENTUREWORKS ($110M OLTP)</span>
+                <h4 class="viz-title" data-i18n="pbi_title">6-Page Executive Sales, Margins &amp; RFM Power BI</h4>
+              </div>
+              <div class="pbi-actions">
+                <button class="btn btn-sm btn-primary" id="loadPbiBtn" type="button" data-i18n="pbi_load_btn">▶ Load Power BI</button>
+                <a href="https://app.powerbi.com/view?r=eyJrIjoiODk5NTM5YjQtMTk4Ny00NGU2LWFiMzUtYTg1N2YwZDUyYWU4IiwidCI6ImI3YTMxZDI1LWYyMzMtNGM4ZC05ODM0LTdiMjVlZDVlMWU4YSIsImMiOjh9" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">Full Screen ↗</a>
+              </div>
+            </div>
+            <div class="pbi-stage" id="pbiStage">
+              <div class="pbi-preview" id="pbiPreview">
+                <img src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/01_executive_overview.png" alt="AdventureWorks Power BI" loading="lazy" />
+                <div class="pbi-overlay">
+                  <button class="btn btn-primary btn-lg" id="loadPbiOverlayBtn" type="button" data-i18n="pbi_launch">▶ Launch Live 6-Page Power BI Report</button>
+                  <span class="mono pbi-sub">Star Schema · 121K FactSales Rows · 17 DAX Measures · Python K-Means Segments</span>
+                </div>
+              </div>
+            </div>
+            <div class="pbi-thumbs-head mono" data-i18n="pbi_gallery_hint">ALL 6 DASHBOARD PAGES (CLICK TO ZOOM):</div>
+            <div class="pbi-thumbs-grid">
+              <button class="thumb-card lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/01_executive_overview.png" data-cap="Page 01 · Executive Overview ($110M Revenue & YoY Growth)"><img src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/01_executive_overview.png" alt="Executive Overview" loading="lazy" /><span class="mono">01 · Overview</span></button>
+              <button class="thumb-card lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/02_product_profitability.png" data-cap="Page 02 · Product Profitability & Point-in-Time Margins"><img src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/02_product_profitability.png" alt="Profitability" loading="lazy" /><span class="mono">02 · Margins</span></button>
+              <button class="thumb-card lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/03_customer_segments.png" data-cap="Page 03 · K-Means RFM Segments (k=4)"><img src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/03_customer_segments.png" alt="K-Means RFM" loading="lazy" /><span class="mono">03 · RFM</span></button>
+              <button class="thumb-card lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/04_territory_team.png" data-cap="Page 04 · Territory & Sales Team"><img src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/04_territory_team.png" alt="Territory" loading="lazy" /><span class="mono">04 · Territory</span></button>
+              <button class="thumb-card lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/05_customer_behavior.png" data-cap="Page 05 · Cohorts & Market Basket"><img src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/05_customer_behavior.png" alt="Cohorts" loading="lazy" /><span class="mono">05 · Cohorts</span></button>
+              <button class="thumb-card lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/06_discounts_operations.png" data-cap="Page 06 · Discounts & Operations"><img src="https://raw.githubusercontent.com/mostafasaad91/adventure-works-sales-analytics/main/docs/screenshots/06_discounts_operations.png" alt="Operations" loading="lazy" /><span class="mono">06 · Ops</span></button>
+            </div>
+          </div>
+
+          <!-- Pane 3: UK Retail 1.067M App -->
+          <div class="theater-pane" id="biz-retail">
+            <div class="pbi-head">
+              <div>
+                <span class="mono meta-tag">LIVE WEB APP · 1,067,371 MULTI-SHEET EXCEL ROWS</span>
+                <h4 class="viz-title" data-i18n="retail_live_title">4-Page UK Retail CLV, Survival, Anomalies &amp; SVD Basket App</h4>
+              </div>
+              <div class="pbi-actions">
+                <button class="btn btn-sm btn-primary" id="loadRetailBtn" type="button" data-i18n="retail_load_btn">▶ Load 1M+ CLV App</button>
+                <a href="https://mostafasaad91.github.io/uk-retail-clv-survival-engine/" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">Full Screen ↗</a>
+              </div>
+            </div>
+            <div class="pbi-stage" id="retailLiveStage">
+              <div class="pbi-preview" id="retailLivePreview">
+                <img src="https://raw.githubusercontent.com/mostafasaad91/uk-retail-clv-survival-engine/main/assets/social-preview.png" alt="UK Retail 1M CLV Dashboard" loading="lazy" />
+                <div class="pbi-overlay">
+                  <button class="btn btn-primary btn-lg" id="loadRetailOverlayBtn" type="button" data-i18n="retail_launch">▶ Launch Live 4-Page 1.067M Retail App</button>
+                  <span class="mono pbi-sub">£17.07M GMV · Stacking 0.7979 AUC · 73.22% Top-20% CLV · 1,798 SVD Bundles</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pane 4: Olist Supply Chain App -->
+          <div class="theater-pane" id="biz-olist">
+            <div class="pbi-head">
+              <div>
+                <span class="mono meta-tag">LIVE WEB APP · OLIST E-COMMERCE (95,824 ORDERS)</span>
+                <h4 class="viz-title" data-i18n="olist_live_title">4-Page Olist Executive BI, Forecast &amp; LightGBM Queue</h4>
+              </div>
+              <div class="pbi-actions">
+                <button class="btn btn-sm btn-primary" id="loadOlistBtn" type="button" data-i18n="olist_load_btn">▶ Load Olist App</button>
+                <a href="https://mostafasaad91.github.io/olist-supply-chain-sla-forecasting/" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">Full Screen ↗</a>
+              </div>
+            </div>
+            <div class="pbi-stage" id="olistLiveStage">
+              <div class="pbi-preview" id="olistLivePreview">
+                <img src="https://raw.githubusercontent.com/mostafasaad91/olist-supply-chain-sla-forecasting/main/assets/social-preview.png" alt="Olist Live Dashboard" loading="lazy" />
+                <div class="pbi-overlay">
+                  <button class="btn btn-primary btn-lg" id="loadOlistOverlayBtn" type="button" data-i18n="olist_launch">▶ Launch Live 4-Page Olist Dashboard</button>
+                  <span class="mono pbi-sub">R$15.29M GMV · 3.50% MAPE Forecast · What-If SLA Simulator · 500-Order ML Queue</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pane 5: Live K-Means RFM Simulator -->
+          <div class="theater-pane" id="biz-rfm">
+            <div class="sim-wrapper rfm-wrapper" id="rfm-simulator">
+              <div class="rfm-plot-col">
+                <div class="sim-pitch-head">
+                  <span class="mono" data-i18n="rfm_plot_hdr">LIVE K-MEANS CLUSTER MAP (k=4)</span>
+                  <span class="mono coord-pill" id="rfmCoords">R: 28d · F: 6 · $4,200</span>
+                </div>
+                <div class="rfm-plot-box">
+                  <svg id="rfmChart" viewBox="0 0 420 270" role="img" aria-label="Interactive K-Means RFM Cluster Scatter Plot"></svg>
+                </div>
+                <div class="preset-row">
+                  <span class="mono preset-lbl" data-i18n="rfm_presets">PROFILES:</span>
+                  <button class="preset-btn rfm-preset mono" data-rfm="vip" type="button">VIP Whale</button>
+                  <button class="preset-btn rfm-preset mono" data-rfm="promising" type="button">New Promising</button>
+                  <button class="preset-btn rfm-preset mono" data-rfm="risk" type="button">At Risk</button>
+                  <button class="preset-btn rfm-preset mono" data-rfm="hibernating" type="button">Hibernating</button>
+                </div>
+              </div>
+
+              <div class="rfm-ctrl-col">
+                <div class="xg-readout">
+                  <div>
+                    <span class="mono readout-label" data-i18n="rfm_seg_lbl">PREDICTED K-MEANS SEGMENT</span>
+                    <div class="xg-big mono" id="rfmSegTitle" style="font-size:1.5rem;">VIP CHAMPION</div>
+                  </div>
+                  <span class="quality-badge mono" id="rfmScoreBadge">SCORE 92/100</span>
+                </div>
+
+                <div class="rfm-sliders">
+                  <div class="sim-field">
+                    <div class="slider-top">
+                      <label class="mono" for="rfmR" data-i18n="rfm_r_lbl">Recency (Days Since Last Order)</label>
+                      <span class="mono cyan" id="rfmRVal">28 days</span>
+                    </div>
+                    <input type="range" id="rfmR" min="2" max="365" step="1" value="28" />
+                  </div>
+                  <div class="sim-field">
+                    <div class="slider-top">
+                      <label class="mono" for="rfmF" data-i18n="rfm_f_lbl">Frequency (Total Orders)</label>
+                      <span class="mono" id="rfmFVal">6 orders</span>
+                    </div>
+                    <input type="range" id="rfmF" min="1" max="20" step="1" value="6" />
+                  </div>
+                  <div class="sim-field">
+                    <div class="slider-top">
+                      <label class="mono" for="rfmM" data-i18n="rfm_m_lbl">Monetary (Lifetime Spend USD)</label>
+                      <span class="mono emerald" id="rfmMVal">$4,200</span>
+                    </div>
+                    <input type="range" id="rfmM" min="150" max="15000" step="50" value="4200" />
+                  </div>
+                </div>
+
+                <div class="shap-box" style="margin-bottom:0.85rem;">
+                  <div class="shap-title mono" data-i18n="rfm_action_lbl">RECOMMENDED BUSINESS ACTION</div>
+                  <p id="rfmActionText" style="font-size:0.88rem;color:var(--text);">Prioritize VIP loyalty perks &amp; cross-sell high-lift drivetrain bundles (&gt;90x lift).</p>
+                </div>
+
+                <div class="terminal-bar mono">
+                  <span class="prompt">SQL&gt;</span>
+                  <span id="rfmSqlPreview">MERGE dbo.CustomerSegments SET Segment='VIP' WHERE R=28 AND F=6;</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
-
-    <!-- VISUAL SEPARATOR BETWEEN TRACKS -->
-    <div class="track-divider" aria-hidden="true">
-      <div class="container divider-inner mono">
-        <span class="div-line"></span>
-        <span class="div-badge">SWITCHING DOMAIN · BUSINESS BI ⇄ FOOTBALL LAB</span>
-        <span class="div-line"></span>
-      </div>
-    </div>
 
     <!-- =====================================================
          TRACK 02: FOOTBALL DATA & PERFORMANCE ANALYTICS LAB
@@ -799,640 +629,480 @@
           <div class="tb-left foot-tb-brand">
             <img src="assets/tactical-logo.jpg" alt="Tactical — Football Data & Analysis" class="tactical-emblem" />
             <div>
-              <span class="tb-pill mono emerald-pill">TRACK 02 · FOOTBALL DATA &amp; PERFORMANCE LAB</span>
-              <h2 class="section-title" data-i18n="foot_zone_title">Football Analytics, xG/xT Models &amp; Tactical Scouting</h2>
+              <span class="tb-pill mono emerald-pill">02 · FOOTBALL DATA &amp; PERFORMANCE LAB</span>
+              <h2 class="section-title" data-i18n="foot_zone_title">Football Analytics, xG/xT/VAEP &amp; Scouting</h2>
               <p class="section-desc" data-i18n="foot_zone_desc">
-                Turning Opta / WhoScored match-event data into automated tactical match reports, AMOLED visual posters, player role profiles, and recruitment intelligence — backed by FA, PFSA &amp; FP Academy credentials.
+                Club-grade event valuation, survival pressing analytics, and recruitment similarity engines on official Opta &amp; StatsBomb data.
               </p>
             </div>
           </div>
           <div class="tb-actions">
-            <a href="cv/Mostafa_Saad_Football_Analyst_CV.pdf" download class="btn btn-sm btn-emerald mono" data-i18n="cv_foot_btn">⬇ Football Analyst CV (PDF)</a>
+            <a href="cv/Mostafa_Saad_Football_Analyst_CV.pdf" download class="btn btn-sm btn-emerald mono" data-i18n="cv_foot_btn">⬇ Football CV</a>
             <a href="https://x.com/TacTical_41" target="_blank" rel="noopener" class="btn btn-sm btn-ghost mono">𝕏 @TacTical_41 ↗</a>
-            <a href="https://mostafasaad.substack.com/" target="_blank" rel="noopener" class="btn btn-sm btn-ghost mono">Substack ↗</a>
-            <button class="btn btn-sm btn-ghost copy-track-link mono" data-copy-track="football" type="button" data-i18n="copy_foot_url">🔗 Copy Football-Only Link</button>
+            <button class="btn btn-sm btn-ghost copy-track-link mono" data-copy-track="football" type="button" data-i18n="copy_foot_url">🔗 Copy Track Link</button>
           </div>
         </div>
 
-        <!-- Track 2 Flagship Projects -->
-        <div class="projects-grid">
-          <!-- GITHUB REPO 2: Football-Match-Analysis (7 Stars!) -->
-          <article class="project-card glass tilt-card featured-repo foot-featured" data-cat="football">
-            <div class="project-viz viz-emerald">
-              <div class="repo-top-row">
-                <span class="proj-cat mono">GITHUB FLAGSHIP · PYTHON + OPTA EVENT DATA</span>
-                <span class="star-badge emerald-star mono" id="fmaStarsBadge">★ 7 STARS</span>
-              </div>
-              <svg class="mini-graph" viewBox="0 0 280 90" fill="none">
-                <path class="flow-stroke" d="M12 76 C55 70, 82 54, 120 38 C160 22, 200 18, 268 12" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/>
-                <path d="M12 76 C55 70, 82 54, 120 38 C160 22, 200 18, 268 12 L268 86 L12 86 Z" fill="url(#p1Grad)" opacity="0.28"/>
-                <circle cx="120" cy="38" r="4" fill="#00E5FF" class="svg-pulse"/>
-                <circle cx="268" cy="12" r="4.5" fill="#10B981" class="svg-pulse"/>
-                <circle r="4.5" fill="#10B981">
-                  <animateMotion dur="3.4s" repeatCount="indefinite" path="M12 76 C55 70, 82 54, 120 38 C160 22, 200 18, 268 12"/>
-                </circle>
-                <defs>
-                  <linearGradient id="p1Grad" x1="0" y1="0" x2="0" y2="90" gradientUnits="userSpaceOnUse">
-                    <stop stop-color="#10B981"/>
-                    <stop offset="1" stop-color="#10B981" stop-opacity="0"/>
-                  </linearGradient>
-                </defs>
-              </svg>
-              <div class="proj-metric mono">1 URL IN → PDF + 8 POSTERS (AMOLED/LIGHT) + xG/xT + DOCX</div>
-            </div>
+        <!-- Clean 2-Column Football Project Cards (Top 4 Visible + 2 Expandable) -->
+        <div class="projects-grid" id="footProjectsGrid">
+          <!-- 1. Football Match Analysis (★ 7) -->
+          <article class="project-card foot-card glass" data-cat="football">
+            <button class="card-media lightbox-trigger" type="button" data-src="assets/posters/poster_1_xg_shotmap.png" data-cap="Football-Match-Analysis — 1 Opta/WhoScored URL -> 8 AMOLED & Light Posters, PDF Report & SQLite Archive">
+              <img src="assets/posters/poster_1_xg_shotmap.png" alt="Football Match Analysis Shot Map Poster" loading="lazy" />
+              <span class="media-tag emerald-tag mono" id="fmaStarsBadge">★ 7 STARS · OPTA ENGINE</span>
+              <span class="zoom-pill mono">🔍</span>
+            </button>
             <div class="project-body">
               <h3 data-i18n="fma_title">Football Match Analysis — Automated Tactical Pipeline</h3>
               <p data-i18n="fma_desc">
-                End-to-end Python engine turning a single WhoScored/Opta URL into xG/xT/xGChain models, passing sonars, touch-density heatmaps, player role profiles, 8 AMOLED &amp; Light 4:5 posters, a full PDF report, publishable .docx article, and SQLite match archive across EPL, La Liga &amp; Serie A.
+                Python toolkit turning 1 WhoScored/Opta URL into xG/xT/xGChain models, passing sonars, 8 AMOLED &amp; Light posters, PDF report, and SQLite archive.
               </p>
-              <div class="chip-row small">
-                <span class="tech-chip">Python</span>
-                <span class="tech-chip">xG / xT / xGChain</span>
-                <span class="tech-chip">Opta Event Data</span>
-                <span class="tech-chip">SQLite &amp; PDF</span>
-                <span class="tech-chip">AMOLED Posters</span>
+              <div class="kpi-pills foot-pills mono">
+                <span>1 URL → 8 Posters</span>
+                <span>xG · xT · PPDA</span>
+                <span>Auto PDF &amp; DOCX</span>
               </div>
-              <div class="project-links multi-links">
-                <a href="https://github.com/mostafasaad91/Football-Match-Analysis" target="_blank" rel="noopener" class="repo-link emerald-link mono">GitHub Repo (★ 7) ↗</a>
-                <button class="text-link open-modal" data-project="2" type="button" data-i18n="proj_details">Case Study →</button>
+              <div class="card-actions">
+                <a href="https://github.com/mostafasaad91/Football-Match-Analysis" target="_blank" rel="noopener" class="btn btn-sm btn-emerald mono">GitHub (★ 7) ↗</a>
+                <button class="btn btn-sm btn-ghost open-modal" data-project="2" type="button" data-i18n="proj_details">Case Study &amp; Code →</button>
               </div>
             </div>
           </article>
 
-          <!-- NEW GITHUB REPO: Football Action Valuation — Markov xT, VAEP & xPass -->
-          <article class="project-card glass tilt-card featured-repo foot-featured" data-cat="football">
-            <div class="project-viz viz-emerald">
-              <div class="repo-top-row">
-                <span class="proj-cat mono">NEW FLAGSHIP · MARKOV xT · VAEP · xPass ML</span>
-                <span class="star-badge emerald-star mono">0.931 xPass · 10 VISUALS</span>
-              </div>
-              <button class="proj-chart-preview lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/football-vaep-xt-action-valuation/main/outputs/figures/01_markov_xt_pitch_surface.png" data-cap="Football Action Valuation — Learned 12×8 Markov Chain Expected Threat (xT) Surface & Bellman Convergence (543,651 StatsBomb Events)">
-                <img src="https://raw.githubusercontent.com/mostafasaad91/football-vaep-xt-action-valuation/main/outputs/figures/01_markov_xt_pitch_surface.png" alt="Markov Chain Expected Threat Surface and Bellman Convergence" loading="lazy" />
-                <span class="zoom-pill mono">🔍 ZOOM</span>
-              </button>
-              <div class="proj-metric mono">543,651 EVENTS · #1 MESSI 1.05 VAEP/90 · LEVERKUSEN 3.03/M</div>
-            </div>
+          <!-- 2. Football Action Valuation (Markov xT, VAEP & xPass) -->
+          <article class="project-card foot-card glass" data-cat="football">
+            <button class="card-media lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/football-vaep-xt-action-valuation/main/outputs/figures/01_markov_xt_pitch_surface.png" data-cap="Football Action Valuation — Learned 12×8 Markov Chain Expected Threat (xT) Surface & Bellman Convergence">
+              <img src="https://raw.githubusercontent.com/mostafasaad91/football-vaep-xt-action-valuation/main/outputs/figures/01_markov_xt_pitch_surface.png" alt="Markov Chain Expected Threat Surface" loading="lazy" />
+              <span class="media-tag emerald-tag mono">MARKOV xT · VAEP · xPass</span>
+              <span class="zoom-pill mono">🔍</span>
+            </button>
             <div class="project-body">
-              <h3 data-i18n="vaep_title">Football Action Valuation — Markov xT, VAEP &amp; Pass Risk-Reward Engine</h3>
+              <h3 data-i18n="vaep_title">Football Action Valuation — Markov xT, VAEP &amp; xPass Engine</h3>
               <p data-i18n="vaep_desc">
-                Values all 99.3% non-shot actions across 149 official StatsBomb matches (543,651 events): exact 12×8 Bellman Markov xT, Match-Grouped LightGBM VAEP + TreeSHAP (0.784 AUC, #1 Messi 1.054 VAEP/90, #1 Bayer Leverkusen 3.025/M), xPass completion (0.931 AUC across 161K passes), 10 AMOLED visuals &amp; Live Interactive xT Pitch Simulator.
+                Values all 543,651 StatsBomb events across 149 matches via 12×8 Bellman xT, zero-leakage LightGBM VAEP + TreeSHAP, and xPass risk-reward modeling.
               </p>
-              <div class="chip-row small">
-                <span class="tech-chip">Markov xT (12×8)</span>
-                <span class="tech-chip">VAEP + TreeSHAP</span>
-                <span class="tech-chip">xPass (0.931 AUC)</span>
-                <span class="tech-chip">10 AMOLED Visuals</span>
+              <div class="kpi-pills foot-pills mono">
+                <span>0.931 xPass AUC</span>
+                <span>#1 Messi 1.05 VAEP</span>
+                <span>10 Visuals</span>
               </div>
-              <div class="project-links multi-links">
-                <a href="https://mostafasaad91.github.io/football-vaep-xt-action-valuation/" target="_blank" rel="noopener" class="repo-link live-bi mono">▶ Live xT Simulator ↗</a>
-                <a href="https://github.com/mostafasaad91/football-vaep-xt-action-valuation" target="_blank" rel="noopener" class="repo-link emerald-link mono">GitHub Repo ↗</a>
-                <a href="https://github.com/mostafasaad91/football-vaep-xt-action-valuation/blob/main/docs/PROJECT_STORY.md" target="_blank" rel="noopener" class="repo-link mono">Story (EN/AR) ↗</a>
-                <button class="text-link open-modal" data-project="11" type="button" data-i18n="proj_details">Case Study →</button>
+              <div class="card-actions">
+                <a href="https://mostafasaad91.github.io/football-vaep-xt-action-valuation/" target="_blank" rel="noopener" class="btn btn-sm btn-emerald mono">▶ Live xT App ↗</a>
+                <button class="btn btn-sm btn-ghost open-modal" data-project="11" type="button" data-i18n="proj_details">Case Study &amp; Code →</button>
               </div>
             </div>
           </article>
 
-          <!-- NEW GITHUB REPO: Football Tactical Intelligence — Pressing, Survival & Build-Up -->
-          <article class="project-card glass tilt-card featured-repo foot-featured" data-cat="football">
-            <div class="project-viz viz-emerald">
-              <div class="repo-top-row">
-                <span class="proj-cat mono">NEW FLAGSHIP · PRESSING, SURVIVAL &amp; BUILD-UP</span>
-                <span class="star-badge emerald-star mono">ρ=0.618 · 10 VISUALS</span>
-              </div>
-              <button class="proj-chart-preview lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/football-pressing-tactical-intelligence/main/outputs/figures/02_counterpress_kaplan_meier_survival.png" data-cap="Football Tactical Intelligence — Kaplan-Meier 5-Second Counter-Pressing Survival Analysis (19,445 Open-Play Losses across 149 Matches)">
-                <img src="https://raw.githubusercontent.com/mostafasaad91/football-pressing-tactical-intelligence/main/outputs/figures/02_counterpress_kaplan_meier_survival.png" alt="Kaplan-Meier Counter-Pressing Survival Curves" loading="lazy" />
-                <span class="zoom-pill mono">🔍 ZOOM</span>
-              </button>
-              <div class="proj-metric mono">19,445 LOSSES · +1.14 HIGH-PRESS xG · ZONE 14 49.7% SHOT</div>
-            </div>
+          <!-- 3. Football Tactical Intelligence (Pressing & Survival) -->
+          <article class="project-card foot-card glass" data-cat="football">
+            <button class="card-media lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/football-pressing-tactical-intelligence/main/outputs/figures/02_counterpress_kaplan_meier_survival.png" data-cap="Football Tactical Intelligence — Kaplan-Meier 5-Second Counter-Pressing Survival Analysis (19,445 Losses)">
+              <img src="https://raw.githubusercontent.com/mostafasaad91/football-pressing-tactical-intelligence/main/outputs/figures/02_counterpress_kaplan_meier_survival.png" alt="Kaplan-Meier Counter-Pressing Survival" loading="lazy" />
+              <span class="media-tag emerald-tag mono">PRESSING · SURVIVAL · PCA</span>
+              <span class="zoom-pill mono">🔍</span>
+            </button>
             <div class="project-body">
-              <h3 data-i18n="press_title">Football Tactical Intelligence — Pressing, Counter-Press Survival &amp; Build-Up</h3>
+              <h3 data-i18n="press_title">Football Tactical Intelligence — Pressing, Survival &amp; Build-Up</h3>
               <p data-i18n="press_desc">
-                Statistical proofs of modern pressing across 149 StatsBomb matches (298 team-matches): Field Tilt→xG Spearman ρ=0.618 (p=7.8e-33), +1.14 High-Press xG swing, Kaplan-Meier 5-Second Counter-Pressing Rule (34.6% vs 30.4%), Zone 14 traps (49.7% shot), k=4 PCA archetypes (81.5% var: Leverkusen, Spain &amp; Argentina) &amp; 10 AMOLED visuals.
+                Tests the 5-Second Rule via Kaplan-Meier survival (19.4K losses), proves Field Tilt→xG (ρ=0.618), maps Zone 14 traps (49.7% shot), and clusters champions.
               </p>
-              <div class="chip-row small">
-                <span class="tech-chip">Kaplan-Meier 5s Rule</span>
-                <span class="tech-chip">PPDA &amp; Field Tilt</span>
-                <span class="tech-chip">K-Means + PCA (81.5%)</span>
-                <span class="tech-chip">10 AMOLED Visuals</span>
+              <div class="kpi-pills foot-pills mono">
+                <span>Field Tilt ρ=0.618</span>
+                <span>Zone 14: 49.7% Shot</span>
+                <span>81.5% PCA</span>
               </div>
-              <div class="project-links multi-links">
-                <a href="https://mostafasaad91.github.io/football-pressing-tactical-intelligence/" target="_blank" rel="noopener" class="repo-link live-bi mono">▶ Live Tactical Lab ↗</a>
-                <a href="https://github.com/mostafasaad91/football-pressing-tactical-intelligence" target="_blank" rel="noopener" class="repo-link emerald-link mono">GitHub Repo ↗</a>
-                <a href="https://github.com/mostafasaad91/football-pressing-tactical-intelligence/blob/main/docs/PROJECT_STORY.md" target="_blank" rel="noopener" class="repo-link mono">Story (EN/AR) ↗</a>
-                <button class="text-link open-modal" data-project="12" type="button" data-i18n="proj_details">Case Study →</button>
+              <div class="card-actions">
+                <a href="https://mostafasaad91.github.io/football-pressing-tactical-intelligence/" target="_blank" rel="noopener" class="btn btn-sm btn-emerald mono">▶ Live Lab App ↗</a>
+                <button class="btn btn-sm btn-ghost open-modal" data-project="12" type="button" data-i18n="proj_details">Case Study &amp; Code →</button>
               </div>
             </div>
           </article>
 
-          <!-- NEW GITHUB REPO: StatsBomb 360 — Freeze-Frame xG Calibration Lab -->
-          <article class="project-card glass tilt-card featured-repo foot-featured" data-cat="football">
-            <div class="project-viz viz-emerald">
-              <div class="repo-top-row">
-                <span class="proj-cat mono">NEW GITHUB REPO · STATSBOMB 360 FREEZE-FRAME ML</span>
-                <span class="star-badge emerald-star mono">LOG-LOSS 0.253 · AUC 0.816</span>
-              </div>
-              <button class="proj-chart-preview lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/statsbomb-360-xg-calibration/main/outputs/figures/02_xg_model_calibration.png" data-cap="StatsBomb 360 xG Calibration — Freeze-Frame Ablation vs Official Commercial StatsBomb xG (3,685 Shots · 149 Matches)">
-                <img src="https://raw.githubusercontent.com/mostafasaad91/statsbomb-360-xg-calibration/main/outputs/figures/02_xg_model_calibration.png" alt="StatsBomb xG Calibration Benchmark" loading="lazy" />
-                <span class="zoom-pill mono">🔍 ZOOM</span>
-              </button>
-              <div class="proj-metric mono">3,685 SHOTS · 149 MATCHES · WC 22 · EURO 24 · BL 23/24</div>
-            </div>
+          <!-- 4. StatsBomb 360 xG Calibration -->
+          <article class="project-card foot-card glass" data-cat="football">
+            <button class="card-media lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/statsbomb-360-xg-calibration/main/outputs/figures/02_xg_model_calibration.png" data-cap="StatsBomb 360 xG Calibration — Freeze-Frame Ablation vs Commercial StatsBomb xG">
+              <img src="https://raw.githubusercontent.com/mostafasaad91/statsbomb-360-xg-calibration/main/outputs/figures/02_xg_model_calibration.png" alt="StatsBomb 360 xG Calibration" loading="lazy" />
+              <span class="media-tag emerald-tag mono">STATSBOMB 360 · xG LAB</span>
+              <span class="zoom-pill mono">🔍</span>
+            </button>
             <div class="project-body">
               <h3 data-i18n="sbxg_title">StatsBomb 360 — Freeze-Frame xG Calibration Model</h3>
               <p data-i18n="sbxg_desc">
-                Match-grouped zero-leakage xG modeling on 3,685 real StatsBomb shots (WC 2022, Euro 2024 &amp; Invincible Leverkusen). Proves Freeze-Frame defender/GK coordinates cut Log-Loss by -0.0236 (0.816 AUC vs official StatsBomb 0.827) with SHAP &amp; finisher leaderboards.
+                Match-grouped xG benchmark across 3,685 shots proving 360 defender/GK coordinates cut Log-Loss by -0.0236 (0.816 AUC vs official 0.827).
               </p>
-              <div class="chip-row small">
-                <span class="tech-chip">StatsBomb Open Data</span>
-                <span class="tech-chip">360 Freeze-Frame</span>
-                <span class="tech-chip">Match-Grouped CV</span>
-                <span class="tech-chip">Calibration &amp; SHAP</span>
+              <div class="kpi-pills foot-pills mono">
+                <span>3,685 Real Shots</span>
+                <span>0.816 Test AUC</span>
+                <span>-0.0236 Log-Loss</span>
               </div>
-              <div class="project-links multi-links">
-                <a href="https://mostafasaad91.github.io/statsbomb-360-xg-calibration/" target="_blank" rel="noopener" class="repo-link live-bi mono">▶ Live Shot Explorer ↗</a>
-                <a href="https://github.com/mostafasaad91/statsbomb-360-xg-calibration" target="_blank" rel="noopener" class="repo-link emerald-link mono">GitHub Repo ↗</a>
-                <a href="https://github.com/mostafasaad91/statsbomb-360-xg-calibration/blob/main/docs/PROJECT_STORY.md" target="_blank" rel="noopener" class="repo-link mono">Story (EN/AR) ↗</a>
-                <button class="text-link open-modal" data-project="6" type="button" data-i18n="proj_details">Case Study →</button>
+              <div class="card-actions">
+                <a href="https://mostafasaad91.github.io/statsbomb-360-xg-calibration/" target="_blank" rel="noopener" class="btn btn-sm btn-emerald mono">▶ Shot Explorer ↗</a>
+                <button class="btn btn-sm btn-ghost open-modal" data-project="6" type="button" data-i18n="proj_details">Case Study &amp; Code →</button>
               </div>
             </div>
           </article>
 
-          <!-- NEW GITHUB REPO: Football Scouting — Role & Similarity Engine -->
-          <article class="project-card glass tilt-card featured-repo foot-featured" data-cat="football">
-            <div class="project-viz viz-emerald">
-              <div class="repo-top-row">
-                <span class="proj-cat mono">NEW GITHUB REPO · UNSUPERVISED SCOUTING ENGINE</span>
-                <span class="star-badge emerald-star mono">1,305 PLAYERS · WIRTZ → YAMAL 96%</span>
-              </div>
-              <button class="proj-chart-preview lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/football-scouting-similarity-engine/main/outputs/figures/03_similarity_shortlist.png" data-cap="Football Scouting — Role & Similarity Engine — Top-5 Same-Role Statistical Twins for Florian Wirtz & Granit Xhaka">
-                <img src="https://raw.githubusercontent.com/mostafasaad91/football-scouting-similarity-engine/main/outputs/figures/03_similarity_shortlist.png" alt="Football Scouting — Role & Similarity Engine Shortlists" loading="lazy" />
-                <span class="zoom-pill mono">🔍 ZOOM</span>
-              </button>
-              <div class="proj-metric mono">361 ELIGIBLE PLAYERS · SILHOUETTE K-MEANS · PCA 56.3%</div>
-            </div>
+          <!-- 5. Football Scouting Similarity Engine (Expandable) -->
+          <article class="project-card foot-card glass extra-card" data-extra-group="foot" data-cat="football">
+            <button class="card-media lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/football-scouting-similarity-engine/main/outputs/figures/03_similarity_shortlist.png" data-cap="Football Scouting — Top-5 Same-Role Twins for Florian Wirtz & Granit Xhaka">
+              <img src="https://raw.githubusercontent.com/mostafasaad91/football-scouting-similarity-engine/main/outputs/figures/03_similarity_shortlist.png" alt="Football Scouting Similarity Shortlist" loading="lazy" />
+              <span class="media-tag emerald-tag mono">RECRUITMENT ML · COSINE</span>
+              <span class="zoom-pill mono">🔍</span>
+            </button>
             <div class="project-body">
-              <h3 data-i18n="scsim_title">Football Scouting — Tactical Role &amp; Player Similarity Engine</h3>
+              <h3 data-i18n="scsim_title">Football Scouting — Tactical Role &amp; Similarity Engine</h3>
               <p data-i18n="scsim_desc">
-                Recruitment "Find a Replacement" ML system over 1,305 real StatsBomb players: SQLite per-90 mart (270+ min gate), Silhouette-optimized K-Means archetypes, 2D PCA role map, and role-gated Cosine Similarity surfacing Lamine Yamal (96% Wirtz) &amp; Vitinha (92% Xhaka).
+                Unsupervised recruitment engine over 1,305 StatsBomb players (361 eligible) surfacing same-role twins: Wirtz → Yamal (96%) &amp; Xhaka → Vitinha (92%).
               </p>
-              <div class="chip-row small">
-                <span class="tech-chip">K-Means Silhouette</span>
-                <span class="tech-chip">PCA Tactical Space</span>
-                <span class="tech-chip">Cosine Similarity</span>
-                <span class="tech-chip">Same-Role Percentiles</span>
+              <div class="kpi-pills foot-pills mono">
+                <span>361 Players</span>
+                <span>Wirtz→Yamal 96%</span>
+                <span>k=4 · 56.3% PCA</span>
               </div>
-              <div class="project-links multi-links">
-                <a href="https://github.com/mostafasaad91/football-scouting-similarity-engine" target="_blank" rel="noopener" class="repo-link emerald-link mono">GitHub Repo ↗</a>
-                <a href="https://github.com/mostafasaad91/football-scouting-similarity-engine/blob/main/docs/PROJECT_STORY.md" target="_blank" rel="noopener" class="repo-link mono">Story (EN/AR) ↗</a>
-                <button class="text-link open-modal" data-project="7" type="button" data-i18n="proj_details">Case Study →</button>
+              <div class="card-actions">
+                <a href="https://github.com/mostafasaad91/football-scouting-similarity-engine" target="_blank" rel="noopener" class="btn btn-sm btn-ghost mono">GitHub Repo ↗</a>
+                <button class="btn btn-sm btn-ghost open-modal" data-project="7" type="button" data-i18n="proj_details">Case Study &amp; Code →</button>
               </div>
             </div>
           </article>
 
-          <!-- Tactical Opposition & Scouting Reports -->
-          <article class="project-card glass tilt-card" data-cat="football">
-            <div class="project-viz viz-emerald-soft">
-              <div class="repo-top-row">
-                <span class="proj-cat mono">SCOUTING &amp; OPPOSITION INTELLIGENCE</span>
-                <span class="star-badge mono">EN &amp; AR REPORTS</span>
-              </div>
+          <!-- 6. Match, Opposition & Recruitment Scouting (Expandable) -->
+          <article class="project-card foot-card glass extra-card" data-extra-group="foot" data-cat="football">
+            <div class="card-media svg-media">
+              <span class="media-tag emerald-tag mono">EN &amp; AR TACTICAL DOSSIERS</span>
               <svg class="mini-graph" viewBox="0 0 280 90" fill="none">
-                <polygon class="radar-outer" points="140,10 198,28 184,78 96,78 82,28" stroke="#10B981" stroke-width="1.6" fill="rgba(16,185,129,0.2)"/>
-                <polygon class="radar-inner" points="140,22 178,36 168,68 112,68 102,36" stroke="#00E5FF" stroke-width="1.4" stroke-dasharray="3 3" fill="none"/>
-                <line x1="140" y1="45" x2="140" y2="10" stroke="rgba(16,185,129,0.6)" stroke-width="1.5" class="radar-sweep"/>
-                <circle cx="140" cy="10" r="3.5" fill="#10B981" class="svg-pulse"/>
-                <circle cx="198" cy="28" r="3.5" fill="#00E5FF" class="svg-pulse"/>
-                <circle cx="184" cy="78" r="3.5" fill="#A78BFA" class="svg-pulse"/>
+                <polygon points="140,12 196,28 182,76 98,76 84,28" stroke="#10B981" stroke-width="1.6" fill="rgba(16,185,129,0.12)"/>
+                <polygon points="140,24 176,36 166,66 114,66 104,36" stroke="#38BDF8" stroke-width="1.3" stroke-dasharray="3 3" fill="none"/>
               </svg>
-              <div class="proj-metric mono">PPDA · FIELD TILT · PRESSING · PLAYER ROLE PROFILES</div>
             </div>
             <div class="project-body">
               <h3 data-i18n="scout_title">Match, Opposition &amp; Player Recruitment Scouting</h3>
               <p data-i18n="scout_desc">
-                Translating possession funnels, pressing intensity (PPDA), field tilt, progressive-pass share, and xT per 100 touches into concise tactical briefs and scouting dossiers for coaches and recruitment staff.
+                Actionable pre-match opposition briefs and player role dossiers translating PPDA, Field Tilt, and xT/100 touches for coaching staff.
               </p>
-              <div class="chip-row small">
-                <span class="tech-chip">PPDA &amp; Pressing</span>
-                <span class="tech-chip">Field Tilt</span>
-                <span class="tech-chip">Role Percentiles</span>
-                <span class="tech-chip">Opposition Briefs</span>
+              <div class="kpi-pills foot-pills mono">
+                <span>Opposition Briefs</span>
+                <span>Role Percentiles</span>
+                <span>EN &amp; AR</span>
               </div>
-              <div class="project-links multi-links">
-                <button class="text-link open-modal" data-project="3" type="button" data-i18n="proj_details">Case Study →</button>
+              <div class="card-actions">
+                <button class="btn btn-sm btn-ghost open-modal" data-project="3" type="button" data-i18n="proj_details">Case Study →</button>
               </div>
             </div>
           </article>
         </div>
 
-        <!-- INTERACTIVE AMOLED vs PRINT LIGHT SPLIT-SCREEN COMPARISON SLIDER -->
-        <div class="sim-header-inline">
-          <span class="section-eyebrow mono" style="color:var(--emerald)" data-i18n="split_eyebrow">// DUAL-RENDERER SHOWCASE · #000000 ⇄ #F5F5F5</span>
-          <h3 class="sub-section-title" data-i18n="split_title">AMOLED vs. Print Light (Ink &amp; Petrol) Split Comparison</h3>
-          <p class="section-desc" data-i18n="split_desc">
-            Drag the center handle left or right to inspect how my Football-Match-Analysis engine renders the exact same match board for AMOLED screens and paper print with automatic kit-color contrast lifting.
-          </p>
-        </div>
-
-        <div class="split-showcase glass">
-          <div class="split-stage" id="splitStage">
-            <img src="assets/posters/poster_1_xg_shotmap_light.png" alt="Light Print Edition Poster" class="split-img split-base" draggable="false" />
-            <div class="split-overlay" id="splitOverlay">
-              <img src="assets/posters/poster_1_xg_shotmap.png" alt="AMOLED Black Edition Poster" class="split-img" draggable="false" />
-            </div>
-            <div class="split-handle" id="splitHandle" role="slider" aria-label="Compare AMOLED vs Light Poster" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
-              <div class="split-knob mono">⇄</div>
-            </div>
-            <span class="split-tag left-tag mono">AMOLED #000000</span>
-            <span class="split-tag right-tag mono">PRINT #F5F5F5</span>
-          </div>
-
-          <div class="split-info">
-            <span class="mono meta-tag">DUAL-PROCESS RENDERING ARCHITECTURE</span>
-            <h4 data-i18n="split_card_t">Built Once, Published Twice</h4>
-            <p class="muted" data-i18n="split_card_d">
-              Every match run exports a dark AMOLED #000000 edition for X / mobile feeds and an Ink &amp; Petrol #F5F5F5 edition for print briefings — dynamically lifting dark kit hues on black and darkening light kits on paper.
-            </p>
-            <div class="split-quick-btns">
-              <button class="preset-btn mono" data-split-pos="92" type="button">AMOLED 100%</button>
-              <button class="preset-btn mono" data-split-pos="50" type="button">50 / 50 Split</button>
-              <button class="preset-btn mono" data-split-pos="8" type="button">Print Light 100%</button>
-            </div>
-            <div class="terminal-bar mono" style="margin-top:0.6rem;">
-              <span class="prompt">&gt;_</span>
-              <span>python -m football_analysis.render.render_light output/match_dir</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- AMOLED 4:5 TACTICAL MATCH POSTER GALLERY -->
-        <div class="sim-header-inline">
-          <span class="section-eyebrow mono" style="color:var(--emerald)" data-i18n="posters_eyebrow">// VISUAL OUTPUT · 4:5 AMOLED POSTER SUITE</span>
-          <h3 class="sub-section-title" data-i18n="posters_title">Automated AMOLED Match Posters Gallery</h3>
-          <p class="section-desc" data-i18n="posters_desc">
-            Click any 4:5 poster board to inspect full resolution — showcasing the AMOLED visual language of my Football-Match-Analysis toolkit.
-          </p>
-        </div>
-
-        <div class="posters-grid">
-          <button class="poster-card glass tilt-card lightbox-trigger" type="button" data-src="assets/posters/poster_1_xg_shotmap.png" data-cap="Poster 01 · Shot Map, Touch-Density Heatmap & Cumulative xG Race (4:5 AMOLED)">
-            <img src="assets/posters/poster_1_xg_shotmap.png" alt="Poster 01 Shot Map and xG Race" loading="lazy" />
-            <div class="poster-meta">
-              <span class="mono emerald">POSTER 01</span>
-              <strong data-i18n="pos_1">Shot Map &amp; xG Race</strong>
-            </div>
-          </button>
-          <button class="poster-card glass tilt-card lightbox-trigger" type="button" data-src="assets/posters/poster_2_passing_sonar.png" data-cap="Poster 02 · Passing Sonar, Field Tilt & Final-Third Entry Lanes (4:5 AMOLED)">
-            <img src="assets/posters/poster_2_passing_sonar.png" alt="Poster 02 Passing Sonar and Field Tilt" loading="lazy" />
-            <div class="poster-meta">
-              <span class="mono cyan">POSTER 02</span>
-              <strong data-i18n="pos_2">Passing Sonar &amp; Field Tilt</strong>
-            </div>
-          </button>
-          <button class="poster-card glass tilt-card lightbox-trigger" type="button" data-src="assets/posters/poster_3_pressing_ppda.png" data-cap="Poster 03 · Rolling PPDA Pressing Intensity & Nested Possession Funnel (4:5 AMOLED)">
-            <img src="assets/posters/poster_3_pressing_ppda.png" alt="Poster 03 Pressing PPDA and Possession Funnel" loading="lazy" />
-            <div class="poster-meta">
-              <span class="mono violet">POSTER 03</span>
-              <strong data-i18n="pos_3">PPDA &amp; Possession Funnel</strong>
-            </div>
-          </button>
-          <button class="poster-card glass tilt-card lightbox-trigger" type="button" data-src="assets/posters/poster_4_player_profile.png" data-cap="Poster 04 · Player Role Profile (xGChain, xGBuildup & xT/100 Touches, n>=8 peers)">
-            <img src="assets/posters/poster_4_player_profile.png" alt="Poster 04 Player Role Percentile Profile" loading="lazy" />
-            <div class="poster-meta">
-              <span class="mono emerald">POSTER 04</span>
-              <strong data-i18n="pos_4">Player Role Percentiles</strong>
-            </div>
+        <div class="expand-row">
+          <button class="expand-projects-btn foot-expand glass mono" data-expand-btn="foot" type="button">
+            <span data-i18n="show_more_foot">View All 6 Football Projects (+2) ↓</span>
           </button>
         </div>
 
-        <!-- LIVE INTERACTIVE xG ML SIMULATOR (Inside Football Lab) -->
-        <div class="sim-header-inline">
-          <span class="section-eyebrow mono" style="color:var(--emerald)" data-i18n="sim_eyebrow">// INTERACTIVE FOOTBALL ML PLAYGROUND</span>
-          <h3 class="sub-section-title" data-i18n="sim_title">Live Expected Goals (xG) Model Simulator</h3>
-          <p class="section-desc" data-i18n="sim_desc">
-            Click anywhere on the pitch, adjust shot context, or press Auto-Demo to inspect live xG probability and SHAP-style feature impacts.
-          </p>
-        </div>
-
-        <div class="sim-wrapper glass" id="simulator">
-          <div class="sim-pitch-col">
-            <div class="sim-pitch-head">
-              <span class="mono" data-i18n="sim_click_hint">CLICK ON PITCH TO PLACE SHOT</span>
-              <span class="mono coord-pill" id="shotCoords">12.4m · 24.5°</span>
+        <!-- UNIFIED TABBED FOOTBALL LAB INTERACTIVE SHOWCASE THEATER -->
+        <div class="showcase-theater foot-theater glass" id="footTheater">
+          <div class="theater-top">
+            <div>
+              <span class="mono section-eyebrow emerald" data-i18n="foot_theater_eyebrow">// INTERACTIVE FOOTBALL LAB · SCOUTING, SIMULATORS &amp; LIVE APPS</span>
+              <h3 class="theater-title" data-i18n="foot_theater_title">Live Scouting Engine, Pitch Simulators &amp; Tactical Apps</h3>
             </div>
-
-            <div class="pitch-box">
-              <svg id="simPitch" viewBox="0 0 420 290" role="img" aria-label="Interactive Football Pitch for xG Model">
-                <defs>
-                  <linearGradient id="pitchBg" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stop-color="rgba(16,185,129,0.16)" />
-                    <stop offset="100%" stop-color="rgba(0,0,0,0.96)" />
-                  </linearGradient>
-                  <radialGradient id="shotGlow" cx="50%" cy="50%" r="50%">
-                    <stop offset="0%" stop-color="#10B981" stop-opacity="0.7" />
-                    <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
-                  </radialGradient>
-                </defs>
-                <rect x="10" y="16" width="400" height="264" rx="10" fill="url(#pitchBg)" stroke="rgba(255,255,255,0.28)" stroke-width="1.5" />
-                <rect x="174" y="6" width="72" height="10" rx="2" fill="rgba(16,185,129,0.22)" stroke="#10B981" stroke-width="1.8" />
-                <rect x="92" y="16" width="236" height="114" fill="none" stroke="rgba(255,255,255,0.24)" stroke-width="1.4" />
-                <rect x="150" y="16" width="120" height="42" fill="none" stroke="rgba(255,255,255,0.24)" stroke-width="1.4" />
-                <circle cx="210" cy="92" r="2.6" fill="rgba(255,255,255,0.55)" />
-                <path d="M164 130 A 56 56 0 0 0 256 130" fill="none" stroke="rgba(255,255,255,0.24)" stroke-width="1.4" />
-                <path d="M162 280 A 48 48 0 0 1 258 280" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1.3" />
-                <polygon id="shotCone" points="210,104 174,16 246,16" fill="rgba(16,185,129,0.14)" stroke="rgba(16,185,129,0.45)" stroke-dasharray="4 3" stroke-width="1.2" />
-                <line id="shotRay" class="shot-ray" x1="210" y1="104" x2="210" y2="16" stroke="#10B981" stroke-width="2" stroke-dasharray="6 5" />
-                <circle id="shotSonar" class="shot-sonar" cx="210" cy="104" r="14" fill="none" stroke="#10B981" stroke-width="1.8" />
-                <circle id="shotHalo" cx="210" cy="104" r="22" fill="url(#shotGlow)" />
-                <circle id="shotDot" cx="210" cy="104" r="7" fill="#10B981" stroke="#000000" stroke-width="2.5" />
-              </svg>
-            </div>
-
-            <div class="preset-row">
-              <span class="mono preset-lbl" data-i18n="sim_presets">PRESETS:</span>
-              <button class="preset-btn mono" data-preset="tapin" type="button">6-Yard Tap-In</button>
-              <button class="preset-btn mono" data-preset="penalty" type="button">Penalty Spot</button>
-              <button class="preset-btn mono" data-preset="edge" type="button">Edge of Box</button>
-              <button class="preset-btn mono" data-preset="tight" type="button">Tight Angle</button>
-              <button class="preset-btn auto-play-btn mono" id="simAutoBtn" type="button">▶ Auto-Demo</button>
+            <div class="theater-tabs foot-tabs" role="tablist" aria-label="Football Lab Interactive Tools">
+              <button class="th-tab active mono" data-theater="foot" data-pane="foot-twins" type="button">361-Player Twins</button>
+              <button class="th-tab mono" data-theater="foot" data-pane="foot-xgsim" type="button">xG Pitch Sim</button>
+              <button class="th-tab mono" data-theater="foot" data-pane="foot-vaep" type="button">Markov xT &amp; VAEP</button>
+              <button class="th-tab mono" data-theater="foot" data-pane="foot-press" type="button">Pressing Lab</button>
+              <button class="th-tab mono" data-theater="foot" data-pane="foot-sbxg" type="button">3,642-Shot App</button>
+              <button class="th-tab mono" data-theater="foot" data-pane="foot-posters" type="button">AMOLED Posters</button>
             </div>
           </div>
 
-          <div class="sim-controls-col">
-            <div class="xg-readout">
-              <div>
-                <span class="mono readout-label" data-i18n="sim_prob_label">PREDICTED GOAL PROBABILITY</span>
-                <div class="xg-big mono" id="xgBig">0.34 <span class="xg-pct" id="xgPct">(34.0%)</span></div>
-              </div>
-              <span class="quality-badge mono" id="xgQuality">BIG CHANCE</span>
-            </div>
-
-            <div class="sim-inputs">
-              <div class="sim-field">
-                <label class="mono" for="simBody" data-i18n="sim_body">Body Part</label>
-                <select id="simBody">
-                  <option value="foot">Strong Foot (Open Play)</option>
-                  <option value="weak">Weak Foot</option>
-                  <option value="header">Header</option>
-                </select>
-              </div>
-              <div class="sim-field">
-                <label class="mono" for="simAssist" data-i18n="sim_assist">Situation / Assist</label>
-                <select id="simAssist">
-                  <option value="through">Through Ball / Cutback</option>
-                  <option value="open" selected>Open Play Pass</option>
-                  <option value="cross">Aerial Cross</option>
-                  <option value="counter">Fast Break (1v1)</option>
-                </select>
-              </div>
-              <div class="sim-field full-span">
-                <div class="slider-top">
-                  <label class="mono" for="simPressure" data-i18n="sim_pressure">Defensive Pressure (Defenders in Cone)</label>
-                  <span class="mono emerald" id="pressureVal">1 Defender</span>
+          <!-- Pane 1: 361-Player Twin Finder (Active Default — Zero-Click Instant Interactive!) -->
+          <div class="theater-pane active" id="foot-twins">
+            <div class="scout-widget" id="scouting-widget">
+              <div class="scout-toolbar">
+                <div class="scout-search-wrap">
+                  <span class="mono scout-search-ico">⌕</span>
+                  <input type="text" id="scoutSearch" placeholder="Search 361 real StatsBomb players (e.g. Wirtz, Xhaka, Mbappé, Yamal, Rodri)..." autocomplete="off" aria-label="Search StatsBomb players" />
+                  <div class="scout-suggest glass" id="scoutSuggest" role="listbox"></div>
                 </div>
-                <input type="range" id="simPressure" min="0" max="4" step="1" value="1" />
+                <div class="scout-filters">
+                  <label class="scout-toggle mono" for="scoutSameRole">
+                    <input type="checkbox" id="scoutSameRole" checked />
+                    <span data-i18n="twin_same_role">Same Role Only</span>
+                  </label>
+                  <select id="scoutMinMins" class="mono" aria-label="Minimum minutes filter">
+                    <option value="270" selected>Min 270' (All 361)</option>
+                    <option value="450">Min 450' (Regulars)</option>
+                    <option value="700">Min 700' (Core XI)</option>
+                  </select>
+                </div>
               </div>
-            </div>
 
-            <div class="shap-box">
-              <div class="shap-title mono" data-i18n="sim_shap">MODEL FEATURE IMPACT (LOG-ODDS CONTRIBUTION)</div>
-              <div class="shap-bars" id="shapBars"></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- LIVE INTERACTIVE VAEP & MARKOV xT PITCH SIMULATOR EMBED -->
-        <div class="pbi-embed-card glass" style="margin-bottom:1.8rem;border-color:rgba(16,185,129,0.34);">
-          <div class="pbi-head">
-            <div>
-              <span class="mono meta-tag" style="color:var(--emerald)">LIVE FOOTBALL ML APP · MARKOV xT · VAEP · xPass (543,651 EVENTS)</span>
-              <h3 class="viz-title" data-i18n="vaep_live_title">Interactive 12×8 Markov xT Pitch Simulator &amp; 358-Player VAEP App (Live)</h3>
-            </div>
-            <div class="pbi-actions">
-              <button class="btn btn-sm btn-emerald" id="loadVaepBtn" type="button" data-i18n="vaep_load_btn">▶ Load xT &amp; VAEP App</button>
-              <a href="https://mostafasaad91.github.io/football-vaep-xt-action-valuation/" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">Full Screen ↗</a>
-            </div>
-          </div>
-
-          <div class="pbi-stage" id="vaepLiveStage">
-            <div class="pbi-preview" id="vaepLivePreview">
-              <img src="https://raw.githubusercontent.com/mostafasaad91/football-vaep-xt-action-valuation/main/assets/social-preview.png" alt="Football Action Valuation Live Markov xT and VAEP Dashboard" loading="lazy" />
-              <div class="pbi-overlay">
-                <button class="btn btn-emerald btn-lg" id="loadVaepOverlayBtn" type="button" data-i18n="vaep_launch">▶ Launch Live Markov xT Pitch Simulator &amp; VAEP Explorer</button>
-                <span class="mono pbi-sub">Click Start &amp; End Pitch Zones for Live ΔxT · TreeSHAP Drivers · 358 Players (Messi 1.05 VAEP/90) · 10 AMOLED Visuals</span>
+              <div class="preset-row scout-presets">
+                <span class="mono preset-lbl" data-i18n="twin_stars">STARS:</span>
+                <button class="preset-btn scout-preset mono active" data-player="Florian Wirtz" type="button">Florian Wirtz</button>
+                <button class="preset-btn scout-preset mono" data-player="Granit Xhaka" type="button">Granit Xhaka</button>
+                <button class="preset-btn scout-preset mono" data-player="Kylian Mbappé" type="button">Kylian Mbappé</button>
+                <button class="preset-btn scout-preset mono" data-player="Jude Bellingham" type="button">Jude Bellingham</button>
+                <button class="preset-btn scout-preset mono" data-player="Bukayo Saka" type="button">Bukayo Saka</button>
+                <button class="preset-btn scout-preset mono" data-player="Harry Kane" type="button">Harry Kane</button>
+                <button class="preset-btn scout-preset mono" data-player="Achraf Hakimi" type="button">Achraf Hakimi</button>
+                <button class="preset-btn scout-preset mono" data-player="John Stones" type="button">John Stones</button>
               </div>
-            </div>
-          </div>
-        </div>
 
-        <!-- LIVE INTERACTIVE PRESSING & COUNTER-PRESS SURVIVAL LAB EMBED -->
-        <div class="pbi-embed-card glass" style="margin-bottom:1.8rem;border-color:rgba(16,185,129,0.34);">
-          <div class="pbi-head">
-            <div>
-              <span class="mono meta-tag" style="color:var(--emerald)">LIVE TACTICAL INTELLIGENCE APP · KAPLAN-MEIER 5s RULE &amp; PPDA (149 MATCHES)</span>
-              <h3 class="viz-title" data-i18n="press_live_title">Counter-Pressing Survival, PPDA &amp; Tactical Style Intelligence App (Live)</h3>
-            </div>
-            <div class="pbi-actions">
-              <button class="btn btn-sm btn-emerald" id="loadPressBtn" type="button" data-i18n="press_load_btn">▶ Load Tactical Lab</button>
-              <a href="https://mostafasaad91.github.io/football-pressing-tactical-intelligence/" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">Full Screen ↗</a>
-            </div>
-          </div>
+              <div class="scout-grid">
+                <div class="scout-left">
+                  <div class="scout-target-card" id="scoutTargetCard">
+                    <div class="scout-target-top">
+                      <div>
+                        <span class="mono scout-role-badge" id="scoutTargetRole">Attacking Mid / Winger</span>
+                        <h4 id="scoutTargetName">Florian Wirtz</h4>
+                        <div class="scout-target-sub mono" id="scoutTargetMeta">Germany · 2,734 mins · WC22 · Euro24 · BL23/24</div>
+                      </div>
+                      <span class="scout-arch-pill mono" id="scoutTargetArch">Creative Winger / #10</span>
+                    </div>
+                    <div class="scout-mini-kpis mono" id="scoutTargetKpis"></div>
+                  </div>
 
-          <div class="pbi-stage" id="pressLiveStage">
-            <div class="pbi-preview" id="pressLivePreview">
-              <img src="https://raw.githubusercontent.com/mostafasaad91/football-pressing-tactical-intelligence/main/assets/social-preview.png" alt="Football Tactical Intelligence Pressing and Kaplan-Meier Survival Live Dashboard" loading="lazy" />
-              <div class="pbi-overlay">
-                <button class="btn btn-emerald btn-lg" id="loadPressOverlayBtn" type="button" data-i18n="press_launch">▶ Launch Live Pressing &amp; Counter-Pressing Survival Lab</button>
-                <span class="mono pbi-sub">Kaplan-Meier 0–20s Curves · Field Tilt→xG ρ=0.618 · 45-Team Style Directory · Leverkusen vs Spain vs Argentina · 10 AMOLED Visuals</span>
+                  <div class="scout-twins-head">
+                    <span class="mono" data-i18n="twin_top5_lbl">TOP-5 STATISTICAL TWINS (CLICK TO COMPARE)</span>
+                    <span class="mono emerald" id="scoutPoolCount">361 PLAYERS</span>
+                  </div>
+                  <div class="scout-twins-list" id="scoutTwinsList"></div>
+                </div>
+
+                <div class="scout-right">
+                  <div class="scout-panel">
+                    <div class="scout-panel-head">
+                      <span class="mono" data-i18n="twin_h2h_lbl">HEAD-TO-HEAD SAME-ROLE PERCENTILES (0–100)</span>
+                      <div class="scout-legend mono">
+                        <span><i class="lg-dot em"></i><em id="scoutLegA">Wirtz</em></span>
+                        <span><i class="lg-dot cy"></i><em id="scoutLegB">Lamine Yamal</em></span>
+                      </div>
+                    </div>
+                    <div class="scout-compare-bars" id="scoutCompareBars"></div>
+                  </div>
+
+                  <div class="scout-panel">
+                    <div class="scout-panel-head">
+                      <span class="mono" data-i18n="twin_pca_lbl">LIVE 2D PCA TACTICAL SPACE (56.3% VAR · k=4)</span>
+                      <span class="mono muted" id="scoutSimPill">96.0% COSINE MATCH</span>
+                    </div>
+                    <div class="scout-pca-box">
+                      <svg id="scoutPcaSvg" viewBox="0 0 420 215" role="img" aria-label="2D PCA Tactical Map of 361 StatsBomb Players"></svg>
+                    </div>
+                  </div>
+                </div>
               </div>
-            </div>
-          </div>
-        </div>
 
-        <!-- LIVE INTERACTIVE STATSBOMB 360 xG & 3,642-SHOT EXPLORER DASHBOARD EMBED -->
-        <div class="pbi-embed-card glass" style="margin-bottom:2.1rem;border-color:rgba(16,185,129,0.32);">
-          <div class="pbi-head">
-            <div>
-              <span class="mono meta-tag" style="color:var(--emerald)">LIVE INTERACTIVE WEB APP · STATSBOMB 360 (3,642 REAL SHOTS · 149 MATCHES)</span>
-              <h3 class="viz-title" data-i18n="sbxg_live_title">3-Page StatsBomb xG Calibration &amp; 3,642-Shot Pitch Explorer (Live)</h3>
-            </div>
-            <div class="pbi-actions">
-              <button class="btn btn-sm btn-emerald" id="loadSbXgBtn" type="button" data-i18n="sbxg_load_btn">▶ Load xG Explorer</button>
-              <a href="https://mostafasaad91.github.io/statsbomb-360-xg-calibration/" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">Full Screen ↗</a>
-            </div>
-          </div>
-
-          <div class="pbi-stage" id="sbXgLiveStage">
-            <div class="pbi-preview" id="sbXgLivePreview">
-              <img src="https://raw.githubusercontent.com/mostafasaad91/statsbomb-360-xg-calibration/main/assets/social-preview.png" alt="StatsBomb 360 xG Calibration & Shot Explorer Live Dashboard" loading="lazy" />
-              <div class="pbi-overlay">
-                <button class="btn btn-emerald btn-lg" id="loadSbXgOverlayBtn" type="button" data-i18n="sbxg_launch">▶ Launch Live 3,642-Shot StatsBomb xG Dashboard</button>
-                <span class="mono pbi-sub">WC 2022 · Euro 2024 · Leverkusen 23/24 · Hover 360 Freeze-Frame Telemetry · 73-Player Finishing Leaderboard</span>
+              <div class="terminal-bar mono scout-foot-bar">
+                <span class="prompt">SCOUT&gt;</span>
+                <span id="scoutFormulaBar">cosine_similarity(StandardScaler(13_per90_KPIs)) · Role-Gated · 361 StatsBomb Outfield Players</span>
+                <a href="https://github.com/mostafasaad91/football-scouting-similarity-engine" target="_blank" rel="noopener" class="scout-repo-btn">GitHub Repo ↗</a>
               </div>
             </div>
           </div>
-        </div>
 
-        <!-- LIVE INTERACTIVE STATSBOMB PLAYER TWIN FINDER WIDGET (361 Real Players) -->
-        <div class="sim-header-inline">
-          <span class="section-eyebrow mono" style="color:var(--emerald)" data-i18n="twin_eyebrow">// LIVE STATSBOMB RECRUITMENT ENGINE · 361 REAL PLAYERS</span>
-          <h3 class="sub-section-title" data-i18n="twin_title">Live StatsBomb Player Twin Finder (Cosine Similarity)</h3>
-          <p class="section-desc" data-i18n="twin_desc">
-            Powered directly by my 361-player StatsBomb Open Data scouting database (WC 2022, Euro 2024 &amp; Invincible Leverkusen 23/24): search any outfield player to compute real-time 13D standardized Cosine Similarity twins, same-role percentiles, and 2D PCA tactical proximity.
-          </p>
-        </div>
+          <!-- Pane 2: Live xG Pitch Simulator -->
+          <div class="theater-pane" id="foot-xgsim">
+            <div class="sim-wrapper" id="simulator">
+              <div class="sim-pitch-col">
+                <div class="sim-pitch-head">
+                  <span class="mono" data-i18n="sim_click_hint">CLICK ON PITCH TO PLACE SHOT</span>
+                  <span class="mono coord-pill" id="shotCoords">12.4m · 24.5°</span>
+                </div>
 
-        <div class="scout-widget glass" id="scouting-widget">
-          <div class="scout-toolbar">
-            <div class="scout-search-wrap">
-              <span class="mono scout-search-ico">⌕</span>
-              <input type="text" id="scoutSearch" placeholder="Search 361 real StatsBomb players (e.g. Wirtz, Xhaka, Mbappé, Yamal, Rodri)..." autocomplete="off" aria-label="Search StatsBomb players" />
-              <div class="scout-suggest glass" id="scoutSuggest" role="listbox"></div>
-            </div>
-            <div class="scout-filters">
-              <label class="scout-toggle mono" for="scoutSameRole">
-                <input type="checkbox" id="scoutSameRole" checked />
-                <span data-i18n="twin_same_role">Same Role Only</span>
-              </label>
-              <select id="scoutMinMins" class="mono" aria-label="Minimum minutes filter">
-                <option value="270" selected>Min 270' (All 361)</option>
-                <option value="450">Min 450' (Regulars)</option>
-                <option value="700">Min 700' (Core XI)</option>
-              </select>
-            </div>
-          </div>
+                <div class="pitch-box">
+                  <svg id="simPitch" viewBox="0 0 420 290" role="img" aria-label="Interactive Football Pitch for xG Model">
+                    <defs>
+                      <linearGradient id="pitchBg" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="rgba(16,185,129,0.14)" />
+                        <stop offset="100%" stop-color="rgba(9,11,16,0.96)" />
+                      </linearGradient>
+                      <radialGradient id="shotGlow" cx="50%" cy="50%" r="50%">
+                        <stop offset="0%" stop-color="#10B981" stop-opacity="0.65" />
+                        <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+                      </radialGradient>
+                    </defs>
+                    <rect x="10" y="16" width="400" height="264" rx="10" fill="url(#pitchBg)" stroke="rgba(255,255,255,0.24)" stroke-width="1.4" />
+                    <rect x="174" y="6" width="72" height="10" rx="2" fill="rgba(16,185,129,0.2)" stroke="#10B981" stroke-width="1.6" />
+                    <rect x="92" y="16" width="236" height="114" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1.3" />
+                    <rect x="150" y="16" width="120" height="42" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1.3" />
+                    <circle cx="210" cy="92" r="2.6" fill="rgba(255,255,255,0.5)" />
+                    <path d="M164 130 A 56 56 0 0 0 256 130" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1.3" />
+                    <path d="M162 280 A 48 48 0 0 1 258 280" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1.2" />
+                    <polygon id="shotCone" points="210,104 174,16 246,16" fill="rgba(16,185,129,0.12)" stroke="rgba(16,185,129,0.4)" stroke-dasharray="4 3" stroke-width="1.2" />
+                    <line id="shotRay" class="shot-ray" x1="210" y1="104" x2="210" y2="16" stroke="#10B981" stroke-width="1.8" stroke-dasharray="6 5" />
+                    <circle id="shotSonar" class="shot-sonar" cx="210" cy="104" r="14" fill="none" stroke="#10B981" stroke-width="1.6" />
+                    <circle id="shotHalo" cx="210" cy="104" r="22" fill="url(#shotGlow)" />
+                    <circle id="shotDot" cx="210" cy="104" r="7" fill="#10B981" stroke="#090B10" stroke-width="2.4" />
+                  </svg>
+                </div>
 
-          <div class="preset-row scout-presets">
-            <span class="mono preset-lbl" data-i18n="twin_stars">STARS:</span>
-            <button class="preset-btn scout-preset mono active" data-player="Florian Wirtz" type="button">Florian Wirtz</button>
-            <button class="preset-btn scout-preset mono" data-player="Granit Xhaka" type="button">Granit Xhaka</button>
-            <button class="preset-btn scout-preset mono" data-player="Kylian Mbappé" type="button">Kylian Mbappé</button>
-            <button class="preset-btn scout-preset mono" data-player="Jude Bellingham" type="button">Jude Bellingham</button>
-            <button class="preset-btn scout-preset mono" data-player="Bukayo Saka" type="button">Bukayo Saka</button>
-            <button class="preset-btn scout-preset mono" data-player="Harry Kane" type="button">Harry Kane</button>
-            <button class="preset-btn scout-preset mono" data-player="Achraf Hakimi" type="button">Achraf Hakimi</button>
-            <button class="preset-btn scout-preset mono" data-player="John Stones" type="button">John Stones</button>
-          </div>
+                <div class="preset-row">
+                  <span class="mono preset-lbl" data-i18n="sim_presets">PRESETS:</span>
+                  <button class="preset-btn mono" data-preset="tapin" type="button">6-Yard Tap-In</button>
+                  <button class="preset-btn mono" data-preset="penalty" type="button">Penalty Spot</button>
+                  <button class="preset-btn mono" data-preset="edge" type="button">Edge of Box</button>
+                  <button class="preset-btn mono" data-preset="tight" type="button">Tight Angle</button>
+                  <button class="preset-btn auto-play-btn mono" id="simAutoBtn" type="button">▶ Auto-Demo</button>
+                </div>
+              </div>
 
-          <div class="scout-grid">
-            <!-- Left: Target Player Profile + Top-5 Statistical Twins -->
-            <div class="scout-left">
-              <div class="scout-target-card" id="scoutTargetCard">
-                <div class="scout-target-top">
+              <div class="sim-controls-col">
+                <div class="xg-readout">
                   <div>
-                    <span class="mono scout-role-badge" id="scoutTargetRole">Attacking Mid / Winger</span>
-                    <h4 id="scoutTargetName">Florian Wirtz</h4>
-                    <div class="scout-target-sub mono" id="scoutTargetMeta">Germany · 2,734 mins · WC22 · Euro24 · BL23/24</div>
+                    <span class="mono readout-label" data-i18n="sim_prob_label">PREDICTED GOAL PROBABILITY</span>
+                    <div class="xg-big mono" id="xgBig">0.34 <span class="xg-pct" id="xgPct">(34.0%)</span></div>
                   </div>
-                  <span class="scout-arch-pill mono" id="scoutTargetArch">Creative Winger / #10</span>
+                  <span class="quality-badge mono" id="xgQuality">BIG CHANCE</span>
                 </div>
-                <div class="scout-mini-kpis mono" id="scoutTargetKpis"></div>
-              </div>
 
-              <div class="scout-twins-head">
-                <span class="mono" data-i18n="twin_top5_lbl">TOP-5 STATISTICAL TWINS (CLICK TO COMPARE)</span>
-                <span class="mono emerald" id="scoutPoolCount">361 PLAYERS</span>
-              </div>
-              <div class="scout-twins-list" id="scoutTwinsList"></div>
-            </div>
-
-            <!-- Right: Head-to-Head Same-Role Percentiles + Live 2D PCA Map -->
-            <div class="scout-right">
-              <div class="scout-panel">
-                <div class="scout-panel-head">
-                  <span class="mono" data-i18n="twin_h2h_lbl">HEAD-TO-HEAD SAME-ROLE PERCENTILES (0–100)</span>
-                  <div class="scout-legend mono">
-                    <span><i class="lg-dot em"></i><em id="scoutLegA">Wirtz</em></span>
-                    <span><i class="lg-dot cy"></i><em id="scoutLegB">Lamine Yamal</em></span>
+                <div class="sim-inputs">
+                  <div class="sim-field">
+                    <label class="mono" for="simBody" data-i18n="sim_body">Body Part</label>
+                    <select id="simBody">
+                      <option value="foot">Strong Foot (Open Play)</option>
+                      <option value="weak">Weak Foot</option>
+                      <option value="header">Header</option>
+                    </select>
+                  </div>
+                  <div class="sim-field">
+                    <label class="mono" for="simAssist" data-i18n="sim_assist">Situation / Assist</label>
+                    <select id="simAssist">
+                      <option value="through">Through Ball / Cutback</option>
+                      <option value="open" selected>Open Play Pass</option>
+                      <option value="cross">Aerial Cross</option>
+                      <option value="counter">Fast Break (1v1)</option>
+                    </select>
+                  </div>
+                  <div class="sim-field full-span">
+                    <div class="slider-top">
+                      <label class="mono" for="simPressure" data-i18n="sim_pressure">Defensive Pressure (Defenders in Cone)</label>
+                      <span class="mono emerald" id="pressureVal">1 Defender</span>
+                    </div>
+                    <input type="range" id="simPressure" min="0" max="4" step="1" value="1" />
                   </div>
                 </div>
-                <div class="scout-compare-bars" id="scoutCompareBars"></div>
-              </div>
 
-              <div class="scout-panel">
-                <div class="scout-panel-head">
-                  <span class="mono" data-i18n="twin_pca_lbl">LIVE 2D PCA TACTICAL SPACE (56.3% VAR · k=4)</span>
-                  <span class="mono muted" id="scoutSimPill">96.0% COSINE MATCH</span>
-                </div>
-                <div class="scout-pca-box">
-                  <svg id="scoutPcaSvg" viewBox="0 0 420 215" role="img" aria-label="2D PCA Tactical Map of 361 StatsBomb Players"></svg>
+                <div class="shap-box">
+                  <div class="shap-title mono" data-i18n="sim_shap">MODEL FEATURE IMPACT (LOG-ODDS CONTRIBUTION)</div>
+                  <div class="shap-bars" id="shapBars"></div>
                 </div>
               </div>
             </div>
           </div>
 
-          <div class="terminal-bar mono scout-foot-bar">
-            <span class="prompt">SCOUT&gt;</span>
-            <span id="scoutFormulaBar">cosine_similarity(StandardScaler(13_per90_KPIs)) · Role-Gated · 361 StatsBomb Outfield Players</span>
-            <a href="https://github.com/mostafasaad91/football-scouting-similarity-engine" target="_blank" rel="noopener" class="scout-repo-btn">GitHub Repo ↗</a>
+          <!-- Pane 3: Markov xT & VAEP Live App -->
+          <div class="theater-pane" id="foot-vaep">
+            <div class="pbi-head">
+              <div>
+                <span class="mono meta-tag emerald">LIVE WEB APP · 543,651 STATSBOMB EVENTS (149 MATCHES)</span>
+                <h4 class="viz-title" data-i18n="vaep_live_title">Interactive 12×8 Markov xT Pitch Simulator &amp; 358-Player VAEP App</h4>
+              </div>
+              <div class="pbi-actions">
+                <button class="btn btn-sm btn-emerald" id="loadVaepBtn" type="button" data-i18n="vaep_load_btn">▶ Load xT &amp; VAEP App</button>
+                <a href="https://mostafasaad91.github.io/football-vaep-xt-action-valuation/" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">Full Screen ↗</a>
+              </div>
+            </div>
+            <div class="pbi-stage" id="vaepLiveStage">
+              <div class="pbi-preview" id="vaepLivePreview">
+                <img src="https://raw.githubusercontent.com/mostafasaad91/football-vaep-xt-action-valuation/main/assets/social-preview.png" alt="Markov xT and VAEP Live App" loading="lazy" />
+                <div class="pbi-overlay">
+                  <button class="btn btn-emerald btn-lg" id="loadVaepOverlayBtn" type="button" data-i18n="vaep_launch">▶ Launch Live Markov xT Simulator &amp; VAEP Explorer</button>
+                  <span class="mono pbi-sub">Click Start &amp; End Pitch Zones for Live ΔxT · #1 Messi 1.05 VAEP/90 · 10 AMOLED Visuals</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pane 4: Pressing & Survival Lab -->
+          <div class="theater-pane" id="foot-press">
+            <div class="pbi-head">
+              <div>
+                <span class="mono meta-tag emerald">LIVE WEB APP · KAPLAN-MEIER 5s RULE &amp; PPDA</span>
+                <h4 class="viz-title" data-i18n="press_live_title">Counter-Pressing Survival, PPDA &amp; Tactical Style Intelligence App</h4>
+              </div>
+              <div class="pbi-actions">
+                <button class="btn btn-sm btn-emerald" id="loadPressBtn" type="button" data-i18n="press_load_btn">▶ Load Tactical Lab</button>
+                <a href="https://mostafasaad91.github.io/football-pressing-tactical-intelligence/" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">Full Screen ↗</a>
+              </div>
+            </div>
+            <div class="pbi-stage" id="pressLiveStage">
+              <div class="pbi-preview" id="pressLivePreview">
+                <img src="https://raw.githubusercontent.com/mostafasaad91/football-pressing-tactical-intelligence/main/assets/social-preview.png" alt="Pressing Tactical Lab" loading="lazy" />
+                <div class="pbi-overlay">
+                  <button class="btn btn-emerald btn-lg" id="loadPressOverlayBtn" type="button" data-i18n="press_launch">▶ Launch Live Pressing &amp; Counter-Pressing Survival Lab</button>
+                  <span class="mono pbi-sub">Kaplan-Meier 0–20s Curves · Field Tilt→xG ρ=0.618 · 45-Team Directory · 10 AMOLED Visuals</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pane 5: StatsBomb 3,642-Shot xG Explorer -->
+          <div class="theater-pane" id="foot-sbxg">
+            <div class="pbi-head">
+              <div>
+                <span class="mono meta-tag emerald">LIVE WEB APP · STATSBOMB 360 (3,642 REAL SHOTS)</span>
+                <h4 class="viz-title" data-i18n="sbxg_live_title">3-Page StatsBomb xG Calibration &amp; 3,642-Shot Pitch Explorer</h4>
+              </div>
+              <div class="pbi-actions">
+                <button class="btn btn-sm btn-emerald" id="loadSbXgBtn" type="button" data-i18n="sbxg_load_btn">▶ Load xG Explorer</button>
+                <a href="https://mostafasaad91.github.io/statsbomb-360-xg-calibration/" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">Full Screen ↗</a>
+              </div>
+            </div>
+            <div class="pbi-stage" id="sbXgLiveStage">
+              <div class="pbi-preview" id="sbXgLivePreview">
+                <img src="https://raw.githubusercontent.com/mostafasaad91/statsbomb-360-xg-calibration/main/assets/social-preview.png" alt="StatsBomb 360 xG Explorer" loading="lazy" />
+                <div class="pbi-overlay">
+                  <button class="btn btn-emerald btn-lg" id="loadSbXgOverlayBtn" type="button" data-i18n="sbxg_launch">▶ Launch Live 3,642-Shot StatsBomb xG Dashboard</button>
+                  <span class="mono pbi-sub">WC 2022 · Euro 2024 · Leverkusen 23/24 · Hover 360 Freeze-Frame Telemetry</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pane 6: AMOLED vs Print Light Split Slider + 4 Posters -->
+          <div class="theater-pane" id="foot-posters">
+            <div class="split-showcase">
+              <div class="split-stage" id="splitStage">
+                <img src="assets/posters/poster_1_xg_shotmap_light.png" alt="Light Print Edition Poster" class="split-img split-base" draggable="false" />
+                <div class="split-overlay" id="splitOverlay">
+                  <img src="assets/posters/poster_1_xg_shotmap.png" alt="AMOLED Black Edition Poster" class="split-img" draggable="false" />
+                </div>
+                <div class="split-handle" id="splitHandle" role="slider" aria-label="Compare AMOLED vs Light Poster" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
+                  <div class="split-knob mono">⇄</div>
+                </div>
+                <span class="split-tag left-tag mono">AMOLED #000000</span>
+                <span class="split-tag right-tag mono">PRINT #F5F5F5</span>
+              </div>
+
+              <div class="split-info">
+                <span class="mono meta-tag emerald">DUAL-PROCESS RENDERING ARCHITECTURE</span>
+                <h4 data-i18n="split_card_t">Built Once, Published Twice</h4>
+                <p class="muted" data-i18n="split_card_d">
+                  Every match run exports a dark AMOLED #000000 edition for X / mobile feeds and an Ink &amp; Petrol #F5F5F5 edition for print briefings — dynamically lifting kit-color contrast.
+                </p>
+                <div class="split-quick-btns">
+                  <button class="preset-btn mono" data-split-pos="92" type="button">AMOLED 100%</button>
+                  <button class="preset-btn mono" data-split-pos="50" type="button">50 / 50 Split</button>
+                  <button class="preset-btn mono" data-split-pos="8" type="button">Print Light 100%</button>
+                </div>
+                <div class="posters-grid compact-posters">
+                  <button class="poster-card glass lightbox-trigger" type="button" data-src="assets/posters/poster_1_xg_shotmap.png" data-cap="Poster 01 · Shot Map & Cumulative xG Race"><img src="assets/posters/poster_1_xg_shotmap.png" alt="Poster 01" loading="lazy" /><div class="poster-meta"><strong data-i18n="pos_1">Shot Map &amp; xG</strong></div></button>
+                  <button class="poster-card glass lightbox-trigger" type="button" data-src="assets/posters/poster_2_passing_sonar.png" data-cap="Poster 02 · Passing Sonar & Field Tilt"><img src="assets/posters/poster_2_passing_sonar.png" alt="Poster 02" loading="lazy" /><div class="poster-meta"><strong data-i18n="pos_2">Passing &amp; Tilt</strong></div></button>
+                  <button class="poster-card glass lightbox-trigger" type="button" data-src="assets/posters/poster_3_pressing_ppda.png" data-cap="Poster 03 · Rolling PPDA & Possession Funnel"><img src="assets/posters/poster_3_pressing_ppda.png" alt="Poster 03" loading="lazy" /><div class="poster-meta"><strong data-i18n="pos_3">PPDA &amp; Funnel</strong></div></button>
+                  <button class="poster-card glass lightbox-trigger" type="button" data-src="assets/posters/poster_4_player_profile.png" data-cap="Poster 04 · Player Role Percentiles"><img src="assets/posters/poster_4_player_profile.png" alt="Poster 04" loading="lazy" /><div class="poster-meta"><strong data-i18n="pos_4">Role Profile</strong></div></button>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
-        <!-- Football Certifications Strip -->
+        <!-- Clean Football Certifications Strip -->
         <div class="foot-certs-strip">
           <div class="cert-pill glass"><span class="cert-dot emerald"></span><div><strong>Football Analysis Course</strong><span class="muted">FP Academy</span></div></div>
-          <div class="cert-pill glass"><span class="cert-dot cyan"></span><div><strong>Intro to Football Scouting</strong><span class="muted">PFSA</span></div></div>
-          <div class="cert-pill glass"><span class="cert-dot violet"></span><div><strong>Intro to Coaching Football</strong><span class="muted">The FA</span></div></div>
-          <div class="cert-pill glass"><span class="cert-dot amber"></span><div><strong>EE Playmaker</strong><span class="muted">England Football</span></div></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================
-         TACTICAL & DATA INSIGHTS (ARTICLES / BREAKDOWNS)
-         ===================================================== -->
-    <section class="section reveal" id="insights">
-      <div class="container">
-        <div class="section-head row-head">
-          <div>
-            <span class="section-eyebrow mono" data-i18n="ins_eyebrow">// ANALYTICAL WRITING &amp; BREAKDOWNS</span>
-            <h2 class="section-title" data-i18n="ins_title">Data &amp; Tactical Insights</h2>
-            <p class="section-desc" data-i18n="ins_desc">
-              Concise methodology notes and evidence-led write-ups connecting SQL/ML rigor with executive and coaching clarity.
-            </p>
-          </div>
-          <div class="tb-actions">
-            <a href="https://mostafasaad.substack.com/" target="_blank" rel="noopener" class="btn btn-sm btn-primary mono">Substack Newsletter ↗</a>
-            <a href="https://x.com/TacTical_41" target="_blank" rel="noopener" class="btn btn-sm btn-ghost mono">𝕏 @TacTical_41 ↗</a>
-          </div>
-        </div>
-
-        <div class="insights-grid">
-          <article class="insight-card glass tilt-card" data-insight-track="data">
-            <div class="ins-top">
-              <span class="tl-badge mono data-tag">DATA &amp; BI</span>
-              <span class="mono muted">4 min read</span>
-            </div>
-            <h3 data-i18n="art_1_t">Where Does $110M Leak? Point-in-Time Margins &amp; 90x Basket Lift</h3>
-            <p data-i18n="art_1_d">
-              Why using current standard cost distorts historical profit margins, and how writing Python K-Means RFM clusters directly back into SQL Server creates one source of truth for Power BI.
-            </p>
-            <button class="text-link open-article" data-article="0" type="button" data-i18n="read_article">Read Breakdown →</button>
-          </article>
-
-          <article class="insight-card glass tilt-card" data-insight-track="football">
-            <div class="ins-top">
-              <span class="tl-badge mono foot-tag">FOOTBALL LAB</span>
-              <span class="mono muted">5 min read</span>
-            </div>
-            <h3 data-i18n="art_2_t">Beyond Shot Counts: Reading Control via xG, xT/100, PPDA &amp; Field Tilt</h3>
-            <p data-i18n="art_2_d">
-              How combining territorial dominance (Field Tilt), pressing aggression (PPDA), and Expected Threat per 100 touches separates sustainable match control from noisy scorelines.
-            </p>
-            <button class="text-link open-article" data-article="1" type="button" data-i18n="read_article">Read Breakdown →</button>
-          </article>
-
-          <article class="insight-card glass tilt-card" data-insight-track="data">
-            <div class="ins-top">
-              <span class="tl-badge mono data-tag">DATA QUALITY</span>
-              <span class="mono muted">3 min read</span>
-            </div>
-            <h3 data-i18n="art_3_t">Bulletproof Coding Systems: Auditing Multi-Source Archival Datasets</h3>
-            <p data-i18n="art_3_d">
-              Practical lessons from 7+ research &amp; heritage datasets: designing base-ID keys, catching silent duplicate/typo traps, and turning messy spreadsheets into reliable SQL models.
-            </p>
-            <button class="text-link open-article" data-article="2" type="button" data-i18n="read_article">Read Breakdown →</button>
-          </article>
+          <div class="cert-pill glass"><span class="cert-dot emerald"></span><div><strong>Intro to Football Scouting</strong><span class="muted">PFSA</span></div></div>
+          <div class="cert-pill glass"><span class="cert-dot emerald"></span><div><strong>Intro to Coaching Football</strong><span class="muted">The FA</span></div></div>
+          <div class="cert-pill glass"><span class="cert-dot emerald"></span><div><strong>EE Playmaker</strong><span class="muted">England Football</span></div></div>
         </div>
       </div>
     </section>
@@ -1444,9 +1114,9 @@
       <div class="container">
         <div class="section-head">
           <span class="section-eyebrow mono" data-i18n="stack_eyebrow">// VERIFIED TOOLKIT · CLICK ANY SKILL FOR PROOF</span>
-          <h2 class="section-title" data-i18n="stack_title">Interactive Tech Stack &amp; Project Proof Matrix</h2>
+          <h2 class="section-title" data-i18n="stack_title">Tech Stack &amp; Project Proof Matrix</h2>
           <p class="section-desc" data-i18n="stack_desc">
-            Click any tool below to inspect exactly where and how it was deployed across production datasets, GitHub repos, and match reports.
+            Select any tool to inspect exactly where and how it was deployed across production datasets, GitHub repos, and match reports.
           </p>
         </div>
 
@@ -1461,7 +1131,7 @@
               </div>
             </div>
             <div class="m-group glass">
-              <span class="mono violet m-group-lbl" data-i18n="mg_bi">02 · BI &amp; REPORTING</span>
+              <span class="mono cyan m-group-lbl" data-i18n="mg_bi">02 · BI &amp; REPORTING</span>
               <div class="m-pills">
                 <button class="skill-pill" data-skill="powerbi" type="button">Power BI &amp; DAX</button>
                 <button class="skill-pill" data-skill="excel" type="button">Excel / Power Query</button>
@@ -1479,14 +1149,13 @@
             <div class="m-group glass">
               <span class="mono emerald m-group-lbl" data-i18n="mg_foot">04 · FOOTBALL &amp; TACTICAL ANALYTICS</span>
               <div class="m-pills">
-                <button class="skill-pill" data-skill="xgxt" type="button">xG / xT / xGChain</button>
-                <button class="skill-pill" data-skill="opta" type="button">Opta / WhoScored Engine</button>
-                <button class="skill-pill" data-skill="scouting" type="button">PPDA, Field Tilt &amp; Scouting</button>
+                <button class="skill-pill" data-skill="xgxt" type="button">xG / xT / VAEP</button>
+                <button class="skill-pill" data-skill="opta" type="button">Opta &amp; StatsBomb</button>
+                <button class="skill-pill" data-skill="scouting" type="button">PPDA, Survival &amp; Scouting</button>
               </div>
             </div>
           </div>
 
-          <!-- Live Proof Card -->
           <div class="proof-card glass" id="skillProofCard">
             <span class="mono proof-cat" id="proofCat">SQL &amp; DATABASES</span>
             <h3 id="proofTitle">SQL Server (T-SQL)</h3>
@@ -1500,60 +1169,110 @@
     </section>
 
     <!-- =====================================================
-         SERVICES & WORKSHOPS (SYNCED WITH DUAL-TRACK)
+         ANALYTICAL WRITING & SERVICES (CLEAN & COMPACT)
          ===================================================== -->
+    <section class="section reveal" id="insights">
+      <div class="container">
+        <div class="section-head row-head">
+          <div>
+            <span class="section-eyebrow mono" data-i18n="ins_eyebrow">// WRITING &amp; METHODOLOGY</span>
+            <h2 class="section-title" data-i18n="ins_title">Data &amp; Tactical Insights</h2>
+          </div>
+          <div class="tb-actions">
+            <a href="https://mostafasaad.substack.com/" target="_blank" rel="noopener" class="btn btn-sm btn-ghost mono">Substack ↗</a>
+            <a href="https://x.com/TacTical_41" target="_blank" rel="noopener" class="btn btn-sm btn-ghost mono">𝕏 @TacTical_41 ↗</a>
+          </div>
+        </div>
+
+        <div class="insights-grid">
+          <article class="insight-card glass" data-insight-track="data">
+            <div class="ins-top">
+              <span class="tl-badge mono data-tag">DATA &amp; BI</span>
+              <span class="mono muted">4 min read</span>
+            </div>
+            <h3 data-i18n="art_1_t">Where Does $110M Leak? Point-in-Time Margins &amp; 90x Basket Lift</h3>
+            <p data-i18n="art_1_d">
+              Why current standard cost distorts historical profit margins, and how writing Python K-Means clusters back into SQL Server creates one source of truth.
+            </p>
+            <button class="text-link open-article" data-article="0" type="button" data-i18n="read_article">Read Breakdown →</button>
+          </article>
+
+          <article class="insight-card glass" data-insight-track="football">
+            <div class="ins-top">
+              <span class="tl-badge mono foot-tag">FOOTBALL LAB</span>
+              <span class="mono muted">5 min read</span>
+            </div>
+            <h3 data-i18n="art_2_t">Beyond Shot Counts: Reading Control via xG, xT/100, PPDA &amp; Field Tilt</h3>
+            <p data-i18n="art_2_d">
+              Combining territorial dominance, pressing aggression, and Expected Threat per 100 touches to separate sustainable match control from scoreline noise.
+            </p>
+            <button class="text-link open-article" data-article="1" type="button" data-i18n="read_article">Read Breakdown →</button>
+          </article>
+
+          <article class="insight-card glass" data-insight-track="data">
+            <div class="ins-top">
+              <span class="tl-badge mono data-tag">DATA QUALITY</span>
+              <span class="mono muted">3 min read</span>
+            </div>
+            <h3 data-i18n="art_3_t">Bulletproof Coding Systems: Auditing Multi-Source Archival Datasets</h3>
+            <p data-i18n="art_3_d">
+              Lessons from 7+ research datasets: designing base-ID keys, catching silent duplicate traps, and turning spreadsheets into reliable SQL models.
+            </p>
+            <button class="text-link open-article" data-article="2" type="button" data-i18n="read_article">Read Breakdown →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section reveal" id="services">
       <div class="container">
         <div class="section-head">
-          <span class="section-eyebrow mono" data-i18n="srv_eyebrow">// FREELANCE, CONSULTING &amp; TRAINING</span>
-          <h2 class="section-title" data-i18n="srv_title">Services &amp; Workshops</h2>
-          <p class="section-desc" data-i18n="srv_desc">
-            Available for project-based engagements, club consulting, and hands-on corporate or 1-on-1 analytics workshops.
-          </p>
+          <span class="section-eyebrow mono" data-i18n="srv_eyebrow">// CONSULTING &amp; WORKSHOPS</span>
+          <h2 class="section-title" data-i18n="srv_title">Services &amp; Training</h2>
         </div>
 
         <div class="services-grid">
-          <article class="service-card glass tilt-card" data-srv-track="data">
+          <article class="service-card glass" data-srv-track="data">
             <span class="mono srv-badge cyan-pill">DATA &amp; BI CONSULTING</span>
             <h3 data-i18n="srv_1_t">Power BI Dashboards, SQL &amp; Data Auditing</h3>
-            <p data-i18n="srv_1_d">End-to-end transformation of messy spreadsheets or OLTP databases into clean star-schema models, automated Power Query pipelines, DAX KPIs, and interactive executive dashboards.</p>
+            <p data-i18n="srv_1_d">Transforming spreadsheets or OLTP databases into clean star-schema models, automated Power Query pipelines, and executive dashboards.</p>
             <ul class="srv-list">
               <li data-i18n="srv_1_b1">Multi-sheet ID reconciliation &amp; anomaly QA</li>
               <li data-i18n="srv_1_b2">Interactive Power BI / Tableau reporting</li>
-              <li data-i18n="srv_1_b3">Customer segmentation (RFM / K-Means) &amp; cohorts</li>
+              <li data-i18n="srv_1_b3">Customer segmentation (RFM / CLV) &amp; cohorts</li>
             </ul>
-            <button class="btn btn-sm btn-primary srv-cta" data-pick-intent="freelance" type="button" data-i18n="srv_cta">Request This Service →</button>
+            <button class="btn btn-sm btn-primary srv-cta" data-pick-intent="freelance" type="button" data-i18n="srv_cta">Request Service →</button>
           </article>
 
-          <article class="service-card glass tilt-card" data-srv-track="football">
+          <article class="service-card glass" data-srv-track="football">
             <span class="mono srv-badge emerald-pill">FOOTBALL ANALYTICS</span>
-            <h3 data-i18n="srv_2_t">Match, Opposition &amp; Player Scouting Reports</h3>
-            <p data-i18n="srv_2_d">Evidence-led tactical packs for clubs, agencies, and sports media: custom xG/xT event analysis, PPDA pressing maps, player role percentiles, and AMOLED visual boards.</p>
+            <h3 data-i18n="srv_2_t">Match, Opposition &amp; Scouting Intelligence</h3>
+            <p data-i18n="srv_2_d">Evidence-led tactical packs for clubs, agencies, and media: custom xG/xT/VAEP analysis, PPDA pressing maps, and recruitment shortlists.</p>
             <ul class="srv-list">
               <li data-i18n="srv_2_b1">Pre-match opposition &amp; post-match PDF reports</li>
               <li data-i18n="srv_2_b2">Recruitment shortlists &amp; same-role peer profiles</li>
-              <li data-i18n="srv_2_b3">Bilingual delivery (Arabic &amp; English) + 4:5 posters</li>
+              <li data-i18n="srv_2_b3">Bilingual delivery (Arabic &amp; English)</li>
             </ul>
-            <button class="btn btn-sm btn-emerald srv-cta" data-pick-intent="foot_role" type="button" data-i18n="srv_cta">Request This Service →</button>
+            <button class="btn btn-sm btn-emerald srv-cta" data-pick-intent="foot_role" type="button" data-i18n="srv_cta">Request Service →</button>
           </article>
 
-          <article class="service-card glass tilt-card" data-srv-track="data">
-            <span class="mono srv-badge violet-pill">HANDS-ON TRAINING</span>
+          <article class="service-card glass" data-srv-track="data">
+            <span class="mono srv-badge neutral-pill">CORPORATE TRAINING</span>
             <h3 data-i18n="srv_3_t">Advanced Excel, Power Query &amp; BI Workshops</h3>
-            <p data-i18n="srv_3_d">Practical workshops for research teams, NGOs, and analysts — built from 6+ years of supervising data teams and teaching dataset design &amp; Excel automation.</p>
+            <p data-i18n="srv_3_d">Hands-on workshops for research teams, companies, and analysts — built from 6+ years supervising data teams and dataset design.</p>
             <ul class="srv-list">
               <li data-i18n="srv_3_b1">Power Query ETL, Power Pivot &amp; DAX foundations</li>
-              <li data-i18n="srv_3_b2">Dataset coding systems &amp; data cleaning workflows</li>
-              <li data-i18n="srv_3_b3">Tailored corporate or 1-on-1 live sessions</li>
+              <li data-i18n="srv_3_b2">Dataset coding systems &amp; cleaning workflows</li>
+              <li data-i18n="srv_3_b3">Corporate group or 1-on-1 live sessions</li>
             </ul>
-            <button class="btn btn-sm btn-ghost srv-cta" data-pick-intent="workshop" type="button" data-i18n="srv_cta_ws">Book a Workshop →</button>
+            <button class="btn btn-sm btn-ghost srv-cta" data-pick-intent="workshop" type="button" data-i18n="srv_cta_ws">Book Workshop →</button>
           </article>
         </div>
       </div>
     </section>
 
     <!-- =====================================================
-         SHARED EXPERIENCE & EDUCATION
+         EXPERIENCE & EDUCATION
          ===================================================== -->
     <section class="section reveal" id="experience">
       <div class="container">
@@ -1569,7 +1288,7 @@
                 <span class="tl-date mono">Jun 2024 – Present</span>
                 <span class="tl-badge mono data-tag">DATA &amp; ARCHIVAL</span>
               </div>
-              <h3 data-i18n="role_1_t">Digital Archivist &amp; Cultural Data Analyst · Metadata Archivist</h3>
+              <h3 data-i18n="role_1_t">Digital Archivist &amp; Cultural Data Analyst</h3>
               <div class="tl-org">NADIM Foundation · Cairo, Egypt</div>
               <p data-i18n="role_1_d">Managing cultural heritage datasets, metadata standardization, cross-database ID reconciliation, and analytical reporting.</p>
             </div>
@@ -1580,8 +1299,8 @@
                 <span class="tl-badge mono foot-tag">BI &amp; FOOTBALL ANALYTICS</span>
               </div>
               <h3 data-i18n="role_2_t">Freelance Data Analyst &amp; Football Performance Analyst</h3>
-              <div class="tl-org">Self-Employed · Remote / Independent</div>
-              <p data-i18n="role_2_d">End-to-end client BI &amp; data cleaning pipelines (Excel Power Query, Power BI, DAX, SQL, Python) alongside independent football xG/xT modeling, automated match reports, and scouting analytics.</p>
+              <div class="tl-org">Independent · Remote</div>
+              <p data-i18n="role_2_d">End-to-end client BI &amp; data cleaning pipelines (Excel Power Query, Power BI, DAX, SQL, Python) alongside independent football xG/xT/VAEP modeling and scouting analytics.</p>
             </div>
 
             <div class="tl-item glass">
@@ -1589,19 +1308,19 @@
                 <span class="tl-date mono">Sep 2017 – Sep 2022 · 5 yrs 1 mo</span>
                 <span class="tl-badge mono data-tag">DATA RESEARCH &amp; LEAD</span>
               </div>
-              <h3 data-i18n="role_3_t">Senior Data Analyst &amp; Archive Officer (prev. Junior Analyst)</h3>
+              <h3 data-i18n="role_3_t">Senior Data Analyst &amp; Archive Officer</h3>
               <div class="tl-org">Daftar Ahwal Data Research Institute · Cairo</div>
-              <p data-i18n="role_3_d">Led 7+ archival &amp; social-research dataset projects, designed data coding systems &amp; forecasting indicators in Excel &amp; Power BI, supervised data teams, and taught advanced Excel workshops.</p>
+              <p data-i18n="role_3_d">Led 7+ archival &amp; social-research dataset projects, designed coding taxonomies &amp; forecasting indicators in Excel &amp; Power BI, supervised data teams, and taught Excel workshops.</p>
             </div>
 
             <div class="tl-item glass">
               <div class="tl-top">
                 <span class="tl-date mono">Oct 2017 – Oct 2018</span>
-                <span class="tl-badge mono data-tag">WRITING &amp; COMMUNICATION</span>
+                <span class="tl-badge mono data-tag">WRITING</span>
               </div>
               <h3 data-i18n="role_4_t">Content Writer</h3>
               <div class="tl-org">AlManassa · Cairo, Egypt</div>
-              <p data-i18n="role_4_d">Authored analytical &amp; literary reviews, sharpening clear, structured written communication across Arabic and English audiences.</p>
+              <p data-i18n="role_4_d">Authored analytical reviews, sharpening structured written storytelling across Arabic and English audiences.</p>
             </div>
           </div>
 
@@ -1614,19 +1333,19 @@
             </div>
 
             <div class="cred-card glass">
-              <span class="mono cred-tag" data-i18n="share_tag">SMART ROLE-SPECIFIC LINKS</span>
-              <p class="muted" style="font-size:0.9rem;margin-bottom:0.9rem;" data-i18n="share_desc">
-                Applying for a specific role? Share a focused link directly to either track:
+              <span class="mono cred-tag" data-i18n="share_tag">ROLE-SPECIFIC PORTFOLIO LINKS</span>
+              <p class="muted" style="font-size:0.88rem;margin-bottom:0.85rem;" data-i18n="share_desc">
+                Share a focused single-domain view directly with hiring managers or clubs:
               </p>
               <div class="smart-links">
-                <button class="copy-track-link glass mono" data-copy-track="data" type="button">📊 ?track=data (BI &amp; ML)</button>
+                <button class="copy-track-link glass mono" data-copy-track="data" type="button">📊 ?track=data (Business &amp; BI)</button>
                 <button class="copy-track-link glass mono" data-copy-track="football" type="button">⚽ ?track=football (Football Lab)</button>
               </div>
             </div>
 
             <div class="cred-card glass">
               <span class="mono cred-tag" data-i18n="langs_tag">BILINGUAL DELIVERY</span>
-              <p class="muted" style="font-size:0.9rem;" data-i18n="langs_desc">
+              <p class="muted" style="font-size:0.88rem;" data-i18n="langs_desc">
                 Executive BI dashboards, tactical match reports, and technical documentation delivered fluently in <strong>English &amp; Arabic</strong>.
               </p>
             </div>
@@ -1643,14 +1362,14 @@
             <span class="section-eyebrow mono" data-i18n="contact_eyebrow">// LET'S COLLABORATE</span>
             <h2 class="section-title" data-i18n="contact_title">Looking for a Data, BI/ML or Football Analyst?</h2>
             <p class="section-desc" data-i18n="contact_desc">
-              Open to Data Analyst, BI/ML, and Football Data / Performance Analyst roles — remote or on-site, plus freelance consulting &amp; Excel/BI workshops.
+              Open to Data Analyst, BI/ML, and Football Performance Analyst roles — remote or on-site, plus consulting &amp; workshops.
             </p>
 
             <div class="contact-direct">
               <div class="direct-copy-row">
                 <button class="copy-email glass" id="copyEmailBtn" type="button">
                   <span class="direct-left">
-                    <svg class="app-ico cyan" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                    <svg class="app-ico cyan" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
                     <span class="mono" id="emailText">mostafasaad0091@gmail.com</span>
                   </span>
                   <span class="copy-tag mono" id="copyStatus">COPY</span>
@@ -1658,7 +1377,7 @@
 
                 <button class="copy-email glass" id="copyPhoneBtn" type="button">
                   <span class="direct-left">
-                    <svg class="app-ico emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <svg class="app-ico emerald" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                     <span class="mono" id="phoneText">+20 101 009 8727</span>
                   </span>
                   <span class="copy-tag mono" id="copyPhoneStatus">COPY</span>
@@ -1666,67 +1385,43 @@
               </div>
 
               <div class="social-links">
-                <a href="https://wa.me/201010098727" target="_blank" rel="noopener" class="social-pill wa-pill mono">
-                  <svg class="app-ico" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zm-8.46 18.3h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.87-9.88 9.87zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
-                  <span>WhatsApp</span>
-                </a>
-                <a href="tel:+201010098727" class="social-pill phone-pill mono">
-                  <svg class="app-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                  <span>Call</span>
-                </a>
-                <a href="https://www.linkedin.com/in/mostafa-saad-171086191/" target="_blank" rel="noopener" class="social-pill li-pill mono">
-                  <svg class="app-ico" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
-                  <span>LinkedIn</span>
-                </a>
-                <a href="https://github.com/mostafasaad91" target="_blank" rel="noopener" class="social-pill gh-pill mono">
-                  <svg class="app-ico" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.06 11.06 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.41-5.26 5.69.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
-                  <span>GitHub</span>
-                </a>
-                <a href="https://mostafasaad.substack.com/" target="_blank" rel="noopener" class="social-pill sub-pill mono">
-                  <svg class="app-ico" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></svg>
-                  <span>Substack</span>
-                </a>
-                <a href="https://x.com/TacTical_41" target="_blank" rel="noopener" class="social-pill x-pill mono">
-                  <svg class="app-ico" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-                  <span>@TacTical_41</span>
-                </a>
-                <a href="mailto:mostafasaad0091@gmail.com" class="social-pill mail-pill mono">
-                  <svg class="app-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-                  <span>Email</span>
-                </a>
+                <a href="https://wa.me/201010098727" target="_blank" rel="noopener" class="social-pill wa-pill mono"><span>WhatsApp</span></a>
+                <a href="https://www.linkedin.com/in/mostafa-saad-171086191/" target="_blank" rel="noopener" class="social-pill li-pill mono"><span>LinkedIn</span></a>
+                <a href="https://github.com/mostafasaad91" target="_blank" rel="noopener" class="social-pill gh-pill mono"><span>GitHub</span></a>
+                <a href="https://mostafasaad.substack.com/" target="_blank" rel="noopener" class="social-pill sub-pill mono"><span>Substack</span></a>
+                <a href="https://x.com/TacTical_41" target="_blank" rel="noopener" class="social-pill x-pill mono"><span>@TacTical_41</span></a>
               </div>
             </div>
           </div>
 
           <div class="contact-form-wrap">
-            <!-- SMART INTENT SELECTOR -->
             <div class="intent-selector">
-              <span class="mono intent-lbl" data-i18n="intent_lbl">WHAT BRINGS YOU HERE? (AUTO-TAILORS MESSAGE &amp; LINKS)</span>
+              <span class="mono intent-lbl" data-i18n="intent_lbl">SELECT TOPIC:</span>
               <div class="intent-pills" role="group" aria-label="Contact Intent">
                 <button class="intent-pill active" data-intent="data_role" type="button" data-i18n="int_1">💼 Hiring: Data / BI</button>
                 <button class="intent-pill" data-intent="foot_role" type="button" data-i18n="int_2">⚽ Club / Scouting</button>
-                <button class="intent-pill" data-intent="freelance" type="button" data-i18n="int_3">📊 Freelance / Audit</button>
-                <button class="intent-pill" data-intent="workshop" type="button" data-i18n="int_4">🎓 Excel / BI Workshop</button>
+                <button class="intent-pill" data-intent="freelance" type="button" data-i18n="int_3">📊 Consulting</button>
+                <button class="intent-pill" data-intent="workshop" type="button" data-i18n="int_4">🎓 Workshop</button>
               </div>
               <div class="intent-banner glass" id="intentBanner"></div>
             </div>
 
             <form class="contact-form" id="contactForm">
-            <div class="form-group">
-              <label for="fName" data-i18n="form_name">Your Name</label>
-              <input id="fName" type="text" required placeholder="Company / Club / Name" />
-            </div>
-            <div class="form-group">
-              <label for="fEmail" data-i18n="form_email">Email Address</label>
-              <input id="fEmail" type="email" required placeholder="you@organization.com" />
-            </div>
-            <div class="form-group">
-              <label for="fMsg" data-i18n="form_msg">Role or Project Details</label>
-              <textarea id="fMsg" rows="4" required placeholder="Tell me about your team, data challenge, or role..."></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary btn-lg full-w magnetic" data-i18n="form_send">Open Email Draft / Send</button>
-            <p class="form-feedback mono" id="formFeedback" role="status"></p>
-          </form>
+              <div class="form-group">
+                <label for="fName" data-i18n="form_name">Your Name</label>
+                <input id="fName" type="text" required placeholder="Company / Club / Name" />
+              </div>
+              <div class="form-group">
+                <label for="fEmail" data-i18n="form_email">Email Address</label>
+                <input id="fEmail" type="email" required placeholder="you@organization.com" />
+              </div>
+              <div class="form-group">
+                <label for="fMsg" data-i18n="form_msg">Role or Project Details</label>
+                <textarea id="fMsg" rows="3" required placeholder="Tell me about your team, data challenge, or role..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-lg full-w" data-i18n="form_send">Open Email Draft / Send</button>
+              <p class="form-feedback mono" id="formFeedback" role="status"></p>
+            </form>
           </div>
         </div>
       </div>
@@ -1749,7 +1444,7 @@
       <p class="modal-summary" id="mSummary"></p>
       <div class="modal-metrics" id="mMetrics"></div>
       <div class="modal-block">
-        <h4 data-i18n="modal_approach">Technical Approach</h4>
+        <h4 data-i18n="modal_approach">Technical Architecture &amp; Impact</h4>
         <ul id="mBullets"></ul>
       </div>
       <div class="chip-row small" id="mTags"></div>
@@ -1757,7 +1452,7 @@
     </div>
   </div>
 
-  <!-- Lightbox Modal for Posters & Power BI Screenshots -->
+  <!-- Lightbox Modal -->
   <div class="modal-backdrop lightbox-backdrop" id="lightboxModal" aria-hidden="true" role="dialog" aria-modal="true">
     <div class="lightbox-box glass">
       <button class="modal-close" id="lightboxClose" type="button" aria-label="Close">✕</button>
@@ -1793,10 +1488,9 @@
     </div>
   </div>
 
-  <!-- Floating Quick-Action Dock (Appears on Scroll) -->
+  <!-- Floating Quick-Action Dock -->
   <div class="quick-dock glass" id="quickDock" aria-label="Quick Actions">
     <a href="https://wa.me/201010098727" target="_blank" rel="noopener" class="dock-btn dock-wa mono" title="Chat on WhatsApp">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zm-8.46 18.3h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.87-9.88 9.87zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
       <span>WhatsApp</span>
     </a>
     <span class="dock-sep" aria-hidden="true"></span>
@@ -1805,6 +1499,6 @@
     <a href="#hero" class="dock-btn mono" title="Back to Top" aria-label="Back to Top">↑</a>
   </div>
 
-  <script src="app.js?v=16"></script>
+  <script src="app.js?v=18"></script>
 </body>
 </html>

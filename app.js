@@ -127,38 +127,48 @@ const TRANSLATIONS = {
     hero_btn_data: 'Explore Data & BI',
     hero_btn_foot: 'Enter Football Lab ⚽',
     float_impact: 'Business BI & Football Analytics',
-    stat_years: 'Years Data Experience',
+    stat_years: 'Data Analytics & Team Leadership',
+    stat_repos: 'Real-Data Flagship GitHub Projects',
+    stat_apps: 'Live Power BI & Web ML Dashboards',
     stat_aw: 'AdventureWorks E2E Analysis',
     stat_stars: 'GitHub Project Stars',
-    stat_certs: 'FA · PFSA · FP Academy Certs',
+    stat_certs: 'FA · PFSA · FP Academy',
+    show_more_biz: 'View All 7 Business Projects (+3) ↓',
+    show_less_biz: 'Show Featured Top 4 ↑',
+    show_more_foot: 'View All 6 Football Projects (+2) ↓',
+    show_less_foot: 'Show Featured Top 4 ↑',
+    biz_theater_eyebrow: '// INTERACTIVE WORKSPACE · SWITCH LIVE DASHBOARDS & ML TOOLS',
+    biz_theater_title: 'Live Business BI Dashboards & Segmentation Playground',
+    foot_theater_eyebrow: '// INTERACTIVE FOOTBALL LAB · SCOUTING, SIMULATORS & LIVE APPS',
+    foot_theater_title: 'Live Scouting Engine, Pitch Simulators & Tactical Apps',
     data_zone_title: 'Business Intelligence, SQL & Machine Learning',
     data_zone_desc:
-      'End-to-end corporate & archival analytics: relational SQL databases, star-schema modeling, Python segmentation & retention models, and live interactive Power BI executive dashboards.',
-    copy_data_url: '🔗 Copy Data-Only Link',
+      'Production data warehousing, live Power BI & Excel simulators, and leak-free machine learning built on real corporate datasets.',
+    copy_data_url: '🔗 Copy Track Link',
     dp_1: 'T-SQL window functions, CTEs, Star Schema views, and point-in-time profitability auditing.',
     dp_2: 'K-Means RFM clustering, cohort retention heatmaps, market basket lift, and automated QA scripts.',
     dp_3: 'PBIP source-controlled dashboards, DAX time intelligence, Power Query ETL, and Excel workshops.',
     aw_title: 'AdventureWorks — Enterprise SQL, RFM & Power BI Analytics',
-    fpa_title: 'Corporate FP&A — Executive P&L, Cash Flow & Margin Intelligence (Power BI)',
+    fpa_title: 'Corporate FP&A — Executive P&L, Cash Flow & Margin Suite',
     fpa_desc:
-      'Boardroom CFO Power BI suite (6-page PBIP + TMDL, 54 visuals, 34 DAX measures, What-If margin simulator & AMOLED theme) powered by SQL Server Star Schema on 10 years of official audited SEC EDGAR XBRL filings across 12 global giants ($3.01T FY24 revenue, +55% Hyperscaler AI CapEx surge to $217.3B, DuPont ROE & P&L Waterfall Bridge).',
+      '6-page CFO Power BI suite (34 DAX, What-If margin simulator) backed by a SQL Server Star Schema over 10 years of audited SEC filings ($3.01T revenue).',
     retail_title: 'UK Retail — CLV Prediction, Survival & Market Basket Engine',
     retail_desc:
-      'Production Data Science powerhouse built on the official 1,067,371-row multi-sheet UCI Online Retail II Excel dataset: zero-fan-out SQLite Star Schema (9 views, £17.07M GMV), out-of-time Two-Stage CLV (Stacking Ensemble 0.7979 Test AUC; Top 20% VIPs = 73.22% of actual 90d revenue; TreeSHAP), Kaplan-Meier survival (89.4% vs 25.2% M12), Isolation Forest anomaly audit (67.3% of canceled value in 2% accounts), 20D TruncatedSVD market basket (31.63x lift), LightGBM weekly forecast (13.78% MAPE), 8 AMOLED figures, and an 8-sheet live-formula Excel workbook (100+ formulas).',
-    olist_title: 'Olist Supply Chain — SLA Risk, GMV Forecasting & BI Platform',
+      'Multi-sheet Excel (1.067M rows) to SQLite Star Schema (£17.07M GMV), Stacking CLV, Kaplan-Meier survival, SVD bundles, and an 8-sheet live Excel workbook.',
+    olist_title: 'Olist Supply Chain — SLA Risk, GMV Forecasting & BI',
     olist_desc:
-      'All-in-one enterprise analytics stack across 99,441 real Brazilian orders (8 relational tables): zero-fan-out SQLite Star Schema, Python statistical testing (5.88x late-delivery bad-review risk), LightGBM + SHAP (+45.4% CS recovery ROI), 3.50% MAPE GMV forecasting, and a 6-sheet formula-driven Executive Excel Dashboard & What-If SLA Simulator.',
+      'End-to-end analytics across 99,441 Brazilian orders: zero-fan-out SQL Star Schema, LightGBM SLA risk (+45.4% ROI), 3.50% MAPE forecast, and 6-sheet Excel simulator.',
     aw_desc:
-      'Complete SQL Server → Python (pyodbc live DB write-back) → 6-page Power BI investigation answering 17 business questions: point-in-time profit margins, K-Means RFM clustering, cohort retention (~345d window), and market-basket cross-sell bundles.',
-    telco_title: 'Telco Churn — Predictive Modeling & Retention ROI Optimization',
+      'SQL Server ($110M, 72 tables) connected via pyodbc for K-Means RFM DB write-back, point-in-time margins, >90x basket lift, and a 6-page Power BI report.',
+    telco_title: 'Telco Churn — Predictive Modeling & Retention ROI',
     telco_desc:
-      'End-to-end zero-leakage churn pipeline on 7,043 IBM Telco clients: SQLite data mart, 5-model benchmark (XGBoost 0.848 Test AUC, Brier 0.135), profit-curve threshold optimization (+27.2% net retention lift), SHAP drivers, and automated QA tests.',
+      'Zero-leakage churn pipeline on 7,043 subscribers: 5-model benchmark (XGBoost 0.848 AUC), profit-curve threshold optimization (+27.2% ROI), and SHAP action lists.',
     credit_title: 'FinTech Credit Risk — Basel III Scorecard & Expected Loss',
     credit_desc:
-      'Banking-grade credit scoring across 30,000 UCI bank clients: SQL QA cleaning of 399 undocumented codes, train-only WoE/IV audit, LightGBM scorecard (KS 0.429, Brier 0.134), 300–850 credit score tiering, Basel Expected Loss (LGD 45%), and age fairness audit.',
+      'Credit scoring across 30,000 bank clients: SQL QA cleaning, WoE/IV audit, LightGBM 300–850 scorecard (KS 0.429), and NT$29.6M Basel Expected Loss.',
     arch_title: 'Archival & Cultural Heritage Database Systems',
     arch_desc:
-      'Designed dataset coding taxonomies, automated cross-sheet ID reconciliation scripts, metadata validation workflows, and executive Power BI / Excel reporting while supervising data teams and delivering advanced Excel workshops.',
+      'Led 7+ institutional research datasets, designing coding taxonomies, automated Python/Power Query ID reconciliation, and executive BI reporting.',
     pbi_title: '6-Page Executive Power BI Dashboard (Live)',
     pbi_load_btn: '▶ Load Interactive Dashboard',
     pbi_launch: '▶ Launch Live 6-Page Power BI Report',
@@ -180,28 +190,28 @@ const TRANSLATIONS = {
     press_live_title: 'Counter-Pressing Survival, PPDA & Tactical Style Intelligence App (Live)',
     press_load_btn: '▶ Load Tactical Lab',
     press_launch: '▶ Launch Live Pressing & Counter-Pressing Survival Lab',
-    foot_zone_title: 'Football Analytics, xG/xT Models & Tactical Scouting',
+    foot_zone_title: 'Football Analytics, xG/xT/VAEP & Scouting',
     foot_zone_desc:
-      'Turning Opta / WhoScored match-event data into automated tactical match reports, AMOLED visual posters, player role profiles, and recruitment intelligence — backed by FA, PFSA & FP Academy credentials.',
-    copy_foot_url: '🔗 Copy Football-Only Link',
+      'Club-grade event valuation, survival pressing analytics, and recruitment similarity engines on official Opta & StatsBomb data.',
+    copy_foot_url: '🔗 Copy Track Link',
     fma_title: 'Football Match Analysis — Automated Tactical Pipeline',
     fma_desc:
-      'End-to-end Python engine turning a single WhoScored/Opta URL into xG/xT/xGChain models, passing sonars, touch-density heatmaps, player role profiles, 8 AMOLED & Light 4:5 posters, a full PDF report, publishable .docx article, and SQLite match archive across EPL, La Liga & Serie A.',
-    vaep_title: 'Football Action Valuation — Markov xT, VAEP & Pass Risk-Reward Engine',
+      'Python toolkit turning 1 WhoScored/Opta URL into xG/xT/xGChain models, passing sonars, 8 AMOLED & Light posters, PDF report, and SQLite archive.',
+    vaep_title: 'Football Action Valuation — Markov xT, VAEP & xPass Engine',
     vaep_desc:
-      'Values all 99.3% non-shot actions across 149 official StatsBomb matches (543,651 events): exact 12×8 Bellman Markov xT, Match-Grouped LightGBM VAEP + TreeSHAP (0.784 AUC, #1 Messi 1.054 VAEP/90, #1 Bayer Leverkusen 3.025/M), xPass completion (0.931 AUC across 161K passes), 10 AMOLED visuals & Live Interactive xT Pitch Simulator.',
-    press_title: 'Football Tactical Intelligence — Pressing, Counter-Press Survival & Build-Up',
+      'Values all 543,651 StatsBomb events across 149 matches via 12×8 Bellman xT, zero-leakage LightGBM VAEP + TreeSHAP, and xPass risk-reward modeling.',
+    press_title: 'Football Tactical Intelligence — Pressing, Survival & Build-Up',
     press_desc:
-      'Statistical proofs of modern pressing across 149 StatsBomb matches (298 team-matches): Field Tilt→xG Spearman ρ=0.618 (p=7.8e-33), +1.14 High-Press xG swing, Kaplan-Meier 5-Second Counter-Pressing Rule (34.6% vs 30.4%), Zone 14 traps (49.7% shot), k=4 PCA archetypes (81.5% var: Leverkusen, Spain & Argentina) & 10 AMOLED visuals.',
+      'Tests the 5-Second Rule via Kaplan-Meier survival (19.4K losses), proves Field Tilt→xG (ρ=0.618), maps Zone 14 traps (49.7% shot), and clusters champions.',
     sbxg_title: 'StatsBomb 360 — Freeze-Frame xG Calibration Model',
     sbxg_desc:
-      'Match-grouped zero-leakage xG modeling on 3,685 real StatsBomb shots (WC 2022, Euro 2024 & Invincible Leverkusen). Proves Freeze-Frame defender/GK coordinates cut Log-Loss by -0.0236 (0.816 AUC vs official StatsBomb 0.827) with SHAP & finisher leaderboards.',
-    scsim_title: 'Football Scouting — Tactical Role & Player Similarity Engine',
+      'Match-grouped xG benchmark across 3,685 shots proving 360 defender/GK coordinates cut Log-Loss by -0.0236 (0.816 AUC vs official 0.827).',
+    scsim_title: 'Football Scouting — Tactical Role & Similarity Engine',
     scsim_desc:
-      'Recruitment "Find a Replacement" ML system over 1,305 real StatsBomb players: SQLite per-90 mart (270+ min gate), Silhouette-optimized K-Means archetypes, 2D PCA role map, and role-gated Cosine Similarity surfacing Lamine Yamal (96% Wirtz) & Vitinha (92% Xhaka).',
+      'Unsupervised recruitment engine over 1,305 StatsBomb players (361 eligible) surfacing same-role twins: Wirtz → Yamal (96%) & Xhaka → Vitinha (92%).',
     scout_title: 'Match, Opposition & Player Recruitment Scouting',
     scout_desc:
-      'Translating possession funnels, pressing intensity (PPDA), field tilt, progressive-pass share, and xT per 100 touches into concise tactical briefs and scouting dossiers for coaches and recruitment staff.',
+      'Actionable pre-match opposition briefs and player role dossiers translating PPDA, Field Tilt, and xT/100 touches for coaching staff.',
     sim_eyebrow: '// INTERACTIVE FOOTBALL ML PLAYGROUND',
     sim_title: 'Live Expected Goals (xG) Model Simulator',
     sim_desc:
@@ -222,7 +232,7 @@ const TRANSLATIONS = {
     twin_top5_lbl: 'TOP-5 STATISTICAL TWINS (CLICK TO COMPARE)',
     twin_h2h_lbl: 'HEAD-TO-HEAD SAME-ROLE PERCENTILES (0–100)',
     twin_pca_lbl: 'LIVE 2D PCA TACTICAL SPACE (56.3% VAR · k=4)',
-    proj_details: 'Case Study →',
+    proj_details: 'Case Study & Code →',
     career_eyebrow: '// TRACK RECORD',
     career_title: 'Experience & Education',
     role_1_t: 'Digital Archivist & Cultural Data Analyst · Metadata Archivist',
@@ -362,38 +372,48 @@ const TRANSLATIONS = {
     hero_btn_data: 'استعرض مسار البيانات و BI',
     hero_btn_foot: 'ادخل معمل كرة القدم ⚽',
     float_impact: 'مساران: BI الأعمال + كرة القدم',
-    stat_years: 'سنوات خبرة في البيانات',
+    stat_years: 'خبرة في تحليل البيانات وقيادة الفرق',
+    stat_repos: 'مشروع مفتوح المصدر ببيانات حقيقية',
+    stat_apps: 'لوحات Power BI وتطبيقات ML تفاعلية لايف',
     stat_aw: 'تحليل مبيعات AdventureWorks',
     stat_stars: 'نجمة على مشاريع GitHub',
     stat_certs: 'شهادات FA و PFSA و FP Academy',
-    data_zone_title: 'ذكاء الأعمال و SQL وتعلم الآلة للشركات',
+    show_more_biz: 'عرض كل مشاريع البيزنس والـ BI (+3) ↓',
+    show_less_biz: 'عرض أهم 4 مشاريع فقط ↑',
+    show_more_foot: 'عرض كل مشاريع الكورة (+2) ↓',
+    show_less_foot: 'عرض أهم 4 مشاريع فقط ↑',
+    biz_theater_eyebrow: '// مساحة تفاعلية · بدّل بين الداشبوردات الحية والمحاكيات',
+    biz_theater_title: 'لوحات ذكاء الأعمال الحية ومحاكي تقسيم العملاء',
+    foot_theater_eyebrow: '// معمل الكرة التفاعلي · سكاوتنج وملاعب وتطبيقات لايف',
+    foot_theater_title: 'محرك السكاوتنج، محاكيات الملعب والتطبيقات التكتيكية',
+    data_zone_title: 'ذكاء الأعمال و SQL وتعلم الآلة',
     data_zone_desc:
-      'تحليل بيانات متكامل للمؤسسات والأرشيف: قواعد بيانات SQL، نمذجة Star Schema، نماذج Python للتقسيم والاحتفاظ بالعملاء، ولوحات Power BI تنفيذية تفاعلية لايف.',
-    copy_data_url: '🔗 نسخ رابط مسار البيانات فقط',
+      'مستودعات بيانات SQL، لوحات Power BI و Excel تفاعلية حية، ونماذج تعلم آلي بدون تسرب مبنية على بيانات شركات حقيقية.',
+    copy_data_url: '🔗 نسخ رابط المسار',
     dp_1: 'استعلامات T-SQL المتقدمة (Window Functions & CTEs)، نماذج Star Schema، وتدقيق الربحية الزمنية.',
     dp_2: 'تقسيم العملاء بـ K-Means RFM، خرائط الاحتفاظ بالأفواج (Cohorts)، تحليل سلة المشتريات، وفحص الجودة بـ Python.',
     dp_3: 'لوحات Power BI (PBIP)، مقاييس DAX للذكاء الزمني، أتمتة Power Query، وورش عمل Excel متقدمة.',
-    aw_title: 'AdventureWorks 2022 — تحليل مبيعات متكامل ($110M)',
-    fpa_title: 'منظومة FP&A التنفيذية وتحليل القوائم المالية (Power BI PBIP + SQL Server)',
+    aw_title: 'AdventureWorks — تحليل مبيعات SQL و RFM و Power BI',
+    fpa_title: 'منظومة FP&A التنفيذية وتحليل القوائم المالية (Power BI)',
     fpa_desc:
-      'منصة Power BI تنفيذية للـ CFO (6 صفحات PBIP + TMDL، 54 فيجوال، 34 مقياس DAX، محاكي What-If للهوامش وثيم AMOLED) مبنية على SQL Server Star Schema لبيانات SEC EDGAR الرسمية المدققة لـ 12 شركة عالمية على مدار 10 سنوات ($3.01 تريليون إيرادات FY24، قفزة +55% في AI CapEx إلى $217.3B، تحليل DuPont ROE وجسر صافي الربح).',
-    retail_title: 'منظومة علم البيانات وتوقع CLV على 1.067 مليون صف (Excel متعدد الشيتات + SQL + Python ML)',
+      'منصة Power BI للـ CFO من 6 صفحات (34 مقياس DAX ومحاكي What-If) متصلة بـ SQL Server لبيانات SEC الرسمية لـ 12 شركة ($3.01 تريليون إيرادات).',
+    retail_title: 'منظومة علم البيانات وتوقع CLV والبقاء (1.067 مليون صف)',
     retail_desc:
-      'مشروع علم بيانات متكامل على داتا حقيقية ضخمة من شيتين إكسيل (1,067,371 معاملة بريطانية): مستودع SQLite Star Schema بدون تكرار (£17.07M مبيعات)، نموذج CLV ثنائي المرحلة (Stacking Ensemble بدقة 0.7979 AUC؛ أعلى 20% VIP يحققون 73.22% من إيرادات الـ 90 يوماً) وتفسير TreeSHAP، تحليل البقاء Kaplan-Meier (89.4% مقابل 25.2%)، كشف الشذوذ Isolation Forest (67.3% من الإلغاءات في 2% حسابات)، توصيات 20D TruncatedSVD (رفع 31.63x)، توقع أسبوعي بـ LightGBM (13.78% MAPE)، 8 رسوم AMOLED، وملف Excel تنفيذي من 8 شيتات بأكثر من 100 معادلة حية.',
-    olist_title: 'Olist E-Commerce — المشروع الجامع (SQL + Excel + Python + Data Science)',
+      'شيتان إكسيل (1.067M معاملة) إلى SQLite Star Schema (£17.07M مبيعات)، نموذج Stacking CLV، تحليل البقاء، وملف Excel من 8 شيتات بمعادلات حية.',
+    olist_title: 'Olist Supply Chain — مخاطر الشحن وتوقع المبيعات و BI',
     olist_desc:
-      'مشروع متكامل يجمع كل مهارات تحليل وعلم البيانات على 99,441 طلب حقيقي عبر 8 جداول مترابطة: SQLite Star Schema بدون تكرار، اختبارات إحصائية بـ Python (تأخير الشحن يضاعف التقييم السيئ 5.88x)، نموذج LightGBM + SHAP (+45.4% عائد)، توقع مبيعات بدقة 3.50% MAPE، وملف Excel تنفيذي من 6 شيتات بمعادلات حية و What-If Simulator.',
+      'تحليل متكامل لـ 99,441 طلب برازيلي: SQL Star Schema، نموذج LightGBM لمخاطر التأخير (+45.4% عائد)، توقع 3.50% MAPE، ومحاكي Excel من 6 شيتات.',
     aw_desc:
-      'مشروع كامل يربط SQL Server بـ Python (مع كتابة نتائج K-Means مباشرة في قاعدة البيانات عبر pyodbc) ولوحة Power BI من 6 صفحات للإجابة على 17 سؤال عمل: هوامش الربح، تقسيم RFM، الاحتفاظ بالأفواج (~345 يوم)، وحزم البيع المتقاطع (Lift > 90x).',
-    telco_title: 'توقع تسرب العملاء (Churn) وتحسين عائد الاحتفاظ و SHAP',
+      'ربط SQL Server ($110M عبر 72 جدولاً) بـ Python لحفظ عناقيد K-Means RFM في قاعدة البيانات، هوامش تاريخية، ولوحة Power BI من 6 صفحات.',
+    telco_title: 'توقع تسرب العملاء (Churn) وتعظيم عائد الاحتفاظ',
     telco_desc:
-      'مشروع تعلم آلة متكامل على 7,043 عميل اتصالات حقيقي: SQLite Data Mart، مقارنة 5 نماذج (XGBoost بدقة 0.848 ROC-AUC)، تحسين عتبة القرار المالي لرفع صافي الربح +27.2%، تفسير SHAP، واختبارات جودة مؤتمتة.',
-    credit_title: 'بطاقة تقييم المخاطر الائتمانية وحساب خسائر بازل المتوقعة',
+      'نموذج تعلم آلة على 7,043 مشترك: مقارنة 5 نماذج (XGBoost بدقة 0.848 AUC)، تحسين عتبة الربح (+27.2% عائد صافي)، وتفسيرات SHAP.',
+    credit_title: 'بطاقة المخاطر الائتمانية وخسائر بازل المتوقعة (Basel III)',
     credit_desc:
-      'نظام تقييم ائتماني بنكي على 30,000 عميل حقيقي: تنظيف SQL لـ 399 كود غير موثّق، تحليل IV/WoE، نموذج LightGBM بمؤشر KS 0.429 و Gini 0.564، تحويل لاحتمالات لسكور 300–850 وحساب Basel Expected Loss وفحص العدالة العمرية.',
+      'تقييم ائتماني لـ 30,000 عميل بنكي: تنظيف SQL، تحليل WoE/IV، بطاقة LightGBM 300–850 (KS 0.429)، وحساب خسائر بازل المتوقعة.',
     arch_title: 'أنظمة قواعد بيانات التراث والأرشيف البحثي',
     arch_desc:
-      'تصميم أنظمة التكويد، سكريبتات مطابقة وتدقيق الأكواد بين قواعد البيانات، إدارة الميتاداتا، وبناء تقارير Power BI و Excel مع الإشراف على فرق العمل وتقديم ورش تدريبية متقدمة.',
+      'قيادة +7 قواعد بيانات بحثية ومؤسسية، تصميم أنظمة التكويد، مطابقة الأكواد آلياً بـ Python و Power Query، وإشراف الفرق.',
     pbi_title: 'لوحة Power BI التنفيذية التفاعلية (6 صفحات لايف)',
     pbi_load_btn: '▶ تشغيل اللوحة التفاعلية',
     pbi_launch: '▶ افتح تقرير Power BI التفاعلي (6 صفحات)',
@@ -415,28 +435,28 @@ const TRANSLATIONS = {
     press_live_title: 'منصة الذكاء التكتيكي ومنحنيات البقاء للضغط العكسي 5 ثوانٍ (لايف)',
     press_load_btn: '▶ تشغيل معمل الضغط',
     press_launch: '▶ افتح تطبيق الضغط العكسي Kaplan-Meier وأنماط اللعب',
-    foot_zone_title: 'تحليل كرة القدم، نماذج xG/xT والاستكشاف التكتيكي',
+    foot_zone_title: 'تحليل كرة القدم، نماذج xG/xT/VAEP والسكاوتنج',
     foot_zone_desc:
-      'تحويل بيانات أحداث المباريات (Opta / WhoScored) إلى تقارير PDF مؤتمتة، بوسترات AMOLED، ملفات أدوار اللاعبين، ورؤى استكشافية — مدعومة بشهادات The FA و PFSA و FP Academy.',
-    copy_foot_url: '🔗 نسخ رابط معمل الكرة فقط',
+      'تقييم كل لمسة بالملعب، تحليل البقاء للضغط العكسي، ومحركات اكتشاف البدائل على بيانات Opta و StatsBomb الرسمية.',
+    copy_foot_url: '🔗 نسخ رابط المسار',
     fma_title: 'Football Match Analysis — منصة تحليل المباريات المؤتمتة',
     fma_desc:
-      'أداة Python متكاملة تحوّل رابط مباراة WhoScored/Opta واحد إلى نماذج xG و xT و xGChain، خرائط اللمسات والتمريرات، ملفات اللاعبين، 8 بوسترات AMOLED و Light، تقرير PDF ومقال .docx وأرشيف SQLite للدوريات الكبرى.',
-    vaep_title: 'تقييم كل لمسة في كرة القدم — محرك Markov xT و VAEP و xPass',
+      'محرك Python يحوّل رابط WhoScored/Opta واحد إلى نماذج xG/xT/PPDA و8 بوسترات AMOLED و Light وتقرير PDF وأرشيف SQLite.',
+    vaep_title: 'تقييم كل لمسة — محرك Markov xT و VAEP و xPass',
     vaep_desc:
-      'تقييم الـ 99.3% من اللمسات خارج التسديدات عبر 149 مباراة رسمية من StatsBomb (543,651 حدثاً): مصفوفة Markov xT (12×8)، نموذج LightGBM VAEP + TreeSHAP (دقة 0.784؛ تصدر ميسي 1.054 VAEP/90 وباير ليفركوزن 3.025/مباراة)، نموذج xPass (0.931 AUC لـ 161 ألف تمريرة)، 10 رسوم AMOLED ومحاكي ملعب xT تفاعلي لايف.',
-    press_title: 'الذكاء التكتيكي لكرة القدم — الضغط، بقاء الضغط العكسي وبناء اللعب',
+      'تقييم 543,651 حدث رسمي عبر 149 مباراة بمصفوفة Markov xT (12×8) ونموذج LightGBM VAEP + TreeSHAP ومخاطرة التمرير xPass.',
+    press_title: 'الذكاء التكتيكي — الضغط، بقاء الـ 5 ثوانٍ وبناء اللعب',
     press_desc:
-      'براهين إحصائية لتكتيك الضغط الحديث عبر 149 مباراة StatsBomb: ارتباط Field Tilt→xG (ρ=0.618)، تفوق الضغط العالي +1.14 xG/مباراة، اختبار قاعدة الـ 5 ثوانٍ بـ Kaplan-Meier (34.6% مقابل 30.4%)، فخاخ Zone 14 (49.7% تسديد)، تصنيف الأبطال (ليفركوزن وإسبانيا والأرجنتين بتباين 81.5% PCA) و10 رسوم AMOLED.',
-    sbxg_title: 'معمل معايرة الأهداف المتوقعة (xG) وبيانات Freeze-Frame (StatsBomb)',
+      'اختبار قاعدة الـ 5 ثوانٍ بـ Kaplan-Meier (19.4 ألف فقدان)، إثبات Field Tilt→xG (ρ=0.618)، وفخاخ Zone 14 (49.7% تسديد).',
+    sbxg_title: 'معمل معايرة الأهداف المتوقعة (xG) و Freeze-Frame',
     sbxg_desc:
-      'نمذجة xG بدون تسرب بيانات على 3,685 تسديدة حقيقية (149 مباراة: مونديال 2022، يورو 2024، وليفركوزن 23/24). إثبات أثر إحداثيات المدافعين والحارس (-0.0236 Log-Loss و 0.816 AUC مقابل 0.827 لـ StatsBomb الرسمي) مع SHAP وقائمة أفضل الهدافين.',
-    scsim_title: 'محرك السكاوتنج واكتشاف البدائل التكتيكية (Cosine Similarity)',
+      'معايرة xG على 3,685 تسديدة حقيقية تثبت أن إحداثيات المدافعين والحارس تخفض Log-Loss بـ -0.0236 (0.816 AUC مقابل 0.827).',
+    scsim_title: 'محرك السكاوتنج واكتشاف البدائل (Cosine Similarity)',
     scsim_desc:
-      'نظام توظيف واكتشاف بدائل على 1,305 لاعب حقيقي من StatsBomb: SQLite لكل 90 دقيقة، اكتشاف الأدوار بـ K-Means Silhouette و PCA، وتشابه جيب التمام داخل نفس المركز (رشّح لامين يامال بنسبة 96% كبديل لفيرتز وفيتينيا 92% لتشاكا).',
-    scout_title: 'تحليل المباريات والخصوم واستكشاف اللاعبين',
+      'نظام توظيف على 1,305 لاعب StatsBomb يرشّح أقرب البدائل داخل نفس المركز: لامين يامال (96% لفيرتز) وفيتينيا (92% لتشاكا).',
+    scout_title: 'تقارير تحليل الخصوم واستكشاف اللاعبين',
     scout_desc:
-      'تحويل مؤشرات الاستحواذ، شدة الضغط (PPDA)، Field Tilt، نسبة التمريرات التقدمية، و xT لكل 100 لمسة إلى تقارير مختصرة وعملية للمدربين وكشافي الأندية.',
+      'ملفات تكتيكية مختصرة قبل وبعد المباريات تحوّل مؤشرات PPDA و Field Tilt و xT/100 لمسة لقرارات فنية للمدربين.',
     sim_eyebrow: '// تجربة تعلم آلي تفاعلية لكرة القدم',
     sim_title: 'محاكي نموذج الأهداف المتوقعة (xG) المباشر',
     sim_desc:
@@ -457,7 +477,7 @@ const TRANSLATIONS = {
     twin_top5_lbl: 'أقرب 5 بدائل تكتيكية (اضغط للمقارنة)',
     twin_h2h_lbl: 'مقارنة المئويات داخل نفس المركز (0–100)',
     twin_pca_lbl: 'خريطة الأدوار التكتيكية PCA 2D (تباين 56.3% · k=4)',
-    proj_details: 'تفاصيل المشروع ←',
+    proj_details: 'تفاصيل المشروع والكود ←',
     career_eyebrow: '// المسيرة المهنية',
     career_title: 'الخبرات العملية والتعليم',
     role_1_t: 'محلل بيانات ثقافية وأخصائي أرشفة وميتاداتا',
@@ -1298,8 +1318,8 @@ function initNeuralCanvas() {
   const ctx = canvas.getContext('2d');
   let width, height, dpr;
   const mouse = { x: -999, y: -999 };
-  const NODE_COUNT = 48;
-  const MAX_DIST = 155;
+  const NODE_COUNT = 22;
+  const MAX_DIST = 140;
   const nodes = [];
   const pulses = [];
 
@@ -1319,26 +1339,16 @@ function initNeuralCanvas() {
       nodes.push({
         x: Math.random() * width,
         y: Math.random() * height,
-        vx: (Math.random() - 0.5) * 0.65,
-        vy: (Math.random() - 0.5) * 0.65,
-        r: Math.random() * 1.9 + 1.3,
-        kind: i % 3,
+        vx: (Math.random() - 0.5) * 0.28,
+        vy: (Math.random() - 0.5) * 0.28,
+        r: Math.random() * 1.4 + 1.1,
+        kind: i % 2,
       });
     }
   }
 
   function frame() {
     ctx.clearRect(0, 0, width, height);
-
-    if (mouse.x > 0 && mouse.y > 0) {
-      const aura = ctx.createRadialGradient(mouse.x, mouse.y, 0, mouse.x, mouse.y, 170);
-      aura.addColorStop(0, 'rgba(0, 229, 255, 0.14)');
-      aura.addColorStop(1, 'rgba(0, 229, 255, 0)');
-      ctx.fillStyle = aura;
-      ctx.beginPath();
-      ctx.arc(mouse.x, mouse.y, 170, 0, Math.PI * 2);
-      ctx.fill();
-    }
 
     for (let i = 0; i < nodes.length; i++) {
       const n = nodes[i];
@@ -1351,41 +1361,21 @@ function initNeuralCanvas() {
         const m = nodes[j];
         const dist = Math.hypot(n.x - m.x, n.y - m.y);
         if (dist < MAX_DIST) {
-          const alpha = (1 - dist / MAX_DIST) * 0.28;
-          ctx.strokeStyle =
-            n.kind === 0
-              ? `rgba(0, 229, 255, ${alpha})`
-              : n.kind === 1
-                ? `rgba(139, 92, 246, ${alpha})`
-                : `rgba(16, 185, 129, ${alpha})`;
+          const alpha = (1 - dist / MAX_DIST) * 0.22;
+          ctx.strokeStyle = `rgba(148, 163, 184, ${alpha})`;
           ctx.lineWidth = 1;
           ctx.beginPath();
           ctx.moveTo(n.x, n.y);
           ctx.lineTo(m.x, m.y);
           ctx.stroke();
 
-          if (pulses.length < 18 && Math.random() < 0.0025) {
-            pulses.push({ from: n, to: m, t: 0, speed: 0.015 + Math.random() * 0.015, kind: n.kind });
+          if (pulses.length < 6 && Math.random() < 0.0012) {
+            pulses.push({ from: n, to: m, t: 0, speed: 0.01 + Math.random() * 0.01, kind: n.kind });
           }
         }
       }
 
-      const md = Math.hypot(n.x - mouse.x, n.y - mouse.y);
-      if (md < 185) {
-        ctx.strokeStyle = `rgba(0, 229, 255, ${(1 - md / 185) * 0.48})`;
-        ctx.lineWidth = 1.15;
-        ctx.beginPath();
-        ctx.moveTo(n.x, n.y);
-        ctx.lineTo(mouse.x, mouse.y);
-        ctx.stroke();
-      }
-
-      ctx.fillStyle =
-        n.kind === 0
-          ? 'rgba(0, 229, 255, 0.84)'
-          : n.kind === 1
-            ? 'rgba(167, 139, 250, 0.84)'
-            : 'rgba(16, 185, 129, 0.85)';
+      ctx.fillStyle = n.kind === 0 ? 'rgba(56, 189, 248, 0.7)' : 'rgba(148, 163, 184, 0.6)';
       ctx.beginPath();
       ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
       ctx.fill();
@@ -1400,9 +1390,9 @@ function initNeuralCanvas() {
       }
       const px = p.from.x + (p.to.x - p.from.x) * p.t;
       const py = p.from.y + (p.to.y - p.from.y) * p.t;
-      ctx.fillStyle = p.kind === 0 ? '#00E5FF' : p.kind === 1 ? '#C4B5FD' : '#34D399';
+      ctx.fillStyle = '#38BDF8';
       ctx.beginPath();
-      ctx.arc(px, py, 2.5, 0, Math.PI * 2);
+      ctx.arc(px, py, 2.0, 0, Math.PI * 2);
       ctx.fill();
     }
 
@@ -3015,3 +3005,59 @@ function initLiveWebDashboards() {
     btnIds.forEach((id) => document.getElementById(id)?.addEventListener('click', mount));
   });
 }
+
+
+/* =========================================================
+   11. SHOWCASE THEATER TABS & PROJECT GRID EXPANDERS
+   ========================================================= */
+function activateTheaterForElement(el) {
+  if (!el) return;
+  const pane = el.closest('.theater-pane');
+  if (!pane) return;
+  const theater = pane.closest('.showcase-theater');
+  if (!theater) return;
+  theater.querySelectorAll('.theater-pane').forEach((p) => p.classList.toggle('active', p === pane));
+  theater.querySelectorAll('.th-tab').forEach((t) => t.classList.toggle('active', t.dataset.pane === pane.id));
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  // Tabbed Showcase Theaters (Business & Football)
+  document.querySelectorAll('.th-tab').forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const theater = tab.closest('.showcase-theater');
+      const targetId = tab.dataset.pane;
+      if (!theater || !targetId) return;
+      theater.querySelectorAll('.th-tab').forEach((b) => b.classList.toggle('active', b === tab));
+      theater.querySelectorAll('.theater-pane').forEach((p) => p.classList.toggle('active', p.id === targetId));
+    });
+  });
+
+  // Progressive Disclosure ("View All Projects" Expanders)
+  document.querySelectorAll('[data-expand-btn]').forEach((btn) => {
+    const group = btn.dataset.expandBtn;
+    let expanded = false;
+    btn.addEventListener('click', () => {
+      expanded = !expanded;
+      document.querySelectorAll(`.extra-card[data-extra-group="${group}"]`).forEach((c) => {
+        c.classList.toggle('revealed', expanded);
+      });
+      const span = btn.querySelector('span');
+      if (span) {
+        const key = expanded ? `show_less_${group}` : `show_more_${group}`;
+        span.setAttribute('data-i18n', key);
+        span.textContent = TRANSLATIONS[currentLang][key];
+      }
+    });
+  });
+
+  // Auto-open theater tab whenever URL hash or Command Palette scrolls to an element inside a hidden pane
+  const origScroll = Element.prototype.scrollIntoView;
+  Element.prototype.scrollIntoView = function (...args) {
+    activateTheaterForElement(this);
+    return origScroll.apply(this, args);
+  };
+  if (window.location.hash) {
+    const target = document.querySelector(window.location.hash);
+    if (target) activateTheaterForElement(target);
+  }
+});
