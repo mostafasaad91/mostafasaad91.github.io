@@ -3137,11 +3137,12 @@ html[data-theme="light"] .stats-strip {
 .card-media img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
+  padding: 0.35rem;
   display: block;
   transition: transform 0.35s ease, opacity 0.25s ease;
-  opacity: 0.94;
+  opacity: 0.95;
 }
 .project-card:hover .card-media img {
   transform: scale(1.025);
@@ -3381,4 +3382,38 @@ html[data-theme="light"] .stats-strip {
 @media (max-width: 560px) {
   .stats-row { grid-template-columns: 1fr; }
   .showcase-theater { padding: 1.15rem; }
+}
+
+
+/* 6. Visual QA Polish: Single-Row Hero CTAs, Crisp Chips & RTL Bidi Protection */
+.hero-cta {
+  gap: 0.68rem;
+}
+.hero-cta .btn-lg {
+  padding: 0.76rem 1.18rem;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+.coord-pill {
+  white-space: nowrap;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+.kpi-pills span,
+.media-tag,
+.stat-num,
+.typing-prefix,
+.th-tab,
+#heroChart,
+#rfmChart,
+#simPitch,
+#scoutPcaSvg {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+.card-actions .mono,
+.dock-btn,
+.cmd-trigger {
+  direction: ltr;
+  unicode-bidi: isolate;
 }
