@@ -201,38 +201,38 @@ build_cv(
     ),
     project_block=[
         {
-            'title': 'Football-Match-Analysis — Automated Opta/WhoScored Tactical Engine (GitHub ★ 7)',
-            'meta': 'github.com/mostafasaad91/Football-Match-Analysis  |  Python · Opta Event Data · SQLite · PDF & 8 Posters',
+            'title': 'StatsBomb 360 Spatial Pitch Control, Voronoi & Passing Networks (487K 360 Frames · 10 Visuals)',
+            'meta': 'Live App: mostafasaad91.github.io/football-pitch-control-360-spatial-intelligence  |  Pitch Control · Voronoi · NetworkX · SHAP',
             'bullets': [
-                'End-to-end Python toolkit converting a single WhoScored/Opta URL into custom xG/xT/xGChain/PPDA/Field Tilt models, 8 dual AMOLED (#000000) & Print Light (#F5F5F5) 4:5 posters, a PDF report, .docx article, and SQLite replay archive across EPL, La Liga & Serie A.'
+                'Processed 487,019 official 360 freeze-frames (115,682 open-play passes, 298 passing networks); proved 360 spatial geometry lifts unseen-match forward pass AUC from 0.8945→0.9207 (+0.0262, -0.0399 LL), ranked packing leaders (#1 Toni Kroos 130.3/90, Pedri 104.3, Xhaka 90.4), and quantified network resilience via Laplacian Fiedler λ2.'
             ]
         },
         {
-            'title': 'Football Action Valuation — Markov xT, VAEP & Pass Risk-Reward Engine (543,651 Events · 10 Visuals)',
-            'meta': 'Live App: mostafasaad91.github.io/football-vaep-xt-action-valuation  |  Markov xT · LightGBM VAEP · xPass · TreeSHAP',
+            'title': 'Causal Tactical Substitutions, Fatigue Decay & HiGHS MILP Squad Optimizer (149 Matches · 10 Visuals)',
+            'meta': 'Live App: mostafasaad91.github.io/football-causal-fatigue-squad-optimizer  |  PSM-DiD · IPW · Splines · SciPy HiGHS MILP',
             'bullets': [
-                'Solved exact 12×8 Bellman Markov xT (30 iters, 0.0034→0.1840), match-grouped zero-leakage VAEP (0.7839 Test AUC, #1 Lionel Messi 1.054 VAEP/90, #1 Bayer Leverkusen 3.025/M) & xPass (0.9308 Test AUC over 161,617 passes) across 149 StatsBomb matches — deployed as a Live Interactive xT Pitch Simulator.'
+                'Quantified -22.8% late-match pressing decay & +63.1% fresh-sub pressing surge (p=2.3e-39), isolated +6.88% Field Tilt causal ATT (p=0.002) for early tactical subs via PSM-DiD (231 matched pairs), and solved exact 0-1 MILP optimal XIs (4-3-3, 3-4-2-1, 4-2-3-1) + 18-point Pareto Frontier across 358 players.'
             ]
         },
         {
-            'title': 'Football Tactical Intelligence — Pressing, Counter-Press Survival & Build-Up Lab (149 Matches · 10 Visuals)',
-            'meta': 'Live App: mostafasaad91.github.io/football-pressing-tactical-intelligence  |  Kaplan-Meier 5s · PPDA · K-Means PCA',
+            'title': 'Set-Piece & Corner Kick 360 Spatial Intelligence Engine (1,425 Corners · 3,911 Set Pieces · 10 Visuals)',
+            'meta': 'Live App: mostafasaad91.github.io/football-set-piece-360-corner-intelligence  |  360 Marking Classifier · xCorner LightGBM · SHAP',
             'bullets': [
-                'Proved Field Tilt→xG (Spearman ρ=0.618, p=7.8e-33) & +1.14 High-Press xG swing, tested the 5-Second Counter-Pressing Rule via Kaplan-Meier survival across 19,445 losses (34.6% vs 30.4%), quantified Zone 14 traps (49.7% shot), and clustered champions (Leverkusen, Spain, Argentina) in 81.5%-variance 2D PCA.'
+                'Built canonical Near/Far-Post routine analytics (Central 6-Yd 3.99 xG/100 & 3.72% goals, 2.5× Near-Post), 360 Zonal vs Man-Tight marking vulnerability (Zonal 3.55 vs Man-Tight 2.59 xG/100), match-grouped xCorner ML, and transition counter-attack rest-defense risk.'
             ]
         },
         {
-            'title': 'StatsBomb 360 xG Calibration Lab & Live 3,642-Shot Pitch Explorer (149 Matches)',
-            'meta': 'Live App: mostafasaad91.github.io/statsbomb-360-xg-calibration  |  StatsBomb 360 · Match-Grouped CV · SHAP · CI',
+            'title': 'Football Action Valuation (Markov xT, VAEP & xPass) & Pressing Tactical Lab (543K Events · 20 Visuals)',
+            'meta': 'Live Apps: mostafasaad91.github.io/football-vaep-xt-action-valuation  |  football-pressing-tactical-intelligence',
             'bullets': [
-                'Built a match-grouped zero-leakage xG benchmark across WC 2022, Euro 2024 & Invincible Bayer Leverkusen; proved Freeze-Frame coordinates cut Test Log-Loss by -0.0236 (0.2531 LL, 0.816 AUC vs official StatsBomb 0.2422 / 0.827) and deployed a Live 3,642-Shot Interactive Pitch Explorer & 73-Player Finishing Leaderboard.'
+                'Solved 12×8 Bellman xT, zero-leakage VAEP (#1 Messi 1.054 VAEP/90, #1 Leverkusen 3.025/M) & xPass (0.931 AUC), plus Kaplan-Meier 5-Second Counter-Pressing survival (19,445 losses, Field Tilt→xG ρ=0.618, Zone 14 49.7% shot, 81.5% PCA).'
             ]
         },
         {
-            'title': 'Football Scouting — Role & Similarity Engine & Live 361-Player Twin Finder (StatsBomb Open Data)',
-            'meta': 'Live Widget: mostafasaad91.github.io/?track=football#scouting-widget  |  SQLite · K-Means · PCA · Cosine Similarity · CI',
+            'title': 'StatsBomb 360 xG Calibration & Live 361-Player Scouting Similarity Engine (★ 7 Opta Pipeline)',
+            'meta': 'github.com/mostafasaad91/Football-Match-Analysis  |  statsbomb-360-xg-calibration  |  football-scouting-similarity-engine',
             'bullets': [
-                'Engineered a club recruitment "Find a Replacement" engine (1,305 → 361 eligible outfielders, optimal k=4 archetypes, 56.3% 2D PCA variance) surfacing same-role twins including Lamine Yamal (96.0% Wirtz) & Vitinha (92.2% Xhaka) — playable live in browser with Head-to-Head percentiles.'
+                'Automated Opta/WhoScored URL→8 AMOLED posters & PDF engine (★ 7), 360 Freeze-Frame xG benchmark (-0.0236 LL over 3,685 shots), and live 361-player Cosine Similarity Twin Finder (Wirtz→Yamal 96.0%, Xhaka→Vitinha 92.2%).'
             ]
         }
     ],

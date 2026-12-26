@@ -222,11 +222,11 @@
           <div class="stat-lbl" data-i18n="stat_years">Data Analytics &amp; Team Leadership</div>
         </div>
         <div class="stat-cell">
-          <div class="stat-num mono"><span class="counter" data-target="11">11</span></div>
+          <div class="stat-num mono"><span class="counter" data-target="14">14</span></div>
           <div class="stat-lbl" data-i18n="stat_repos">Real-Data Flagship GitHub Projects</div>
         </div>
         <div class="stat-cell">
-          <div class="stat-num mono"><span class="counter" data-target="7">7</span></div>
+          <div class="stat-num mono"><span class="counter" data-target="10">10</span></div>
           <div class="stat-lbl" data-i18n="stat_apps">Live Power BI &amp; Web ML Dashboards</div>
         </div>
         <div class="stat-cell">
@@ -643,7 +643,7 @@
           </div>
         </div>
 
-        <!-- Clean 2-Column Football Project Cards (Top 4 Visible + 2 Expandable) -->
+        <!-- Clean 2-Column Football Project Cards (Top 4 Visible + 5 Expandable) -->
         <div class="projects-grid" id="footProjectsGrid">
           <!-- 1. Football Match Analysis (★ 7) -->
           <article class="project-card foot-card glass" data-cat="football">
@@ -669,7 +669,31 @@
             </div>
           </article>
 
-          <!-- 2. Football Action Valuation (Markov xT, VAEP & xPass) -->
+          <!-- 2. 360 Spatial Pitch Control, Voronoi & Passing Networks (NEW) -->
+          <article class="project-card foot-card glass" data-cat="football">
+            <button class="card-media lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/football-pitch-control-360-spatial-intelligence/main/outputs/figures/01_pitch_control_voronoi_showcase.png" data-cap="StatsBomb 360 Continuous Pitch Control, Voronoi Space Ownership & Line-Breaking Passing Networks (487K 360 Frames)">
+              <img src="https://raw.githubusercontent.com/mostafasaad91/football-pitch-control-360-spatial-intelligence/main/outputs/figures/01_pitch_control_voronoi_showcase.png" alt="360 Pitch Control and Voronoi Showcase" loading="lazy" />
+              <span class="media-tag emerald-tag mono">360 PITCH CONTROL · NETWORKX</span>
+              <span class="zoom-pill mono">🔍</span>
+            </button>
+            <div class="project-body">
+              <h3 data-i18n="pc360_title">360 Spatial Pitch Control, Voronoi &amp; Passing Networks</h3>
+              <p data-i18n="pc360_desc">
+                Continuous Pitch Control, clipped Voronoi area, line-breaking packing &amp; Fiedler λ₂ passing networks across 487K StatsBomb 360 frames (0.921 AUC, +0.026).
+              </p>
+              <div class="kpi-pills foot-pills mono">
+                <span>487K 360 Frames</span>
+                <span>0.921 AUC (+0.026)</span>
+                <span>Kroos 130.3 Pack/90</span>
+              </div>
+              <div class="card-actions">
+                <a href="https://mostafasaad91.github.io/football-pitch-control-360-spatial-intelligence/" target="_blank" rel="noopener" class="btn btn-sm btn-emerald mono">▶ Live 360 App ↗</a>
+                <button class="btn btn-sm btn-ghost open-modal" data-project="13" type="button" data-i18n="proj_details">Case Study &amp; Code →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Football Action Valuation (Markov xT, VAEP & xPass) -->
           <article class="project-card foot-card glass" data-cat="football">
             <button class="card-media lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/football-vaep-xt-action-valuation/main/outputs/figures/01_markov_xt_pitch_surface.png" data-cap="Football Action Valuation — Learned 12×8 Markov Chain Expected Threat (xT) Surface & Bellman Convergence">
               <img src="https://raw.githubusercontent.com/mostafasaad91/football-vaep-xt-action-valuation/main/outputs/figures/01_markov_xt_pitch_surface.png" alt="Markov Chain Expected Threat Surface" loading="lazy" />
@@ -693,8 +717,56 @@
             </div>
           </article>
 
-          <!-- 3. Football Tactical Intelligence (Pressing & Survival) -->
+          <!-- 4. Causal Substitutions, Fatigue Decay & MILP Squad Optimizer (NEW) -->
           <article class="project-card foot-card glass" data-cat="football">
+            <button class="card-media lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/football-causal-fatigue-squad-optimizer/main/outputs/figures/08_milp_optimal_xi_pitch_433_3421.png" data-cap="Exact HiGHS 0-1 MILP Optimal Starting XIs, Causal PSM-DiD Substitutions & Spline Fatigue Decay">
+              <img src="https://raw.githubusercontent.com/mostafasaad91/football-causal-fatigue-squad-optimizer/main/outputs/figures/08_milp_optimal_xi_pitch_433_3421.png" alt="MILP Optimal Starting XI Pitch Boards" loading="lazy" />
+              <span class="media-tag emerald-tag mono">CAUSAL PSM-DiD · HiGHS MILP</span>
+              <span class="zoom-pill mono">🔍</span>
+            </button>
+            <div class="project-body">
+              <h3 data-i18n="milp_title">Causal Substitutions, Fatigue Decay &amp; MILP Squad Optimizer</h3>
+              <p data-i18n="milp_desc">
+                Natural spline fatigue (-22.8% press), +63.1% fresh-sub surge, PSM-DiD causal early-sub lift (+6.88% tilt), and exact HiGHS 0-1 MILP XI optimizer.
+              </p>
+              <div class="kpi-pills foot-pills mono">
+                <span>+63.1% Fresh Press</span>
+                <span>+6.88% Tilt (p=.002)</span>
+                <span>HiGHS MILP XI</span>
+              </div>
+              <div class="card-actions">
+                <a href="https://mostafasaad91.github.io/football-causal-fatigue-squad-optimizer/" target="_blank" rel="noopener" class="btn btn-sm btn-emerald mono">▶ Live MILP App ↗</a>
+                <button class="btn btn-sm btn-ghost open-modal" data-project="15" type="button" data-i18n="proj_details">Case Study &amp; Code →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Set-Piece & Corner Kick 360 Spatial Intelligence (Expandable - NEW) -->
+          <article class="project-card foot-card glass extra-card" data-extra-group="foot" data-cat="football">
+            <button class="card-media lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/football-set-piece-360-corner-intelligence/main/outputs/figures/02_corner_routine_yield_pitch.png" data-cap="Set-Piece & Corner Kick 360 Spatial Intelligence — Canonical Routine Zones & Zonal vs Man-Marking">
+              <img src="https://raw.githubusercontent.com/mostafasaad91/football-set-piece-360-corner-intelligence/main/outputs/figures/02_corner_routine_yield_pitch.png" alt="Corner Kick Routine Target Zones" loading="lazy" />
+              <span class="media-tag emerald-tag mono">360 SET-PIECES · xCORNER</span>
+              <span class="zoom-pill mono">🔍</span>
+            </button>
+            <div class="project-body">
+              <h3 data-i18n="sp360_title">Set-Piece &amp; Corner Kick 360 Spatial Intelligence</h3>
+              <p data-i18n="sp360_desc">
+                Analyzes 3,911 dead balls &amp; 1,425 corners (833 360 box frames): Central 6-Yd (3.99 xG/100), Zonal vs Man-Tight classifier, xCorner ML &amp; specialists.
+              </p>
+              <div class="kpi-pills foot-pills mono">
+                <span>1,425 Real Corners</span>
+                <span>6-Yd: 3.99 xG/100</span>
+                <span>Zonal vs Man 360</span>
+              </div>
+              <div class="card-actions">
+                <a href="https://mostafasaad91.github.io/football-set-piece-360-corner-intelligence/" target="_blank" rel="noopener" class="btn btn-sm btn-emerald mono">▶ Corner Lab ↗</a>
+                <button class="btn btn-sm btn-ghost open-modal" data-project="14" type="button" data-i18n="proj_details">Case Study &amp; Code →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Football Tactical Intelligence (Pressing & Survival - Expandable) -->
+          <article class="project-card foot-card glass extra-card" data-extra-group="foot" data-cat="football">
             <button class="card-media lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/football-pressing-tactical-intelligence/main/outputs/figures/02_counterpress_kaplan_meier_survival.png" data-cap="Football Tactical Intelligence — Kaplan-Meier 5-Second Counter-Pressing Survival Analysis (19,445 Losses)">
               <img src="https://raw.githubusercontent.com/mostafasaad91/football-pressing-tactical-intelligence/main/outputs/figures/02_counterpress_kaplan_meier_survival.png" alt="Kaplan-Meier Counter-Pressing Survival" loading="lazy" />
               <span class="media-tag emerald-tag mono">PRESSING · SURVIVAL · PCA</span>
@@ -717,8 +789,8 @@
             </div>
           </article>
 
-          <!-- 4. StatsBomb 360 xG Calibration -->
-          <article class="project-card foot-card glass" data-cat="football">
+          <!-- 7. StatsBomb 360 xG Calibration (Expandable) -->
+          <article class="project-card foot-card glass extra-card" data-extra-group="foot" data-cat="football">
             <button class="card-media lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/statsbomb-360-xg-calibration/main/outputs/figures/02_xg_model_calibration.png" data-cap="StatsBomb 360 xG Calibration — Freeze-Frame Ablation vs Commercial StatsBomb xG">
               <img src="https://raw.githubusercontent.com/mostafasaad91/statsbomb-360-xg-calibration/main/outputs/figures/02_xg_model_calibration.png" alt="StatsBomb 360 xG Calibration" loading="lazy" />
               <span class="media-tag emerald-tag mono">STATSBOMB 360 · xG LAB</span>
@@ -741,7 +813,7 @@
             </div>
           </article>
 
-          <!-- 5. Football Scouting Similarity Engine (Expandable) -->
+          <!-- 8. Football Scouting Similarity Engine (Expandable) -->
           <article class="project-card foot-card glass extra-card" data-extra-group="foot" data-cat="football">
             <button class="card-media lightbox-trigger" type="button" data-src="https://raw.githubusercontent.com/mostafasaad91/football-scouting-similarity-engine/main/outputs/figures/03_similarity_shortlist.png" data-cap="Football Scouting — Top-5 Same-Role Twins for Florian Wirtz & Granit Xhaka">
               <img src="https://raw.githubusercontent.com/mostafasaad91/football-scouting-similarity-engine/main/outputs/figures/03_similarity_shortlist.png" alt="Football Scouting Similarity Shortlist" loading="lazy" />
@@ -765,7 +837,7 @@
             </div>
           </article>
 
-          <!-- 6. Match, Opposition & Recruitment Scouting (Expandable) -->
+          <!-- 9. Match, Opposition & Recruitment Scouting (Expandable) -->
           <article class="project-card foot-card glass extra-card" data-extra-group="foot" data-cat="football">
             <div class="card-media svg-media">
               <span class="media-tag emerald-tag mono">EN &amp; AR TACTICAL DOSSIERS</span>
@@ -793,7 +865,7 @@
 
         <div class="expand-row">
           <button class="expand-projects-btn foot-expand glass mono" data-expand-btn="foot" type="button">
-            <span data-i18n="show_more_foot">View All 6 Football Projects (+2) ↓</span>
+            <span data-i18n="show_more_foot">View All 9 Football Projects (+5) ↓</span>
           </button>
         </div>
 
@@ -806,10 +878,13 @@
             </div>
             <div class="theater-tabs foot-tabs" role="tablist" aria-label="Football Lab Interactive Tools">
               <button class="th-tab active mono" data-theater="foot" data-pane="foot-twins" type="button">361-Player Twins</button>
-              <button class="th-tab mono" data-theater="foot" data-pane="foot-xgsim" type="button">xG Pitch Sim</button>
+              <button class="th-tab mono" data-theater="foot" data-pane="foot-pc360" type="button">360 Pitch Control</button>
+              <button class="th-tab mono" data-theater="foot" data-pane="foot-sp360" type="button">360 Set-Pieces</button>
+              <button class="th-tab mono" data-theater="foot" data-pane="foot-milp" type="button">Causal &amp; MILP XI</button>
               <button class="th-tab mono" data-theater="foot" data-pane="foot-vaep" type="button">Markov xT &amp; VAEP</button>
               <button class="th-tab mono" data-theater="foot" data-pane="foot-press" type="button">Pressing Lab</button>
               <button class="th-tab mono" data-theater="foot" data-pane="foot-sbxg" type="button">3,685-Shot App</button>
+              <button class="th-tab mono" data-theater="foot" data-pane="foot-xgsim" type="button">xG Pitch Sim</button>
               <button class="th-tab mono" data-theater="foot" data-pane="foot-posters" type="button">AMOLED Posters</button>
             </div>
           </div>
@@ -992,6 +1067,72 @@
           </div>
 
           <!-- Pane 3: Markov xT & VAEP Live App -->
+          <div class="theater-pane" id="foot-pc360">
+            <div class="pbi-head">
+              <div>
+                <span class="mono meta-tag emerald">LIVE WEB APP · 487,019 STATSBOMB 360 FREEZE-FRAMES</span>
+                <h4 class="viz-title">360 Spatial Pitch Control, Voronoi &amp; Graph Theory Passing Networks</h4>
+              </div>
+              <div class="pbi-actions">
+                <button class="btn btn-sm btn-emerald" id="loadPc360Btn" type="button">▶ Load 360 Pitch Control</button>
+                <a href="https://mostafasaad91.github.io/football-pitch-control-360-spatial-intelligence/" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">Full Screen ↗</a>
+              </div>
+            </div>
+            <div class="pbi-stage" id="pc360LiveStage">
+              <div class="pbi-preview" id="pc360LivePreview">
+                <img src="https://raw.githubusercontent.com/mostafasaad91/football-pitch-control-360-spatial-intelligence/main/assets/social-preview.png" alt="360 Spatial Pitch Control App" loading="lazy" />
+                <div class="pbi-overlay">
+                  <button class="btn btn-emerald btn-lg" id="loadPc360OverlayBtn" type="button">▶ Launch Live 360 Pitch Control &amp; Passing Networks App</button>
+                  <span class="mono pbi-sub">Adjustable σ Spatial Surface · 0.921 AUC (+0.026) · Fiedler λ₂ Network Resilience · 10 Visuals</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="theater-pane" id="foot-sp360">
+            <div class="pbi-head">
+              <div>
+                <span class="mono meta-tag emerald">LIVE WEB APP · 1,425 REAL CORNERS &amp; 3,911 SET PIECES</span>
+                <h4 class="viz-title">Set-Piece &amp; Corner Kick 360 Spatial Intelligence Lab</h4>
+              </div>
+              <div class="pbi-actions">
+                <button class="btn btn-sm btn-emerald" id="loadSp360Btn" type="button">▶ Load 360 Corner Lab</button>
+                <a href="https://mostafasaad91.github.io/football-set-piece-360-corner-intelligence/" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">Full Screen ↗</a>
+              </div>
+            </div>
+            <div class="pbi-stage" id="sp360LiveStage">
+              <div class="pbi-preview" id="sp360LivePreview">
+                <img src="https://raw.githubusercontent.com/mostafasaad91/football-set-piece-360-corner-intelligence/main/assets/social-preview.png" alt="360 Set-Piece Corner Lab" loading="lazy" />
+                <div class="pbi-overlay">
+                  <button class="btn btn-emerald btn-lg" id="loadSp360OverlayBtn" type="button">▶ Launch Live 360 Corner Freeze-Frame &amp; Routine Lab</button>
+                  <span class="mono pbi-sub">Central 6-Yd 3.99 xG/100 · Zonal vs Man-Tight Classifier · Dead-Ball Specialists · 10 Visuals</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="theater-pane" id="foot-milp">
+            <div class="pbi-head">
+              <div>
+                <span class="mono meta-tag emerald">LIVE WEB APP · CAUSAL PSM-DiD &amp; SciPy HiGHS MILP</span>
+                <h4 class="viz-title">Causal Substitutions, Fatigue Decay &amp; MILP Squad Optimizer</h4>
+              </div>
+              <div class="pbi-actions">
+                <button class="btn btn-sm btn-emerald" id="loadMilpBtn" type="button">▶ Load MILP &amp; Causal App</button>
+                <a href="https://mostafasaad91.github.io/football-causal-fatigue-squad-optimizer/" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">Full Screen ↗</a>
+              </div>
+            </div>
+            <div class="pbi-stage" id="milpLiveStage">
+              <div class="pbi-preview" id="milpLivePreview">
+                <img src="https://raw.githubusercontent.com/mostafasaad91/football-causal-fatigue-squad-optimizer/main/assets/social-preview.png" alt="Causal Substitutions and MILP XI Optimizer" loading="lazy" />
+                <div class="pbi-overlay">
+                  <button class="btn btn-emerald btn-lg" id="loadMilpOverlayBtn" type="button">▶ Launch Live MILP Starting XI &amp; Causal Fatigue App</button>
+                  <span class="mono pbi-sub">+63.1% Fresh-Sub Pressing · +6.88% Tilt PSM-DiD · Optimal 4-3-3 / 3-4-2-1 / 4-2-3-1 XIs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <div class="theater-pane" id="foot-vaep">
             <div class="pbi-head">
               <div>

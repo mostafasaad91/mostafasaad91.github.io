@@ -135,7 +135,7 @@ const TRANSLATIONS = {
     stat_certs: 'FA · PFSA · FP Academy',
     show_more_biz: 'View All 7 Business Projects (+3) ↓',
     show_less_biz: 'Show Featured Top 4 ↑',
-    show_more_foot: 'View All 6 Football Projects (+2) ↓',
+    show_more_foot: 'View All 9 Football Projects (+5) ↓',
     show_less_foot: 'Show Featured Top 4 ↑',
     biz_theater_eyebrow: '// INTERACTIVE WORKSPACE · SWITCH LIVE DASHBOARDS & ML TOOLS',
     biz_theater_title: 'Live Business BI Dashboards & Segmentation Playground',
@@ -197,6 +197,15 @@ const TRANSLATIONS = {
     fma_title: 'Football Match Analysis — Automated Tactical Pipeline',
     fma_desc:
       'Python toolkit turning 1 WhoScored/Opta URL into xG/xT/xGChain models, passing sonars, 8 AMOLED & Light posters, PDF report, and SQLite archive.',
+    pc360_title: '360 Spatial Pitch Control, Voronoi & Passing Networks',
+    pc360_desc:
+      'Continuous Pitch Control, clipped Voronoi area, line-breaking packing & Fiedler λ₂ passing networks across 487K StatsBomb 360 frames (0.921 AUC, +0.026).',
+    sp360_title: 'Set-Piece & Corner Kick 360 Spatial Intelligence',
+    sp360_desc:
+      'Analyzes 3,911 dead balls & 1,425 corners (833 360 box frames): Central 6-Yd (3.99 xG/100), Zonal vs Man-Tight classifier, xCorner ML & specialists.',
+    milp_title: 'Causal Substitutions, Fatigue Decay & MILP Squad Optimizer',
+    milp_desc:
+      'Natural spline fatigue (-22.8% press), +63.1% fresh-sub surge, PSM-DiD causal early-sub lift (+6.88% tilt), and exact HiGHS 0-1 MILP XI optimizer.',
     vaep_title: 'Football Action Valuation — Markov xT, VAEP & xPass Engine',
     vaep_desc:
       'Values all 543,651 StatsBomb events across 149 matches via 12×8 Bellman xT, zero-leakage LightGBM VAEP + TreeSHAP, and xPass risk-reward modeling.',
@@ -380,7 +389,7 @@ const TRANSLATIONS = {
     stat_certs: 'شهادات FA و PFSA و FP Academy',
     show_more_biz: 'عرض كل مشاريع البيزنس والـ BI (+3) ↓',
     show_less_biz: 'عرض أهم 4 مشاريع فقط ↑',
-    show_more_foot: 'عرض كل مشاريع الكورة (+2) ↓',
+    show_more_foot: 'عرض كل مشاريع الكورة الـ 9 (+5) ↓',
     show_less_foot: 'عرض أهم 4 مشاريع فقط ↑',
     biz_theater_eyebrow: '// مساحة تفاعلية · بدّل بين الداشبوردات الحية والمحاكيات',
     biz_theater_title: 'لوحات ذكاء الأعمال الحية ومحاكي تقسيم العملاء',
@@ -442,6 +451,15 @@ const TRANSLATIONS = {
     fma_title: 'Football Match Analysis — منصة تحليل المباريات المؤتمتة',
     fma_desc:
       'محرك Python يحوّل رابط WhoScored/Opta واحد إلى نماذج xG/xT/PPDA و8 بوسترات AMOLED و Light وتقرير PDF وأرشيف SQLite.',
+    pc360_title: 'السيطرة المكانية 360 (Pitch Control و Voronoi) وشبكات التمرير',
+    pc360_desc:
+      'خرائط Pitch Control و Voronoi وكسر الخطوط وشبكات التمرير (Fiedler λ₂) على 487 ألف لقطة 360 (دقة 0.921 AUC بزيادة +0.026).',
+    sp360_title: 'ذكاء الكرات الثابتة والركنيات ببيانات 360 (Set-Piece Lab)',
+    sp360_desc:
+      'تحليل 3,911 كرة ثابتة و1,425 ركنية (833 لقطة 360): منطقة الـ 6 ياردات (3.99 xG/100)، تصنيف Zonal مقابل Man-Tight، ونموذج xCorner.',
+    milp_title: 'الاستدلال السببي للتبديلات والإجهاد ومحرك MILP للتشكيل الأمثل',
+    milp_desc:
+      'منحنيات الإجهاد (-22.8% ضغط)، قفزة البدلاء (+63.1% ضغط)، الأثر السببي للتبديل المبكر (+6.88% سيطرة)، واختيار التشكيل الأمثل بـ HiGHS MILP.',
     vaep_title: 'تقييم كل لمسة — محرك Markov xT و VAEP و xPass',
     vaep_desc:
       'تقييم 543,651 حدث رسمي عبر 149 مباراة بمصفوفة Markov xT (12×8) ونموذج LightGBM VAEP + TreeSHAP ومخاطرة التمرير xPass.',
@@ -912,6 +930,102 @@ const CASE_STUDIES = [
       { label: '▶ Live Tactical Lab App ↗', url: 'https://mostafasaad91.github.io/football-pressing-tactical-intelligence/', cls: 'repo-link live-bi' },
       { label: 'GitHub Repository ↗', url: 'https://github.com/mostafasaad91/football-pressing-tactical-intelligence', cls: 'repo-link emerald-link' },
       { label: 'Project Story (EN/AR) ↗', url: 'https://github.com/mostafasaad91/football-pressing-tactical-intelligence/blob/main/docs/PROJECT_STORY.md', cls: 'repo-link' },
+    ],
+  },
+  {
+    cat: { en: 'STATSBOMB 360 · SPATIAL PHYSICS & GRAPH THEORY', ar: 'StatsBomb 360 · فيزياء المساحات ونظرية الشبكات' },
+    title: {
+      en: '360 Spatial Pitch Control, Voronoi Space Ownership & Passing Networks',
+      ar: 'السيطرة المكانية 360 (Pitch Control و Voronoi) وشبكات التمرير',
+    },
+    summary: {
+      en: 'Spatial physics and graph-theory engine across 487,019 official StatsBomb 360 freeze-frames (115,682 open-play passes, 33,099 line-breaking passes, 298 team-match networks) proving 360 geometry lifts unseen-match pass completion AUC from 0.8945 to 0.9207 (+0.0262).',
+      ar: 'منصة فيزياء المساحات ونظرية الشبكات على 487,019 لقطة StatsBomb 360 حقيقية (115,682 تمريرة و298 شبكة تمرير) تثبت أن الهندسة المكانية 360 ترفع دقة توقع التمريرات من 0.8945 إلى 0.9207 (+0.0262).',
+    },
+    metrics: ['487,019 360 Frames · 115.7K Passes', '0.9207 AUC (+0.0262) · -0.0399 LL', '#1 Kroos 130.3 Pack/90 · Fiedler λ₂'],
+    bullets: {
+      en: [
+        'Zero-Leakage 360 Spatial Ablation (40,681 forward passes): Adding Pitch Control, passing lane clearance & defender proximity lifted unseen-match Test ROC-AUC from 0.8945 to 0.9207 (+0.0262) and cut Log-Loss by -0.0399 (6 of Top-9 TreeSHAP features are 360 spatial geometry).',
+        'Packing Risk-Reward Physics: Bypassing 5+ defenders raises 10s shot yield 7.4× (14.06% vs 1.90% for 0 bypassed), topped by Toni Kroos (130.3/90), Pedri (104.3) & Granit Xhaka (90.4).',
+        'Graph Theory Network Resilience (NetworkX): Normalized Laplacian Fiedler λ₂ & Star-Removal Stress Tests prove Germany (λ₂=0.702, -3.2% drop) & Bayer Leverkusen (λ₂=0.699, -4.6% drop, 1,034 m² F3 control) lead structural resilience.',
+        'Live Interactive Web App: Real-time 360 Pitch Control heatmap with adjustable σ spatial radius, interactive Passing Networks & 10 AMOLED visuals.',
+      ],
+      ar: [
+        'إثبات قوة بيانات 360 بدون تسرب: إضافة Pitch Control وعرض ممر التمرير رفعت Test AUC من 0.8945 إلى 0.9207 (+0.0262) وخفضت Log-Loss بـ -0.0399.',
+        'فيزياء كسر الخطوط (Packing): تجاوز 5+ مدافعين يضاعف فرص التسديد 7.4 مرة (14.06% مقابل 1.90%) بتصدر توني كروس (130.3/90) وبيدري (104.3) وتشاكا (90.4).',
+        'صمود شبكات التمرير (Fiedler λ₂): اختبار إزالة النجم الأول يثبت تماسك ألمانيا (-3.2%) وليفركوزن (-4.6%، λ₂=0.699).',
+        'تطبيق ويب تفاعلي لايف لاستعراض لقطات 360 وشبكات التمرير و10 رسوم AMOLED.',
+      ],
+    },
+    tags: ['StatsBomb 360', 'Pitch Control', 'Voronoi', 'NetworkX Fiedler λ₂', 'LightGBM + SHAP', '10 AMOLED Visuals'],
+    links: [
+      { label: '▶ Live 360 Pitch Control App ↗', url: 'https://mostafasaad91.github.io/football-pitch-control-360-spatial-intelligence/', cls: 'repo-link live-bi' },
+      { label: 'GitHub Repository ↗', url: 'https://github.com/mostafasaad91/football-pitch-control-360-spatial-intelligence', cls: 'repo-link emerald-link' },
+      { label: 'Project Story (EN/AR) ↗', url: 'https://github.com/mostafasaad91/football-pitch-control-360-spatial-intelligence/blob/main/docs/PROJECT_STORY.md', cls: 'repo-link' },
+    ],
+  },
+  {
+    cat: { en: 'STATSBOMB 360 · DEAD-BALL & CORNER LAB', ar: 'StatsBomb 360 · معمل الكرات الثابتة والركنيات' },
+    title: {
+      en: 'Set-Piece & Corner Kick 360 Spatial Intelligence Engine',
+      ar: 'ذكاء الكرات الثابتة والركنيات ببيانات 360 (Set-Piece Lab)',
+    },
+    summary: {
+      en: 'Club set-piece intelligence platform over 3,911 real attacking dead balls & 1,425 corners (833 full 360 box freeze-frames) covering canonical delivery routines, 360 Zonal vs Man-Marking vulnerability, xCorner ML, and transition counter-attack risk.',
+      ar: 'منصة متخصصة لتحليل 3,911 كرة ثابتة هجومية و1,425 ركنية (منها 833 بلقطات 360 داخل الصندوق) تشمل روتينات التنفيذ ودفاع المنطقة مقابل رجل لرجل ونموذج xCorner وأفضل المنفذين.',
+    },
+    metrics: ['1,425 Corners · 3,911 Set Pieces', 'Central 6-Yd: 3.99 xG/100 (3.72% G)', 'Zonal 3.55 vs Man-Tight 2.59 xG/100'],
+    bullets: {
+      en: [
+        'Canonical Routine Yield: Mirroring left/right corners into Near-Post vs Far-Post frame proves Central 6-Yard deliveries (3.99 xG/100, 3.72% goals) are 2.5× deadlier than Near-Post Flicks (1.60 xG/100).',
+        '360 Defensive Marking Classifier (n=829): Zonal Shield setups conceded 33.8% shots & 3.55 xG/100 (3.21% goals) vs 26.8% shots (1.22% goals) for Hybrid Marking and 28.8% (2.59 xG/100) for Man-Tight.',
+        'Delivery Spin & Specialists: In-Swingers convert 3.21% goals while Out-Swingers lead shot creation (37.6%); top specialists Sabitzer (6.98 xG/100), Arda Güler (5.47, 2G) & Eriksen (4.09 over 46 corners).',
+        'Zero-Leakage xCorner ML + Transition Risk Audit: Match-grouped LightGBM + TreeSHAP plus opponent counter-shot risk & rest-defense staffing analysis.',
+      ],
+      ar: [
+        'أخطر منطقة تنفيذ: قلب منطقة الـ 6 ياردات يحقق 3.99 xG/100 ركنية (3.72% أهداف) — أخطر 2.5 ضعف من القائم القريب (1.60).',
+        'تصنيف الدفاع بـ 360: استقبل الدفاع المنطقي Zonal Shield نسبة 33.8% تسديدات (3.55 xG/100) مقابل 26.8% و1.22% أهداف للدفاع الهجين.',
+        'فيزياء اللف وأفضل المنفذين: الكرات الملتفة للداخل تسجل 3.21% والملفتة للخارج تصنع 37.6% تسديدات، بتصدر سابيتزر (6.98) وأردا جولر (5.47) وإريكسن (4.09).',
+        'نموذج xCorner وتقييم مخاطر المرتدات و10 رسوم AMOLED وتطبيق ويب لايف.',
+      ],
+    },
+    tags: ['StatsBomb 360', 'Corner Routines', 'Zonal vs Man 360', 'xCorner LightGBM', 'SHAP', '10 AMOLED Visuals'],
+    links: [
+      { label: '▶ Live 360 Corner Lab ↗', url: 'https://mostafasaad91.github.io/football-set-piece-360-corner-intelligence/', cls: 'repo-link live-bi' },
+      { label: 'GitHub Repository ↗', url: 'https://github.com/mostafasaad91/football-set-piece-360-corner-intelligence', cls: 'repo-link emerald-link' },
+      { label: 'Project Story (EN/AR) ↗', url: 'https://github.com/mostafasaad91/football-set-piece-360-corner-intelligence/blob/main/docs/PROJECT_STORY.md', cls: 'repo-link' },
+    ],
+  },
+  {
+    cat: { en: 'CAUSAL INFERENCE · SPORTS SCIENCE · MILP OPTIMIZATION', ar: 'الاستدلال السببي · علوم الرياضة · البرمجة الخطية MILP' },
+    title: {
+      en: 'Causal Tactical Substitutions, Fatigue Decay & MILP Squad Optimizer',
+      ar: 'الاستدلال السببي للتبديلات والإجهاد ومحرك MILP للتشكيل الأمثل',
+    },
+    summary: {
+      en: 'Unites natural cubic spline fatigue modeling (-22.8% pressing), fresh-sub surge analysis (+63.1% pressing, p=2.3e-39), Propensity Score Matching + DiD causal substitution inference (+6.88% Field Tilt), and exact SciPy HiGHS 0-1 MILP Starting XI optimization across 358 real players.',
+      ar: 'يجمع بين نمذجة الإجهاد بـ Natural Cubic Splines (-22.8% ضغط)، وقفزة البدلاء (+63.1% ضغط)، والاستدلال السببي PSM-DiD للتبديلات المبكرة (+6.88% سيطرة)، وتحسين التشكيل الأمثل بالبرمجة الخطية HiGHS MILP لـ 358 لاعباً.',
+    },
+    metrics: ['1,312 Subs · +63.1% Fresh Press', 'PSM-DiD +6.88% Tilt (p=0.002)', 'HiGHS 0-1 MILP · 18-Pt Pareto'],
+    bullets: {
+      en: [
+        'Minute-by-Minute Fatigue & Fresh-Legs Proof: Match pressing drops -22.75% from 0–15\' to 75–90\' while fresh subs (first 15m) generate +63.1% more pressures/30m (p=2.26e-39) and +56.9% more xG/30m than fatigued starters in the same 60\'–90\' window.',
+        'Causal Inference (PSM-DiD + Doubly-Robust IPW): Matching 231 early-sub team-matches (46\'–68\') on pre-55\' covariates isolates +5.20 pressures/30m (p<0.001), +25.76 final-third actions/30m, and +6.88% Field Tilt (p=0.002).',
+        'Exact 0-1 MILP Squad Optimizer (SciPy HiGHS): Optimizes 10-man outfield XIs across 4-3-3 (5.61 VAEP), 3-4-2-1 (5.45) & 4-2-3-1 (5.86) under max 2/team, ≥78% pass acc & ≥420 avg min constraints + 18-point Attack-vs-Defense Pareto Frontier.',
+        'Live Interactive Web App: Switch MILP formations on a live tactical pitch, inspect causal ATT tables, search 168 Super-Subs & explore all 10 AMOLED visuals.',
+      ],
+      ar: [
+        'إثبات الإجهاد وقفزة البدلاء: يهبط الضغط -22.75% بنهاية المباراة بينما يرفع البدلاء الجدد الضغط +63.1% (p=2.26e-39) والـ xG بنسبة +56.9%.',
+        'الاستدلال السببي PSM-DiD و IPW: مطابقة 231 حالة فريق تثبت أن التبديل المبكر يرفع الضغط +5.20/30د والسيطرة +6.88% (p=0.002).',
+        'البرمجة الخطية الصحيحة HiGHS 0-1 MILP: بناء التشكيل الأمثل لـ 4-3-3 و 3-4-2-1 و 4-2-3-1 مع قيود صارمة ومنحنى باريتو من 18 نقطة.',
+        'تطبيق ويب تفاعلي لاستعراض تشكيلات MILP وقائمة السوبر-ساب و10 رسوم AMOLED.',
+      ],
+    },
+    tags: ['Causal PSM-DiD', 'IPW Bootstrap', 'Cubic Splines', 'SciPy HiGHS MILP', 'Pareto Frontier', '10 AMOLED Visuals'],
+    links: [
+      { label: '▶ Live MILP & Causal App ↗', url: 'https://mostafasaad91.github.io/football-causal-fatigue-squad-optimizer/', cls: 'repo-link live-bi' },
+      { label: 'GitHub Repository ↗', url: 'https://github.com/mostafasaad91/football-causal-fatigue-squad-optimizer', cls: 'repo-link emerald-link' },
+      { label: 'Project Story (EN/AR) ↗', url: 'https://github.com/mostafasaad91/football-causal-fatigue-squad-optimizer/blob/main/docs/PROJECT_STORY.md', cls: 'repo-link' },
     ],
   },
 ];
@@ -2991,6 +3105,24 @@ function initLiveWebDashboards() {
       btnIds: ['loadPressBtn', 'loadPressOverlayBtn'],
       url: 'https://mostafasaad91.github.io/football-pressing-tactical-intelligence/?embed=1',
       title: 'Football Tactical Intelligence — Pressing, Survival & Build-Up Lab',
+    },
+    {
+      stageId: 'pc360LiveStage',
+      btnIds: ['loadPc360Btn', 'loadPc360OverlayBtn'],
+      url: 'https://mostafasaad91.github.io/football-pitch-control-360-spatial-intelligence/',
+      title: '360 Spatial Pitch Control, Voronoi & Passing Networks App',
+    },
+    {
+      stageId: 'sp360LiveStage',
+      btnIds: ['loadSp360Btn', 'loadSp360OverlayBtn'],
+      url: 'https://mostafasaad91.github.io/football-set-piece-360-corner-intelligence/',
+      title: 'Set-Piece & Corner Kick 360 Spatial Intelligence Lab',
+    },
+    {
+      stageId: 'milpLiveStage',
+      btnIds: ['loadMilpBtn', 'loadMilpOverlayBtn'],
+      url: 'https://mostafasaad91.github.io/football-causal-fatigue-squad-optimizer/',
+      title: 'Causal Substitutions, Fatigue Decay & MILP Squad Optimizer App',
     },
   ];
 
